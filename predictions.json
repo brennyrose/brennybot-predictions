@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 18:15",
+  "generated_at": "2026-11-28 20:45",
   "ratings_file": "Dunks & Threes API (automated)",
   "model_version": "BrennyBot Smart Model v2.2",
   "pipeline_version": "2.2.0",
@@ -64,7 +64,8 @@
       "dt_win_prob": 0.897,
       "model_version": "v2.2",
       "home_abbrev": "HOU",
-      "away_abbrev": "PHI"
+      "away_abbrev": "PHI",
+      "_locked": true
     },
     {
       "home_team": "Washington Wizards",
@@ -198,7 +199,8 @@
       "dt_win_prob": 0.53,
       "model_version": "v2.2",
       "home_abbrev": "CHI",
-      "away_abbrev": "IND"
+      "away_abbrev": "IND",
+      "_locked": true
     },
     {
       "home_team": "Milwaukee Bucks",
@@ -242,7 +244,8 @@
       "dt_win_prob": 0.121,
       "model_version": "v2.2",
       "home_abbrev": "MIL",
-      "away_abbrev": "OKC"
+      "away_abbrev": "OKC",
+      "_locked": true
     }
   ],
   "summary": {

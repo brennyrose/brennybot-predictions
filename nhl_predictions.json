@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 18:20:04",
+  "generated_at": "2026-11-28 20:10:04",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -170,7 +170,8 @@
       "full_kelly_exec": 0.0689,
       "stake_pct_bankroll": 0.0165,
       "stake_pct_pre_cap": 0.0172,
-      "slate_scaled": true
+      "slate_scaled": true,
+      "_locked": true
     },
     {
       "away_team": "WPG",
@@ -227,7 +228,8 @@
       "full_kelly_exec": 0.1928,
       "stake_pct_bankroll": 0.0192,
       "stake_pct_pre_cap": 0.02,
-      "slate_scaled": true
+      "slate_scaled": true,
+      "_locked": true
     },
     {
       "away_team": "CGY",
@@ -284,7 +286,8 @@
       "full_kelly_exec": 0.0644,
       "stake_pct_bankroll": 0.0154,
       "stake_pct_pre_cap": 0.0161,
-      "slate_scaled": true
+      "slate_scaled": true,
+      "_locked": true
     },
     {
       "away_team": "TOR",
@@ -339,7 +342,8 @@
       "best_bet_edge_vs_novig": 0.0304,
       "full_kelly_pct": 0.0325,
       "full_kelly_exec": 0.0604,
-      "stake_pct_bankroll": 0.0151
+      "stake_pct_bankroll": 0.0151,
+      "_locked": true
     },
     {
       "away_team": "OTT",
@@ -396,7 +400,8 @@
       "full_kelly_exec": 0.3426,
       "stake_pct_bankroll": 0.0192,
       "stake_pct_pre_cap": 0.02,
-      "slate_scaled": true
+      "slate_scaled": true,
+      "_locked": true
     },
     {
       "away_team": "WSH",
@@ -443,7 +448,8 @@
       "vegas_away_prob_novig": 0.552,
       "market_overround": -0.008,
       "home_edge_vs_novig": -0.0122,
-      "away_edge_vs_novig": 0.0122
+      "away_edge_vs_novig": 0.0122,
+      "_locked": true
     },
     {
       "away_team": "NYI",
@@ -500,7 +506,8 @@
       "full_kelly_exec": 0.0721,
       "stake_pct_bankroll": 0.0173,
       "stake_pct_pre_cap": 0.018,
-      "slate_scaled": true
+      "slate_scaled": true,
+      "_locked": true
     },
     {
       "away_team": "UTA",
@@ -557,7 +564,8 @@
       "full_kelly_exec": 0.2347,
       "stake_pct_bankroll": 0.0192,
       "stake_pct_pre_cap": 0.02,
-      "slate_scaled": true
+      "slate_scaled": true,
+      "_locked": true
     },
     {
       "away_team": "S.J",
@@ -597,9 +605,9 @@
       "best_bet_odds": -220,
       "best_bet_ev": 0.0589,
       "kelly_pct": 0.0648,
-      "recommended_units": 1.92,
+      "recommended_units": 1.89,
       "confidence": "HIGH",
-      "recommendation": "COL ML (-220) \u2014 1.92u | EV: 5.9% | edge vs fair: +5.1pp",
+      "recommendation": "COL ML (-220) \u2014 1.89u | EV: 5.9% | edge vs fair: +5.1pp",
       "vegas_home_prob_novig": 0.6771,
       "vegas_away_prob_novig": 0.3229,
       "market_overround": 0.0154,
@@ -612,7 +620,7 @@
       "best_bet_edge_vs_novig": 0.0509,
       "full_kelly_pct": 0.1296,
       "full_kelly_exec": 0.1487,
-      "stake_pct_bankroll": 0.0192,
+      "stake_pct_bankroll": 0.0189,
       "stake_pct_pre_cap": 0.02,
       "slate_scaled": true
     },
@@ -701,9 +709,9 @@
       "best_bet_odds": 145,
       "best_bet_ev": 0.1466,
       "kelly_pct": 0.0505,
-      "recommended_units": 1.92,
+      "recommended_units": 1.89,
       "confidence": "HIGH",
-      "recommendation": "SEA ML (+145) \u2014 1.92u | EV: 14.7% | edge vs fair: +6.9pp",
+      "recommendation": "SEA ML (+145) \u2014 1.89u | EV: 14.7% | edge vs fair: +6.9pp",
       "vegas_home_prob_novig": 0.3988,
       "vegas_away_prob_novig": 0.6012,
       "market_overround": 0.0235,
@@ -716,7 +724,7 @@
       "best_bet_edge_vs_novig": 0.0692,
       "full_kelly_pct": 0.1011,
       "full_kelly_exec": 0.1122,
-      "stake_pct_bankroll": 0.0192,
+      "stake_pct_bankroll": 0.0189,
       "stake_pct_pre_cap": 0.02,
       "slate_scaled": true
     }

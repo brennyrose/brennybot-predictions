@@ -1,20 +1,53 @@
 {
-  "generated_at": "2026-11-28 20:45:03",
+  "generated_at": "2026-11-29 10:00:04",
   "season": "2026-27",
   "model_version": "v2.2",
   "disclaimer": "Bets are picks with a 2-4 point edge (current rules, applied to the whole history; 4+ point edges are flags, not bets). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
   "breakeven": 0.5238,
-  "games_logged": 284,
-  "games_graded": 279,
-  "open_bets": [],
+  "games_logged": 294,
+  "games_graded": 284,
+  "open_bets": [
+    {
+      "date": "2026-11-29",
+      "commence": "2026-11-29T20:40:00Z",
+      "matchup": "Miami Heat @ Cleveland Cavaliers",
+      "team": "Cleveland Cavaliers",
+      "spread": 1.5,
+      "price": -114,
+      "book": "DraftKings",
+      "edge": 3.3,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-11-29",
+      "commence": "2026-11-30T01:40:00Z",
+      "matchup": "Los Angeles Clippers @ Golden State Warriors",
+      "team": "Los Angeles Clippers",
+      "spread": 2.5,
+      "price": -103,
+      "book": "DraftKings",
+      "edge": 2.1,
+      "confidence": "MEDIUM",
+      "locked": false
+    }
+  ],
   "open_flags": [
     {
-      "date": "2026-11-28",
-      "matchup": "Philadelphia 76ers @ Houston Rockets",
-      "team": "Houston Rockets",
-      "spread": -13.5,
-      "edge": 5.1,
-      "locked": true
+      "date": "2026-11-29",
+      "matchup": "Orlando Magic @ Detroit Pistons",
+      "team": "Orlando Magic",
+      "spread": 4.5,
+      "edge": 5.2,
+      "locked": false
+    },
+    {
+      "date": "2026-11-29",
+      "matchup": "Atlanta Hawks @ New York Knicks",
+      "team": "New York Knicks",
+      "spread": -5.5,
+      "edge": 4.3,
+      "locked": false
     }
   ],
   "rules": {
@@ -1368,24 +1401,37 @@
     },
     "flags": {
       "summary": {
-        "bets": 107,
-        "wins": 53,
+        "bets": 108,
+        "wins": 54,
         "losses": 54,
         "pushes": 0,
-        "win_pct": 0.4953,
-        "units_pl": -6.14,
-        "roi": -0.0574,
+        "win_pct": 0.5,
+        "units_pl": -5.21,
+        "roi": -0.0483,
         "avg_edge": 5.45
       },
       "movement": {
-        "n": 100,
-        "mean": 0.0,
-        "toward": 20,
+        "n": 101,
+        "mean": 0.01,
+        "toward": 21,
         "against": 20,
         "flat": 60,
         "thin": true
       },
       "recent": [
+        {
+          "date": "2026-11-28",
+          "matchup": "Philadelphia 76ers @ Houston Rockets",
+          "team": "Houston Rockets",
+          "spread": -13.5,
+          "price": -108,
+          "edge": 5.1,
+          "confidence": "FLAG",
+          "score": "93-131",
+          "result": "W",
+          "pl": 0.93,
+          "version": "v2.2"
+        },
         {
           "date": "2026-11-27",
           "matchup": "Dallas Mavericks @ Phoenix Suns",
@@ -1501,19 +1547,6 @@
           "score": "124-131",
           "result": "W",
           "pl": 0.91,
-          "version": "v2.2"
-        },
-        {
-          "date": "2026-11-15",
-          "matchup": "Charlotte Hornets @ Los Angeles Clippers",
-          "team": "Los Angeles Clippers",
-          "spread": 1.5,
-          "price": -117,
-          "edge": 4.4,
-          "confidence": "FLAG",
-          "score": "105-113",
-          "result": "W",
-          "pl": 0.85,
           "version": "v2.2"
         }
       ]
@@ -1638,35 +1671,35 @@
   },
   "status": "ok",
   "predictions": {
-    "n": 279,
-    "model_mae": 10.768,
-    "vegas_mae": 10.78,
-    "dt_mae": 10.7,
-    "dt_n": 279,
-    "model_su": 0.7112,
-    "vegas_su": 0.6918,
-    "model_home_bias": 0.63,
-    "vegas_home_bias": 0.07,
-    "avg_home_margin": 1.48,
+    "n": 284,
+    "model_mae": 10.829,
+    "vegas_mae": 10.863,
+    "dt_mae": 10.775,
+    "dt_n": 284,
+    "model_su": 0.7057,
+    "vegas_su": 0.6866,
+    "model_home_bias": 0.57,
+    "vegas_home_bias": 0.0,
+    "avg_home_margin": 1.53,
     "ats_all": {
-      "n": 276,
-      "wins": 142,
-      "win_pct": 0.5145
+      "n": 281,
+      "wins": 146,
+      "win_pct": 0.5196
     },
-    "home_side_share": 0.5797,
+    "home_side_share": 0.5836,
     "beating_market": true,
     "by_edge": [
       {
         "label": "0-1 pts",
-        "n": 73,
-        "win_pct": 0.5205,
-        "roi": -0.0062
+        "n": 74,
+        "win_pct": 0.527,
+        "roi": 0.0061
       },
       {
         "label": "1-2 pts",
-        "n": 77,
-        "win_pct": 0.4935,
-        "roi": -0.0579
+        "n": 80,
+        "win_pct": 0.5,
+        "roi": -0.0455
       },
       {
         "label": "2-3 pts",
@@ -1688,9 +1721,9 @@
       },
       {
         "label": "5+ pts",
-        "n": 25,
-        "win_pct": 0.68,
-        "roi": 0.2982
+        "n": 26,
+        "win_pct": 0.6923,
+        "roi": 0.3217
       }
     ]
   },
@@ -2402,24 +2435,37 @@
   },
   "flags": {
     "summary": {
-      "bets": 46,
-      "wins": 30,
+      "bets": 47,
+      "wins": 31,
       "losses": 16,
       "pushes": 0,
-      "win_pct": 0.6522,
-      "units_pl": 10.95,
-      "roi": 0.2381,
+      "win_pct": 0.6596,
+      "units_pl": 11.88,
+      "roi": 0.2527,
       "avg_edge": 5.27
     },
     "movement": {
-      "n": 45,
-      "mean": 0.38,
-      "toward": 13,
+      "n": 46,
+      "mean": 0.39,
+      "toward": 14,
       "against": 6,
       "flat": 26,
       "thin": true
     },
     "recent": [
+      {
+        "date": "2026-11-28",
+        "matchup": "Philadelphia 76ers @ Houston Rockets",
+        "team": "Houston Rockets",
+        "spread": -13.5,
+        "price": -108,
+        "edge": 5.1,
+        "confidence": "FLAG",
+        "score": "93-131",
+        "result": "W",
+        "pl": 0.93,
+        "version": "v2.2"
+      },
       {
         "date": "2026-11-27",
         "matchup": "Dallas Mavericks @ Phoenix Suns",
@@ -2535,19 +2581,6 @@
         "score": "124-131",
         "result": "W",
         "pl": 0.91,
-        "version": "v2.2"
-      },
-      {
-        "date": "2026-11-15",
-        "matchup": "Charlotte Hornets @ Los Angeles Clippers",
-        "team": "Los Angeles Clippers",
-        "spread": 1.5,
-        "price": -117,
-        "edge": 4.4,
-        "confidence": "FLAG",
-        "score": "105-113",
-        "result": "W",
-        "pl": 0.85,
         "version": "v2.2"
       }
     ]

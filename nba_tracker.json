@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 10:00:04",
+  "generated_at": "2026-12-01 18:15:06",
   "season": "2026-27",
   "model_version": "v2.2",
   "disclaimer": "Bets are picks with a 2-4 point edge (current rules, applied to the whole history; 4+ point edges are flags, not bets). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
@@ -9,25 +9,25 @@
   "open_bets": [
     {
       "date": "2026-12-01",
-      "commence": "2026-12-02T00:10:00Z",
-      "matchup": "Memphis Grizzlies @ Philadelphia 76ers",
-      "team": "Memphis Grizzlies",
-      "spread": 4.5,
-      "price": -110,
-      "book": "FanDuel",
-      "edge": 3.3,
+      "commence": "2026-12-02T01:40:00Z",
+      "matchup": "Toronto Raptors @ Houston Rockets",
+      "team": "Houston Rockets",
+      "spread": -5.5,
+      "price": -115,
+      "book": "DraftKings",
+      "edge": 3.4,
       "confidence": "MEDIUM",
       "locked": false
     },
     {
       "date": "2026-12-01",
-      "commence": "2026-12-02T04:10:00Z",
-      "matchup": "Minnesota Timberwolves @ Portland Trail Blazers",
-      "team": "Portland Trail Blazers",
-      "spread": -2.5,
-      "price": -116,
-      "book": "DraftKings",
-      "edge": 2.8,
+      "commence": "2026-12-02T00:40:00Z",
+      "matchup": "Atlanta Hawks @ Miami Heat",
+      "team": "Miami Heat",
+      "spread": -3.5,
+      "price": -102,
+      "book": "BetMGM",
+      "edge": 2.7,
       "confidence": "MEDIUM",
       "locked": false
     },
@@ -37,31 +37,26 @@
       "matchup": "Utah Jazz @ Golden State Warriors",
       "team": "Utah Jazz",
       "spread": 4.5,
-      "price": -114,
+      "price": -112,
       "book": "FanDuel",
       "edge": 2.6,
       "confidence": "MEDIUM",
       "locked": false
-    }
-  ],
-  "open_flags": [
-    {
-      "date": "2026-12-01",
-      "matchup": "Toronto Raptors @ Houston Rockets",
-      "team": "Houston Rockets",
-      "spread": -5.5,
-      "edge": 5.8,
-      "locked": false
     },
     {
       "date": "2026-12-01",
-      "matchup": "Atlanta Hawks @ Miami Heat",
-      "team": "Miami Heat",
-      "spread": -1.5,
-      "edge": 4.8,
+      "commence": "2026-12-02T00:10:00Z",
+      "matchup": "Memphis Grizzlies @ Philadelphia 76ers",
+      "team": "Memphis Grizzlies",
+      "spread": 3.5,
+      "price": -105,
+      "book": "BetMGM",
+      "edge": 2.3,
+      "confidence": "MEDIUM",
       "locked": false
     }
   ],
+  "open_flags": [],
   "rules": {
     "edge_min": 2.0,
     "edge_flag": 4.0

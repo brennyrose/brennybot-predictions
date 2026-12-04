@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 18:20:04",
+  "generated_at": "2026-12-03 20:10:03",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -48,7 +48,8 @@
       "vegas_away_prob_novig": 0.5817,
       "market_overround": 0.0174,
       "home_edge_vs_novig": -0.0037,
-      "away_edge_vs_novig": 0.0037
+      "away_edge_vs_novig": 0.0037,
+      "_locked": true
     },
     {
       "away_team": "N.J",
@@ -103,7 +104,8 @@
       "best_bet_edge_vs_novig": 0.1604,
       "full_kelly_pct": 0.2699,
       "full_kelly_exec": 0.2821,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "COL",
@@ -158,7 +160,8 @@
       "best_bet_edge_vs_novig": 0.0377,
       "full_kelly_pct": 0.0528,
       "full_kelly_exec": 0.0794,
-      "stake_pct_bankroll": 0.0199
+      "stake_pct_bankroll": 0.0199,
+      "_locked": true
     },
     {
       "away_team": "S.J",
@@ -213,7 +216,8 @@
       "best_bet_edge_vs_novig": 0.0669,
       "full_kelly_pct": 0.1279,
       "full_kelly_exec": 0.1625,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "CBJ",
@@ -268,7 +272,8 @@
       "best_bet_edge_vs_novig": 0.0308,
       "full_kelly_pct": 0.0787,
       "full_kelly_exec": 0.102,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "NYI",
@@ -323,7 +328,8 @@
       "best_bet_edge_vs_novig": 0.0374,
       "full_kelly_pct": 0.0491,
       "full_kelly_exec": 0.0693,
-      "stake_pct_bankroll": 0.0173
+      "stake_pct_bankroll": 0.0173,
+      "_locked": true
     },
     {
       "away_team": "CHI",
@@ -378,7 +384,8 @@
       "best_bet_edge_vs_novig": 0.0499,
       "full_kelly_pct": 0.0659,
       "full_kelly_exec": 0.0752,
-      "stake_pct_bankroll": 0.0188
+      "stake_pct_bankroll": 0.0188,
+      "_locked": true
     },
     {
       "away_team": "BUF",
@@ -433,7 +440,8 @@
       "best_bet_edge_vs_novig": 0.0494,
       "full_kelly_pct": 0.0664,
       "full_kelly_exec": 0.0816,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "WSH",
@@ -480,7 +488,8 @@
       "vegas_away_prob_novig": 0.4797,
       "market_overround": 0.0321,
       "home_edge_vs_novig": -0.0135,
-      "away_edge_vs_novig": 0.0135
+      "away_edge_vs_novig": 0.0135,
+      "_locked": true
     },
     {
       "away_team": "DAL",

@@ -1,12 +1,25 @@
 {
-  "generated_at": "2026-12-03 20:45:03",
+  "generated_at": "2026-12-04 10:00:04",
   "season": "2026-27",
   "model_version": "v2.2",
   "disclaimer": "Bets are picks with a 2-4 point edge (current rules, applied to the whole history; 4+ point edges are flags, not bets). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
   "breakeven": 0.5238,
-  "games_logged": 323,
-  "games_graded": 320,
-  "open_bets": [],
+  "games_logged": 325,
+  "games_graded": 323,
+  "open_bets": [
+    {
+      "date": "2026-12-04",
+      "commence": "2026-12-05T00:10:00Z",
+      "matchup": "Philadelphia 76ers @ Atlanta Hawks",
+      "team": "Atlanta Hawks",
+      "spread": 1.5,
+      "price": -110,
+      "book": "DraftKings",
+      "edge": 3.0,
+      "confidence": "MEDIUM",
+      "locked": false
+    }
+  ],
   "open_flags": [],
   "rules": {
     "edge_min": 2.0,
@@ -1665,35 +1678,35 @@
   },
   "status": "ok",
   "predictions": {
-    "n": 320,
-    "model_mae": 10.761,
-    "vegas_mae": 10.759,
-    "dt_mae": 10.634,
-    "dt_n": 320,
-    "model_su": 0.6887,
-    "vegas_su": 0.675,
-    "model_home_bias": 0.65,
-    "vegas_home_bias": 0.16,
-    "avg_home_margin": 1.35,
+    "n": 323,
+    "model_mae": 10.705,
+    "vegas_mae": 10.707,
+    "dt_mae": 10.575,
+    "dt_n": 323,
+    "model_su": 0.6916,
+    "vegas_su": 0.678,
+    "model_home_bias": 0.69,
+    "vegas_home_bias": 0.2,
+    "avg_home_margin": 1.34,
     "ats_all": {
-      "n": 317,
-      "wins": 164,
-      "win_pct": 0.5174
+      "n": 320,
+      "wins": 166,
+      "win_pct": 0.5188
     },
-    "home_side_share": 0.5804,
-    "beating_market": false,
+    "home_side_share": 0.5781,
+    "beating_market": true,
     "by_edge": [
       {
         "label": "0-1 pts",
-        "n": 80,
-        "win_pct": 0.5125,
-        "roi": -0.0216
+        "n": 82,
+        "win_pct": 0.5122,
+        "roi": -0.0222
       },
       {
         "label": "1-2 pts",
-        "n": 88,
-        "win_pct": 0.4886,
-        "roi": -0.0671
+        "n": 89,
+        "win_pct": 0.4944,
+        "roi": -0.0562
       },
       {
         "label": "2-3 pts",

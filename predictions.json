@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 18:15",
+  "generated_at": "2026-12-04 20:45",
   "ratings_file": "Dunks & Threes API (automated)",
   "model_version": "BrennyBot Smart Model v2.2",
   "pipeline_version": "2.2.0",
@@ -64,7 +64,8 @@
       "dt_win_prob": 0.533,
       "model_version": "v2.2",
       "home_abbrev": "ATL",
-      "away_abbrev": "PHI"
+      "away_abbrev": "PHI",
+      "_locked": true
     },
     {
       "home_team": "Dallas Mavericks",
@@ -76,8 +77,8 @@
       "model_spread": 10.4,
       "ratings_spread": 10.7,
       "edge": 1.9,
-      "home_rating": -1.9,
-      "away_rating": 11.0,
+      "home_rating": -1.8,
+      "away_rating": 11.1,
       "home_hca": 2.5,
       "hca_default": 2.25,
       "home_recent_perf": 0,
@@ -102,9 +103,9 @@
       "spread_price": -112,
       "books_count": 8,
       "dt_spread": 8.9,
-      "dt_total": 223.4,
+      "dt_total": 223.3,
       "dt_home_score": 107.2,
-      "dt_away_score": 116.2,
+      "dt_away_score": 116.1,
       "dt_win_prob": 0.23,
       "model_version": "v2.2",
       "home_abbrev": "DAL",

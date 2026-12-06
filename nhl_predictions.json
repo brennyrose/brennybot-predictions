@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 18:20:08",
+  "generated_at": "2026-12-05 20:10:04",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -320,7 +320,8 @@
       "best_bet_edge_vs_novig": 0.1726,
       "full_kelly_pct": 0.2788,
       "full_kelly_exec": 0.2885,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "COL",
@@ -375,7 +376,8 @@
       "best_bet_edge_vs_novig": 0.0308,
       "full_kelly_pct": 0.0354,
       "full_kelly_exec": 0.049,
-      "stake_pct_bankroll": 0.0123
+      "stake_pct_bankroll": 0.0123,
+      "_locked": true
     },
     {
       "away_team": "TOR",
@@ -430,7 +432,8 @@
       "best_bet_edge_vs_novig": 0.1003,
       "full_kelly_pct": 0.3084,
       "full_kelly_exec": 0.3351,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "WPG",
@@ -485,7 +488,8 @@
       "best_bet_edge_vs_novig": 0.0361,
       "full_kelly_pct": 0.0501,
       "full_kelly_exec": 0.0571,
-      "stake_pct_bankroll": 0.0143
+      "stake_pct_bankroll": 0.0143,
+      "_locked": true
     },
     {
       "away_team": "PHI",
@@ -540,7 +544,8 @@
       "best_bet_edge_vs_novig": 0.0525,
       "full_kelly_pct": 0.131,
       "full_kelly_exec": 0.1408,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "UTA",

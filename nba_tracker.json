@@ -1,13 +1,59 @@
 {
-  "generated_at": "2026-12-05 20:45:13",
+  "generated_at": "2026-12-06 10:00:04",
   "season": "2026-27",
   "model_version": "v2.2",
   "disclaimer": "Bets are picks with a 2-4 point edge (current rules, applied to the whole history; 4+ point edges are flags, not bets). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
   "breakeven": 0.5238,
-  "games_logged": 327,
-  "games_graded": 325,
-  "open_bets": [],
-  "open_flags": [],
+  "games_logged": 334,
+  "games_graded": 327,
+  "open_bets": [
+    {
+      "date": "2026-12-06",
+      "commence": "2026-12-07T00:10:00Z",
+      "matchup": "Los Angeles Clippers @ Minnesota Timberwolves",
+      "team": "Los Angeles Clippers",
+      "spread": 8.5,
+      "price": -108,
+      "book": "DraftKings",
+      "edge": 2.9,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-06",
+      "commence": "2026-12-06T23:10:00Z",
+      "matchup": "Washington Wizards @ New York Knicks",
+      "team": "New York Knicks",
+      "spread": -10.5,
+      "price": -102,
+      "book": "BetMGM",
+      "edge": 2.8,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-06",
+      "commence": "2026-12-06T22:10:00Z",
+      "matchup": "Milwaukee Bucks @ Utah Jazz",
+      "team": "Utah Jazz",
+      "spread": -2.5,
+      "price": -112,
+      "book": "BetMGM",
+      "edge": 2.1,
+      "confidence": "MEDIUM",
+      "locked": false
+    }
+  ],
+  "open_flags": [
+    {
+      "date": "2026-12-06",
+      "matchup": "Sacramento Kings @ Denver Nuggets",
+      "team": "Denver Nuggets",
+      "spread": -13.5,
+      "edge": 4.6,
+      "locked": false
+    }
+  ],
   "rules": {
     "edge_min": 2.0,
     "edge_flag": 4.0
@@ -1674,35 +1720,35 @@
   },
   "status": "ok",
   "predictions": {
-    "n": 325,
-    "model_mae": 10.672,
-    "vegas_mae": 10.678,
-    "dt_mae": 10.541,
-    "dt_n": 325,
-    "model_su": 0.6935,
-    "vegas_su": 0.6769,
-    "model_home_bias": 0.65,
-    "vegas_home_bias": 0.16,
-    "avg_home_margin": 1.34,
+    "n": 327,
+    "model_mae": 10.684,
+    "vegas_mae": 10.696,
+    "dt_mae": 10.561,
+    "dt_n": 327,
+    "model_su": 0.6923,
+    "vegas_su": 0.6758,
+    "model_home_bias": 0.73,
+    "vegas_home_bias": 0.25,
+    "avg_home_margin": 1.24,
     "ats_all": {
-      "n": 322,
-      "wins": 167,
-      "win_pct": 0.5186
+      "n": 324,
+      "wins": 169,
+      "win_pct": 0.5216
     },
-    "home_side_share": 0.5776,
+    "home_side_share": 0.5741,
     "beating_market": true,
     "by_edge": [
       {
         "label": "0-1 pts",
-        "n": 82,
-        "win_pct": 0.5122,
-        "roi": -0.0222
+        "n": 83,
+        "win_pct": 0.5181,
+        "roi": -0.011
       },
       {
         "label": "1-2 pts",
-        "n": 90,
-        "win_pct": 0.4889,
-        "roi": -0.0667
+        "n": 91,
+        "win_pct": 0.4945,
+        "roi": -0.0559
       },
       {
         "label": "2-3 pts",

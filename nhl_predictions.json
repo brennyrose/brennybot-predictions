@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 18:20:03",
+  "generated_at": "2026-12-06 20:10:03",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -160,7 +160,8 @@
       "best_bet_edge_vs_novig": 0.0771,
       "full_kelly_pct": 0.1392,
       "full_kelly_exec": 0.158,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "EDM",
@@ -215,7 +216,8 @@
       "best_bet_edge_vs_novig": 0.0926,
       "full_kelly_pct": 0.1288,
       "full_kelly_exec": 0.1373,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "WPG",
@@ -270,7 +272,8 @@
       "best_bet_edge_vs_novig": 0.059,
       "full_kelly_pct": 0.1083,
       "full_kelly_exec": 0.1346,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "BUF",
@@ -317,7 +320,8 @@
       "vegas_away_prob_novig": 0.605,
       "market_overround": 0.0291,
       "home_edge_vs_novig": 0.0135,
-      "away_edge_vs_novig": -0.0135
+      "away_edge_vs_novig": -0.0135,
+      "_locked": true
     }
   ],
   "odds_api_remaining": 455

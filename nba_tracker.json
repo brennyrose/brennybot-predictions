@@ -1,22 +1,26 @@
 {
-  "generated_at": "2026-12-07 20:45:04",
+  "generated_at": "2026-12-08 10:00:04",
   "season": "2026-27",
   "model_version": "v2.2",
   "disclaimer": "Bets are picks with a 2-4 point edge (current rules, applied to the whole history; 4+ point edges are flags, not bets). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
   "breakeven": 0.5238,
-  "games_logged": 338,
-  "games_graded": 334,
-  "open_bets": [],
-  "open_flags": [
+  "games_logged": 340,
+  "games_graded": 338,
+  "open_bets": [
     {
-      "date": "2026-12-07",
-      "matchup": "Miami Heat @ Indiana Pacers",
-      "team": "Indiana Pacers",
-      "spread": -3.5,
-      "edge": 4.3,
-      "locked": true
+      "date": "2026-12-08",
+      "commence": "2026-12-09T00:10:00Z",
+      "matchup": "Boston Celtics @ Atlanta Hawks",
+      "team": "Boston Celtics",
+      "spread": -5.5,
+      "price": -103,
+      "book": "DraftKings",
+      "edge": 3.5,
+      "confidence": "MEDIUM",
+      "locked": false
     }
   ],
+  "open_flags": [],
   "rules": {
     "edge_min": 2.0,
     "edge_flag": 4.0
@@ -1422,24 +1426,37 @@
     },
     "flags": {
       "summary": {
-        "bets": 116,
-        "wins": 59,
+        "bets": 117,
+        "wins": 60,
         "losses": 57,
         "pushes": 0,
-        "win_pct": 0.5086,
-        "units_pl": -3.7,
-        "roi": -0.0319,
-        "avg_edge": 5.42
+        "win_pct": 0.5128,
+        "units_pl": -2.86,
+        "roi": -0.0245,
+        "avg_edge": 5.41
       },
       "movement": {
-        "n": 109,
-        "mean": 0.0,
-        "toward": 22,
+        "n": 110,
+        "mean": 0.02,
+        "toward": 23,
         "against": 22,
         "flat": 65,
         "thin": true
       },
       "recent": [
+        {
+          "date": "2026-12-07",
+          "matchup": "Miami Heat @ Indiana Pacers",
+          "team": "Indiana Pacers",
+          "spread": -3.5,
+          "price": -120,
+          "edge": 4.3,
+          "confidence": "FLAG",
+          "score": "110-138",
+          "result": "W",
+          "pl": 0.83,
+          "version": "v2.2"
+        },
         {
           "date": "2026-12-06",
           "matchup": "Los Angeles Clippers @ Minnesota Timberwolves",
@@ -1555,19 +1572,6 @@
           "score": "93-131",
           "result": "W",
           "pl": 0.93,
-          "version": "v2.2"
-        },
-        {
-          "date": "2026-11-27",
-          "matchup": "Dallas Mavericks @ Phoenix Suns",
-          "team": "Phoenix Suns",
-          "spread": -3.5,
-          "price": -105,
-          "edge": 5.5,
-          "confidence": "FLAG",
-          "score": "113-109",
-          "result": "L",
-          "pl": -1.0,
           "version": "v2.2"
         }
       ]
@@ -1692,22 +1696,22 @@
   },
   "status": "ok",
   "predictions": {
-    "n": 334,
-    "model_mae": 10.651,
-    "vegas_mae": 10.671,
-    "dt_mae": 10.525,
-    "dt_n": 334,
-    "model_su": 0.6898,
-    "vegas_su": 0.6737,
+    "n": 338,
+    "model_mae": 10.672,
+    "vegas_mae": 10.71,
+    "dt_mae": 10.557,
+    "dt_n": 338,
+    "model_su": 0.6905,
+    "vegas_su": 0.6746,
     "model_home_bias": 0.77,
-    "vegas_home_bias": 0.28,
-    "avg_home_margin": 1.31,
+    "vegas_home_bias": 0.29,
+    "avg_home_margin": 1.32,
     "ats_all": {
-      "n": 331,
-      "wins": 174,
-      "win_pct": 0.5257
+      "n": 335,
+      "wins": 177,
+      "win_pct": 0.5284
     },
-    "home_side_share": 0.574,
+    "home_side_share": 0.5731,
     "beating_market": true,
     "by_edge": [
       {
@@ -1718,9 +1722,9 @@
       },
       {
         "label": "1-2 pts",
-        "n": 93,
-        "win_pct": 0.5054,
-        "roi": -0.0352
+        "n": 96,
+        "win_pct": 0.5104,
+        "roi": -0.0256
       },
       {
         "label": "2-3 pts",
@@ -1736,9 +1740,9 @@
       },
       {
         "label": "4-5 pts",
-        "n": 26,
-        "win_pct": 0.6538,
-        "roi": 0.2483
+        "n": 27,
+        "win_pct": 0.6667,
+        "roi": 0.2727
       },
       {
         "label": "5+ pts",
@@ -2498,24 +2502,37 @@
   },
   "flags": {
     "summary": {
-      "bets": 55,
-      "wins": 36,
+      "bets": 56,
+      "wins": 37,
       "losses": 19,
       "pushes": 0,
-      "win_pct": 0.6545,
-      "units_pl": 13.39,
-      "roi": 0.2435,
-      "avg_edge": 5.24
+      "win_pct": 0.6607,
+      "units_pl": 14.23,
+      "roi": 0.2541,
+      "avg_edge": 5.23
     },
     "movement": {
-      "n": 54,
-      "mean": 0.31,
-      "toward": 15,
+      "n": 55,
+      "mean": 0.35,
+      "toward": 16,
       "against": 8,
       "flat": 31,
       "thin": true
     },
     "recent": [
+      {
+        "date": "2026-12-07",
+        "matchup": "Miami Heat @ Indiana Pacers",
+        "team": "Indiana Pacers",
+        "spread": -3.5,
+        "price": -120,
+        "edge": 4.3,
+        "confidence": "FLAG",
+        "score": "110-138",
+        "result": "W",
+        "pl": 0.83,
+        "version": "v2.2"
+      },
       {
         "date": "2026-12-06",
         "matchup": "Los Angeles Clippers @ Minnesota Timberwolves",
@@ -2631,19 +2648,6 @@
         "score": "93-131",
         "result": "W",
         "pl": 0.93,
-        "version": "v2.2"
-      },
-      {
-        "date": "2026-11-27",
-        "matchup": "Dallas Mavericks @ Phoenix Suns",
-        "team": "Phoenix Suns",
-        "spread": -3.5,
-        "price": -105,
-        "edge": 5.5,
-        "confidence": "FLAG",
-        "score": "113-109",
-        "result": "L",
-        "pl": -1.0,
         "version": "v2.2"
       }
     ]

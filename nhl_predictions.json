@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 18:20:03",
+  "generated_at": "2026-12-09 20:10:03",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -56,7 +56,8 @@
       "best_bet_edge_vs_novig": 0.0599,
       "full_kelly_pct": 0.1357,
       "full_kelly_exec": 0.1544,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "TOR",
@@ -111,7 +112,8 @@
       "best_bet_edge_vs_novig": 0.0529,
       "full_kelly_pct": 0.118,
       "full_kelly_exec": 0.1351,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "S.J",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 10:00:04",
+  "generated_at": "2026-12-10 18:15:03",
   "season": "2026-27",
   "model_version": "v2.2",
   "disclaimer": "Bets are picks with a 2-4 point edge (current rules, applied to the whole history; 4+ point edges are flags, not bets). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
@@ -13,33 +13,9 @@
       "matchup": "Chicago Bulls @ Orlando Magic",
       "team": "Orlando Magic",
       "spread": -8.5,
-      "price": 100,
-      "book": "BetMGM",
-      "edge": 3.2,
-      "confidence": "MEDIUM",
-      "locked": false
-    },
-    {
-      "date": "2026-12-10",
-      "commence": "2026-12-11T00:10:00Z",
-      "matchup": "Indiana Pacers @ Washington Wizards",
-      "team": "Indiana Pacers",
-      "spread": -4.5,
-      "price": -114,
+      "price": -112,
       "book": "FanDuel",
-      "edge": 2.2,
-      "confidence": "MEDIUM",
-      "locked": false
-    },
-    {
-      "date": "2026-12-10",
-      "commence": "2026-12-11T00:40:00Z",
-      "matchup": "New Orleans Pelicans @ Brooklyn Nets",
-      "team": "Brooklyn Nets",
-      "spread": -1.5,
-      "price": -101,
-      "book": "DraftKings",
-      "edge": 2.2,
+      "edge": 3.2,
       "confidence": "MEDIUM",
       "locked": false
     },
@@ -49,14 +25,31 @@
       "matchup": "Toronto Raptors @ Milwaukee Bucks",
       "team": "Toronto Raptors",
       "spread": -6.5,
-      "price": -112,
+      "price": -116,
       "book": "DraftKings",
       "edge": 2.0,
       "confidence": "MEDIUM",
       "locked": false
     }
   ],
-  "open_flags": [],
+  "open_flags": [
+    {
+      "date": "2026-12-10",
+      "matchup": "New Orleans Pelicans @ Brooklyn Nets",
+      "team": "Brooklyn Nets",
+      "spread": 1.5,
+      "edge": 5.2,
+      "locked": false
+    },
+    {
+      "date": "2026-12-10",
+      "matchup": "New York Knicks @ Charlotte Hornets",
+      "team": "Charlotte Hornets",
+      "spread": 4.5,
+      "edge": 4.1,
+      "locked": false
+    }
+  ],
   "rules": {
     "edge_min": 2.0,
     "edge_flag": 4.0

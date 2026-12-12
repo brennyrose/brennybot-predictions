@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 18:20:03",
+  "generated_at": "2026-12-11 20:10:03",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -48,7 +48,8 @@
       "vegas_away_prob_novig": 0.4643,
       "market_overround": 0.0065,
       "home_edge_vs_novig": -0.0005,
-      "away_edge_vs_novig": 0.0005
+      "away_edge_vs_novig": 0.0005,
+      "_locked": true
     },
     {
       "away_team": "CGY",
@@ -95,7 +96,8 @@
       "vegas_away_prob_novig": 0.3586,
       "market_overround": 0.0215,
       "home_edge_vs_novig": 0.0021,
-      "away_edge_vs_novig": -0.0021
+      "away_edge_vs_novig": -0.0021,
+      "_locked": true
     },
     {
       "away_team": "NYI",
@@ -150,7 +152,8 @@
       "best_bet_edge_vs_novig": 0.065,
       "full_kelly_pct": 0.2243,
       "full_kelly_exec": 0.2805,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "L.A",

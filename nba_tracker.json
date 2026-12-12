@@ -1,27 +1,40 @@
 {
-  "generated_at": "2026-12-12 10:00:04",
+  "generated_at": "2026-12-12 18:15:04",
   "season": "2026-27",
   "model_version": "v2.2",
   "disclaimer": "Bets are picks with a 2-4 point edge (current rules, applied to the whole history; 4+ point edges are flags, not bets). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
   "breakeven": 0.5238,
   "games_logged": 362,
   "games_graded": 354,
-  "open_bets": [],
-  "open_flags": [
+  "open_bets": [
     {
       "date": "2026-12-12",
-      "matchup": "Orlando Magic @ Philadelphia 76ers",
-      "team": "Orlando Magic",
-      "spread": 3.5,
-      "edge": 7.0,
+      "commence": "2026-12-13T01:40:00Z",
+      "matchup": "New York Knicks @ Miami Heat",
+      "team": "New York Knicks",
+      "spread": 2.5,
+      "price": -108,
+      "book": "DraftKings",
+      "edge": 2.4,
+      "confidence": "MEDIUM",
       "locked": false
-    },
+    }
+  ],
+  "open_flags": [
     {
       "date": "2026-12-12",
       "matchup": "Atlanta Hawks @ Portland Trail Blazers",
       "team": "Portland Trail Blazers",
       "spread": -1.5,
       "edge": 5.4,
+      "locked": false
+    },
+    {
+      "date": "2026-12-12",
+      "matchup": "Orlando Magic @ Philadelphia 76ers",
+      "team": "Orlando Magic",
+      "spread": 1.5,
+      "edge": 5.0,
       "locked": false
     },
     {

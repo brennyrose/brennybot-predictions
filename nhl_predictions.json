@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 18:20:03",
+  "generated_at": "2026-12-12 20:10:03",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -272,7 +272,8 @@
       "vegas_away_prob_novig": 0.4598,
       "market_overround": 0.0211,
       "home_edge_vs_novig": 0.0193,
-      "away_edge_vs_novig": -0.0193
+      "away_edge_vs_novig": -0.0193,
+      "_locked": true
     },
     {
       "away_team": "VGK",
@@ -327,7 +328,8 @@
       "best_bet_edge_vs_novig": 0.0535,
       "full_kelly_pct": 0.0789,
       "full_kelly_exec": 0.0926,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "EDM",
@@ -374,7 +376,8 @@
       "vegas_away_prob_novig": 0.4369,
       "market_overround": 0.0265,
       "home_edge_vs_novig": -0.0064,
-      "away_edge_vs_novig": 0.0064
+      "away_edge_vs_novig": 0.0064,
+      "_locked": true
     },
     {
       "away_team": "FLA",
@@ -429,7 +432,8 @@
       "best_bet_edge_vs_novig": 0.0692,
       "full_kelly_pct": 0.0992,
       "full_kelly_exec": 0.1072,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "UTA",
@@ -476,7 +480,8 @@
       "vegas_away_prob_novig": 0.6563,
       "market_overround": 0.0208,
       "home_edge_vs_novig": -0.0167,
-      "away_edge_vs_novig": 0.0167
+      "away_edge_vs_novig": 0.0167,
+      "_locked": true
     },
     {
       "away_team": "STL",
@@ -523,7 +528,8 @@
       "vegas_away_prob_novig": 0.3663,
       "market_overround": 0.0185,
       "home_edge_vs_novig": -0.0123,
-      "away_edge_vs_novig": 0.0123
+      "away_edge_vs_novig": 0.0123,
+      "_locked": true
     },
     {
       "away_team": "WSH",

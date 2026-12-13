@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-12 03:00:02",
+  "generated_at": "2026-12-13 03:00:01",
   "season": "20262027",
   "season_label": "2026-27",
   "model_version": "v3",
   "disclaimer": "Fair-line results price every bet at the no-vig number, which isolates model skill from execution. They are a benchmark, not a P&L \u2014 real results depend on the prices you actually get, when you bet, and whether you take every suggestion. The actual-price column uses the odds the pipeline logged.",
-  "games_logged": 506,
-  "games_graded": 506,
+  "games_logged": 519,
+  "games_graded": 519,
   "career": {
     "status": "ok",
     "note": "All-time pools every bet the pipeline has ever logged, across model versions. The combined line is the record of the process; the by-version table is the record of each model. A version change means a different model choosing a different set of games, so the versions are not interchangeable and the pooled ROI should never be read as the current model's edge.",
     "span": [
       "2026-02-26",
-      "2026-12-11"
+      "2026-12-12"
     ],
     "n_versions": 2,
     "n_seasons": 2,
@@ -22,34 +22,34 @@
     "current_version": "v3",
     "combined": {
       "fair": {
-        "bets": 602,
-        "wins": 325,
-        "losses": 277,
-        "win_pct": 0.5399,
-        "flat_roi": 0.0546,
-        "flat_profit": 32.89,
-        "units_staked": 1138.76,
-        "units_pl": 67.29,
-        "roi_on_turnover": 0.0591,
+        "bets": 610,
+        "wins": 329,
+        "losses": 281,
+        "win_pct": 0.5393,
+        "flat_roi": 0.0529,
+        "flat_profit": 32.3,
+        "units_staked": 1154.53,
+        "units_pl": 66.35,
+        "roi_on_turnover": 0.0575,
         "avg_odds": -24
       },
       "actual": {
-        "bets": 602,
-        "wins": 325,
-        "losses": 277,
-        "win_pct": 0.5399,
-        "flat_roi": 0.0307,
-        "flat_profit": 18.48,
-        "units_staked": 1138.76,
-        "units_pl": 39.96,
-        "roi_on_turnover": 0.0351,
+        "bets": 610,
+        "wins": 329,
+        "losses": 281,
+        "win_pct": 0.5393,
+        "flat_roi": 0.029,
+        "flat_profit": 17.71,
+        "units_staked": 1154.53,
+        "units_pl": 38.67,
+        "roi_on_turnover": 0.0335,
         "avg_odds": -24
       },
       "fair_roi_ci": [
-        -0.0254,
-        0.1345
+        -0.0242,
+        0.1326
       ],
-      "p_roi_positive": 0.908
+      "p_roi_positive": 0.903
     },
     "by_version": [
       {
@@ -80,25 +80,25 @@
         "key": "v3",
         "span": [
           "2026-09-29",
-          "2026-12-11"
+          "2026-12-12"
         ],
-        "bets": 277,
-        "wins": 148,
-        "losses": 129,
-        "win_pct": 0.5343,
-        "flat_roi": 0.0393,
-        "flat_profit": 10.88,
-        "units_staked": 527.97,
-        "units_pl": 22.77,
-        "roi_on_turnover": 0.0431,
+        "bets": 285,
+        "wins": 152,
+        "losses": 133,
+        "win_pct": 0.5333,
+        "flat_roi": 0.0361,
+        "flat_profit": 10.29,
+        "units_staked": 543.74,
+        "units_pl": 21.82,
+        "roi_on_turnover": 0.0401,
         "avg_odds": -22,
-        "actual_flat_roi": 0.016,
-        "actual_units_pl": 10.41,
+        "actual_flat_roi": 0.0129,
+        "actual_units_pl": 9.12,
         "clv": {
-          "n": 244,
-          "mean": -1.115,
-          "median": -1.121,
-          "beat_close_pct": 0.0615,
+          "n": 248,
+          "mean": -1.118,
+          "median": -1.129,
+          "beat_close_pct": 0.0605,
           "thin": false
         }
       }
@@ -155,25 +155,25 @@
         "key": "('20262027', 'regular')",
         "span": [
           "2026-09-29",
-          "2026-12-11"
+          "2026-12-12"
         ],
-        "bets": 277,
-        "wins": 148,
-        "losses": 129,
-        "win_pct": 0.5343,
-        "flat_roi": 0.0393,
-        "flat_profit": 10.88,
-        "units_staked": 527.97,
-        "units_pl": 22.77,
-        "roi_on_turnover": 0.0431,
+        "bets": 285,
+        "wins": 152,
+        "losses": 133,
+        "win_pct": 0.5333,
+        "flat_roi": 0.0361,
+        "flat_profit": 10.29,
+        "units_staked": 543.74,
+        "units_pl": 21.82,
+        "roi_on_turnover": 0.0401,
         "avg_odds": -22,
-        "actual_flat_roi": 0.016,
-        "actual_units_pl": 10.41,
+        "actual_flat_roi": 0.0129,
+        "actual_units_pl": 9.12,
         "clv": {
-          "n": 244,
-          "mean": -1.115,
-          "median": -1.121,
-          "beat_close_pct": 0.0615,
+          "n": 248,
+          "mean": -1.118,
+          "median": -1.129,
+          "beat_close_pct": 0.0605,
           "thin": false
         }
       }
@@ -1751,13 +1751,24 @@
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
+      },
+      {
+        "date": "2026-12-12",
+        "bets": 8,
+        "wins": 4,
+        "day_fair": -0.94,
+        "cum_fair": 66.35,
+        "cum_actual": 38.67,
+        "version": "v3",
+        "season": "20262027",
+        "phase": "regular"
       }
     ],
     "clv": {
-      "n": 244,
-      "mean": -1.115,
-      "median": -1.121,
-      "beat_close_pct": 0.0615,
+      "n": 248,
+      "mean": -1.118,
+      "median": -1.129,
+      "beat_close_pct": 0.0605,
       "thin": false
     },
     "splits": [
@@ -1769,25 +1780,25 @@
             "key": "HIGH",
             "span": [
               "2026-02-26",
-              "2026-12-11"
+              "2026-12-12"
             ],
-            "bets": 365,
-            "wins": 202,
-            "losses": 163,
-            "win_pct": 0.5534,
-            "flat_roi": 0.0407,
-            "flat_profit": 14.87,
-            "units_staked": 725.04,
-            "units_pl": 30.15,
-            "roi_on_turnover": 0.0416,
+            "bets": 368,
+            "wins": 203,
+            "losses": 165,
+            "win_pct": 0.5516,
+            "flat_roi": 0.0369,
+            "flat_profit": 13.59,
+            "units_staked": 731.04,
+            "units_pl": 27.59,
+            "roi_on_turnover": 0.0377,
             "avg_odds": -39,
-            "actual_flat_roi": 0.0177,
-            "actual_units_pl": 13.42,
+            "actual_flat_roi": 0.014,
+            "actual_units_pl": 10.79,
             "clv": {
-              "n": 139,
-              "mean": -1.144,
-              "median": -1.13,
-              "beat_close_pct": 0.0719,
+              "n": 140,
+              "mean": -1.145,
+              "median": -1.142,
+              "beat_close_pct": 0.0714,
               "thin": true
             }
           },
@@ -1796,25 +1807,25 @@
             "key": "MEDIUM",
             "span": [
               "2026-02-26",
-              "2026-12-10"
+              "2026-12-12"
             ],
-            "bets": 237,
-            "wins": 123,
-            "losses": 114,
-            "win_pct": 0.519,
-            "flat_roi": 0.076,
-            "flat_profit": 18.01,
-            "units_staked": 413.72,
-            "units_pl": 37.14,
-            "roi_on_turnover": 0.0898,
+            "bets": 242,
+            "wins": 126,
+            "losses": 116,
+            "win_pct": 0.5207,
+            "flat_roi": 0.0773,
+            "flat_profit": 18.71,
+            "units_staked": 423.49,
+            "units_pl": 38.76,
+            "roi_on_turnover": 0.0915,
             "avg_odds": -1,
-            "actual_flat_roi": 0.0507,
-            "actual_units_pl": 26.54,
+            "actual_flat_roi": 0.052,
+            "actual_units_pl": 27.88,
             "clv": {
-              "n": 105,
-              "mean": -1.075,
-              "median": -1.106,
-              "beat_close_pct": 0.0476,
+              "n": 108,
+              "mean": -1.082,
+              "median": -1.127,
+              "beat_close_pct": 0.0463,
               "thin": true
             }
           }
@@ -1828,25 +1839,25 @@
             "key": "+100 to +150",
             "span": [
               "2026-02-26",
-              "2026-12-10"
+              "2026-12-12"
             ],
-            "bets": 184,
-            "wins": 91,
+            "bets": 185,
+            "wins": 92,
             "losses": 93,
-            "win_pct": 0.4946,
-            "flat_roi": 0.1262,
-            "flat_profit": 23.21,
-            "units_staked": 351.0,
-            "units_pl": 44.6,
-            "roi_on_turnover": 0.1271,
+            "win_pct": 0.4973,
+            "flat_roi": 0.1322,
+            "flat_profit": 24.47,
+            "units_staked": 353.0,
+            "units_pl": 47.1,
+            "roi_on_turnover": 0.1334,
             "avg_odds": 122,
-            "actual_flat_roi": 0.0996,
-            "actual_units_pl": 35.26,
+            "actual_flat_roi": 0.1056,
+            "actual_units_pl": 37.66,
             "clv": {
-              "n": 80,
-              "mean": -0.962,
-              "median": -1.05,
-              "beat_close_pct": 0.05,
+              "n": 81,
+              "mean": -0.967,
+              "median": -1.052,
+              "beat_close_pct": 0.0494,
               "thin": true
             }
           },
@@ -1855,25 +1866,25 @@
             "key": "-200 to -130",
             "span": [
               "2026-02-26",
-              "2026-12-10"
+              "2026-12-12"
             ],
-            "bets": 161,
-            "wins": 110,
-            "losses": 51,
-            "win_pct": 0.6832,
-            "flat_roi": 0.1473,
-            "flat_profit": 23.72,
-            "units_staked": 304.59,
-            "units_pl": 49.21,
-            "roi_on_turnover": 0.1616,
+            "bets": 165,
+            "wins": 112,
+            "losses": 53,
+            "win_pct": 0.6788,
+            "flat_roi": 0.1393,
+            "flat_profit": 22.98,
+            "units_staked": 312.59,
+            "units_pl": 47.74,
+            "roi_on_turnover": 0.1527,
             "avg_odds": -158,
-            "actual_flat_roi": 0.1211,
-            "actual_units_pl": 41.1,
+            "actual_flat_roi": 0.1132,
+            "actual_units_pl": 39.48,
             "clv": {
-              "n": 58,
-              "mean": -1.128,
-              "median": -1.128,
-              "beat_close_pct": 0.0517,
+              "n": 59,
+              "mean": -1.131,
+              "median": -1.13,
+              "beat_close_pct": 0.0508,
               "thin": true
             }
           },
@@ -1882,20 +1893,20 @@
             "key": "-130 to +100",
             "span": [
               "2026-02-26",
-              "2026-12-10"
+              "2026-12-12"
             ],
-            "bets": 132,
-            "wins": 67,
+            "bets": 133,
+            "wins": 68,
             "losses": 65,
-            "win_pct": 0.5076,
-            "flat_roi": -0.0208,
-            "flat_profit": -2.75,
-            "units_staked": 249.2,
-            "units_pl": -7.2,
-            "roi_on_turnover": -0.0289,
+            "win_pct": 0.5113,
+            "flat_roi": -0.0139,
+            "flat_profit": -1.85,
+            "units_staked": 251.2,
+            "units_pl": -5.4,
+            "roi_on_turnover": -0.0215,
             "avg_odds": -114,
-            "actual_flat_roi": -0.0459,
-            "actual_units_pl": -13.37,
+            "actual_flat_roi": -0.0392,
+            "actual_units_pl": -11.68,
             "clv": {
               "n": 58,
               "mean": -1.336,
@@ -1909,25 +1920,25 @@
             "key": "+150 or longer",
             "span": [
               "2026-03-01",
-              "2026-12-10"
+              "2026-12-12"
             ],
-            "bets": 77,
+            "bets": 79,
             "wins": 23,
-            "losses": 54,
-            "win_pct": 0.2987,
-            "flat_roi": -0.1655,
-            "flat_profit": -12.75,
-            "units_staked": 139.6,
-            "units_pl": -22.14,
-            "roi_on_turnover": -0.1586,
-            "avg_odds": 202,
-            "actual_flat_roi": -0.1771,
-            "actual_units_pl": -23.7,
+            "losses": 56,
+            "win_pct": 0.2911,
+            "flat_roi": -0.1866,
+            "flat_profit": -14.75,
+            "units_staked": 143.37,
+            "units_pl": -25.91,
+            "roi_on_turnover": -0.1807,
+            "avg_odds": 201,
+            "actual_flat_roi": -0.198,
+            "actual_units_pl": -27.47,
             "clv": {
-              "n": 28,
-              "mean": -0.675,
-              "median": -0.802,
-              "beat_close_pct": 0.1429,
+              "n": 30,
+              "mean": -0.715,
+              "median": -0.824,
+              "beat_close_pct": 0.1333,
               "thin": true
             }
           },
@@ -1962,6 +1973,94 @@
       }
     ],
     "recent": [
+      {
+        "date": "2026-12-12",
+        "matchup": "NSH@SEA",
+        "team": "SEA",
+        "odds": 158,
+        "units": 1.77,
+        "won": 0,
+        "confidence": "MEDIUM",
+        "version": "v3",
+        "pl_fair": -1.77
+      },
+      {
+        "date": "2026-12-12",
+        "matchup": "WSH@COL",
+        "team": "COL",
+        "odds": -135,
+        "units": 2.0,
+        "won": 0,
+        "confidence": "HIGH",
+        "version": "v3",
+        "pl_fair": -2.0
+      },
+      {
+        "date": "2026-12-12",
+        "matchup": "FLA@DET",
+        "team": "DET",
+        "odds": 165,
+        "units": 2.0,
+        "won": 0,
+        "confidence": "MEDIUM",
+        "version": "v3",
+        "pl_fair": -2.0
+      },
+      {
+        "date": "2026-12-12",
+        "matchup": "VGK@TOR",
+        "team": "TOR",
+        "odds": 120,
+        "units": 2.0,
+        "won": 1,
+        "confidence": "MEDIUM",
+        "version": "v3",
+        "pl_fair": 2.5
+      },
+      {
+        "date": "2026-12-12",
+        "matchup": "WPG@MIN",
+        "team": "MIN",
+        "odds": -198,
+        "units": 2.0,
+        "won": 1,
+        "confidence": "MEDIUM",
+        "version": "v3",
+        "pl_fair": 1.09
+      },
+      {
+        "date": "2026-12-12",
+        "matchup": "PIT@T.B",
+        "team": "T.B",
+        "odds": -142,
+        "units": 2.0,
+        "won": 0,
+        "confidence": "HIGH",
+        "version": "v3",
+        "pl_fair": -2.0
+      },
+      {
+        "date": "2026-12-12",
+        "matchup": "MTL@CBJ",
+        "team": "MTL",
+        "odds": -118,
+        "units": 2.0,
+        "won": 1,
+        "confidence": "MEDIUM",
+        "version": "v3",
+        "pl_fair": 1.79
+      },
+      {
+        "date": "2026-12-12",
+        "matchup": "N.J@BOS",
+        "team": "N.J",
+        "odds": -146,
+        "units": 2.0,
+        "won": 1,
+        "confidence": "HIGH",
+        "version": "v3",
+        "pl_fair": 1.43
+      },
       {
         "date": "2026-12-11",
         "matchup": "NYI@CAR",
@@ -2148,94 +2247,6 @@
         "confidence": "HIGH",
         "version": "v3",
         "pl_fair": -2.0
-      },
-      {
-        "date": "2026-12-08",
-        "matchup": "VGK@MTL",
-        "team": "MTL",
-        "odds": -103,
-        "units": 2.0,
-        "won": 0,
-        "confidence": "HIGH",
-        "version": "v3",
-        "pl_fair": -2.0
-      },
-      {
-        "date": "2026-12-07",
-        "matchup": "N.J@NYR",
-        "team": "N.J",
-        "odds": -142,
-        "units": 1.39,
-        "won": 1,
-        "confidence": "MEDIUM",
-        "version": "v3",
-        "pl_fair": 1.02
-      },
-      {
-        "date": "2026-12-07",
-        "matchup": "CBJ@T.B",
-        "team": "T.B",
-        "odds": -125,
-        "units": 2.0,
-        "won": 0,
-        "confidence": "HIGH",
-        "version": "v3",
-        "pl_fair": -2.0
-      },
-      {
-        "date": "2026-12-07",
-        "matchup": "COL@NYI",
-        "team": "COL",
-        "odds": -150,
-        "units": 1.69,
-        "won": 1,
-        "confidence": "MEDIUM",
-        "version": "v3",
-        "pl_fair": 1.17
-      },
-      {
-        "date": "2026-12-06",
-        "matchup": "WPG@ANA",
-        "team": "ANA",
-        "odds": -147,
-        "units": 2.0,
-        "won": 1,
-        "confidence": "HIGH",
-        "version": "v3",
-        "pl_fair": 1.45
-      },
-      {
-        "date": "2026-12-06",
-        "matchup": "EDM@CHI",
-        "team": "CHI",
-        "odds": 190,
-        "units": 2.0,
-        "won": 0,
-        "confidence": "HIGH",
-        "version": "v3",
-        "pl_fair": -2.0
-      },
-      {
-        "date": "2026-12-06",
-        "matchup": "OTT@MTL",
-        "team": "MTL",
-        "odds": -117,
-        "units": 2.0,
-        "won": 0,
-        "confidence": "HIGH",
-        "version": "v3",
-        "pl_fair": -2.0
-      },
-      {
-        "date": "2026-12-06",
-        "matchup": "S.J@PIT",
-        "team": "PIT",
-        "odds": -133,
-        "units": 1.76,
-        "won": 1,
-        "confidence": "MEDIUM",
-        "version": "v3",
-        "pl_fair": 1.41
       }
     ],
     "version_marks": [
@@ -2255,44 +2266,44 @@
   },
   "status": "ok",
   "predictions": {
-    "n": 506,
-    "accuracy": 0.6067,
-    "log_loss": 0.6516,
-    "brier": 0.2299,
-    "ece": 0.0522,
-    "home_win_rate": 0.5198,
+    "n": 519,
+    "accuracy": 0.6069,
+    "log_loss": 0.6523,
+    "brier": 0.2302,
+    "ece": 0.0514,
+    "home_win_rate": 0.5145,
     "vs_market": {
-      "n": 506,
-      "model_log_loss": 0.6516,
-      "market_log_loss": 0.6487,
-      "model_brier": 0.2299,
-      "market_brier": 0.2286,
-      "model_accuracy": 0.6067,
-      "market_accuracy": 0.6225,
+      "n": 519,
+      "model_log_loss": 0.6523,
+      "market_log_loss": 0.649,
+      "model_brier": 0.2302,
+      "market_brier": 0.2287,
+      "model_accuracy": 0.6069,
+      "market_accuracy": 0.6224,
       "beating_market": false
     }
   },
   "calibration": [
     {
       "label": "0-35%",
-      "n": 24,
-      "model": 0.3049,
-      "actual": 0.1667,
-      "gap": 0.1382
+      "n": 25,
+      "model": 0.3057,
+      "actual": 0.16,
+      "gap": 0.1457
     },
     {
       "label": "35-45%",
-      "n": 85,
-      "model": 0.4041,
-      "actual": 0.3882,
-      "gap": 0.0159
+      "n": 89,
+      "model": 0.4044,
+      "actual": 0.3708,
+      "gap": 0.0336
     },
     {
       "label": "45-50%",
-      "n": 71,
-      "model": 0.4759,
-      "actual": 0.4366,
-      "gap": 0.0393
+      "n": 72,
+      "model": 0.4762,
+      "actual": 0.4444,
+      "gap": 0.0318
     },
     {
       "label": "50-55%",
@@ -2303,49 +2314,49 @@
     },
     {
       "label": "55-65%",
-      "n": 150,
-      "model": 0.5934,
-      "actual": 0.56,
-      "gap": 0.0334
+      "n": 153,
+      "model": 0.5932,
+      "actual": 0.5621,
+      "gap": 0.0311
     },
     {
       "label": "65-100%",
-      "n": 94,
-      "model": 0.7115,
-      "actual": 0.766,
-      "gap": -0.0545
+      "n": 98,
+      "model": 0.7103,
+      "actual": 0.7449,
+      "gap": -0.0346
     }
   ],
   "betting": {
     "fair": {
-      "bets": 277,
-      "wins": 148,
-      "losses": 129,
-      "win_pct": 0.5343,
-      "flat_roi": 0.0393,
-      "flat_profit": 10.88,
-      "units_staked": 527.97,
-      "units_pl": 22.77,
-      "roi_on_turnover": 0.0431,
+      "bets": 285,
+      "wins": 152,
+      "losses": 133,
+      "win_pct": 0.5333,
+      "flat_roi": 0.0361,
+      "flat_profit": 10.29,
+      "units_staked": 543.74,
+      "units_pl": 21.82,
+      "roi_on_turnover": 0.0401,
       "avg_odds": -22
     },
     "actual": {
-      "bets": 277,
-      "wins": 148,
-      "losses": 129,
-      "win_pct": 0.5343,
-      "flat_roi": 0.016,
-      "flat_profit": 4.43,
-      "units_staked": 527.97,
-      "units_pl": 10.41,
-      "roi_on_turnover": 0.0197,
+      "bets": 285,
+      "wins": 152,
+      "losses": 133,
+      "win_pct": 0.5333,
+      "flat_roi": 0.0129,
+      "flat_profit": 3.66,
+      "units_staked": 543.74,
+      "units_pl": 9.12,
+      "roi_on_turnover": 0.0168,
       "avg_odds": -22
     },
     "fair_roi_ci": [
-      -0.0827,
-      0.1636
+      -0.0821,
+      0.1553
     ],
-    "p_roi_positive": 0.747,
+    "p_roi_positive": 0.729,
     "versions": [
       "v3"
     ]
@@ -2878,6 +2889,14 @@
       "day_fair": 0.57,
       "cum_fair": 22.77,
       "cum_actual": 10.41
+    },
+    {
+      "date": "2026-12-12",
+      "bets": 8,
+      "wins": 4,
+      "day_fair": -0.94,
+      "cum_fair": 21.82,
+      "cum_actual": 9.12
     }
   ],
   "splits": [
@@ -2886,29 +2905,29 @@
       "rows": [
         {
           "label": "HIGH",
-          "bets": 154,
-          "wins": 84,
-          "losses": 70,
-          "win_pct": 0.5455,
-          "flat_roi": 0.0093,
-          "flat_profit": 1.43,
-          "units_staked": 303.04,
-          "units_pl": 3.27,
-          "roi_on_turnover": 0.0108,
-          "avg_odds": -32
+          "bets": 157,
+          "wins": 85,
+          "losses": 72,
+          "win_pct": 0.5414,
+          "flat_roi": 0.0009,
+          "flat_profit": 0.15,
+          "units_staked": 309.04,
+          "units_pl": 0.7,
+          "roi_on_turnover": 0.0023,
+          "avg_odds": -34
         },
         {
           "label": "MEDIUM",
-          "bets": 123,
-          "wins": 64,
-          "losses": 59,
-          "win_pct": 0.5203,
-          "flat_roi": 0.0768,
-          "flat_profit": 9.45,
-          "units_staked": 224.93,
-          "units_pl": 19.5,
-          "roi_on_turnover": 0.0867,
-          "avg_odds": -9
+          "bets": 128,
+          "wins": 67,
+          "losses": 61,
+          "win_pct": 0.5234,
+          "flat_roi": 0.0793,
+          "flat_profit": 10.15,
+          "units_staked": 234.7,
+          "units_pl": 21.12,
+          "roi_on_turnover": 0.09,
+          "avg_odds": -8
         }
       ]
     },
@@ -2917,55 +2936,55 @@
       "rows": [
         {
           "label": "+100 to +150",
-          "bets": 91,
-          "wins": 41,
+          "bets": 92,
+          "wins": 42,
           "losses": 50,
-          "win_pct": 0.4505,
-          "flat_roi": 0.0159,
-          "flat_profit": 1.45,
-          "units_staked": 173.52,
-          "units_pl": 4.74,
-          "roi_on_turnover": 0.0273,
+          "win_pct": 0.4565,
+          "flat_roi": 0.0293,
+          "flat_profit": 2.7,
+          "units_staked": 175.52,
+          "units_pl": 7.24,
+          "roi_on_turnover": 0.0413,
           "avg_odds": 121
         },
         {
           "label": "-200 to -130",
-          "bets": 67,
-          "wins": 50,
-          "losses": 17,
-          "win_pct": 0.7463,
-          "flat_roi": 0.2497,
-          "flat_profit": 16.73,
-          "units_staked": 129.09,
-          "units_pl": 32.06,
-          "roi_on_turnover": 0.2484,
-          "avg_odds": -159
+          "bets": 71,
+          "wins": 52,
+          "losses": 19,
+          "win_pct": 0.7324,
+          "flat_roi": 0.2253,
+          "flat_profit": 15.99,
+          "units_staked": 137.09,
+          "units_pl": 30.59,
+          "roi_on_turnover": 0.2231,
+          "avg_odds": -158
         },
         {
           "label": "-130 to +100",
-          "bets": 64,
-          "wins": 28,
+          "bets": 65,
+          "wins": 29,
           "losses": 36,
-          "win_pct": 0.4375,
-          "flat_roi": -0.1603,
-          "flat_profit": -10.26,
-          "units_staked": 121.93,
-          "units_pl": -18.99,
-          "roi_on_turnover": -0.1557,
+          "win_pct": 0.4462,
+          "flat_roi": -0.1441,
+          "flat_profit": -9.37,
+          "units_staked": 123.93,
+          "units_pl": -17.2,
+          "roi_on_turnover": -0.1387,
           "avg_odds": -114
         },
         {
           "label": "+150 or longer",
-          "bets": 31,
+          "bets": 33,
           "wins": 12,
-          "losses": 19,
-          "win_pct": 0.3871,
-          "flat_roi": 0.0754,
-          "flat_profit": 2.34,
-          "units_staked": 56.51,
-          "units_pl": 3.55,
-          "roi_on_turnover": 0.0629,
-          "avg_odds": 219
+          "losses": 21,
+          "win_pct": 0.3636,
+          "flat_roi": 0.0102,
+          "flat_profit": 0.34,
+          "units_staked": 60.28,
+          "units_pl": -0.22,
+          "roi_on_turnover": -0.0036,
+          "avg_odds": 215
         },
         {
           "label": "\u2264 -200",
@@ -2987,45 +3006,125 @@
       "rows": [
         {
           "label": "both starters known",
-          "bets": 245,
-          "wins": 128,
-          "losses": 117,
-          "win_pct": 0.5224,
-          "flat_roi": 0.016,
-          "flat_profit": 3.91,
-          "units_staked": 467.13,
-          "units_pl": 8.58,
-          "roi_on_turnover": 0.0184,
-          "avg_odds": -15
+          "bets": 249,
+          "wins": 130,
+          "losses": 119,
+          "win_pct": 0.5221,
+          "flat_roi": 0.0142,
+          "flat_profit": 3.53,
+          "units_staked": 474.9,
+          "units_pl": 8.04,
+          "roi_on_turnover": 0.0169,
+          "avg_odds": -16
         },
         {
           "label": "starters unknown",
-          "bets": 32,
-          "wins": 20,
-          "losses": 12,
-          "win_pct": 0.625,
-          "flat_roi": 0.2178,
-          "flat_profit": 6.97,
-          "units_staked": 60.84,
-          "units_pl": 14.19,
-          "roi_on_turnover": 0.2332,
-          "avg_odds": -76
+          "bets": 36,
+          "wins": 22,
+          "losses": 14,
+          "win_pct": 0.6111,
+          "flat_roi": 0.188,
+          "flat_profit": 6.77,
+          "units_staked": 68.84,
+          "units_pl": 13.79,
+          "roi_on_turnover": 0.2003,
+          "avg_odds": -69
         }
       ]
     }
   ],
   "clv": {
-    "n": 244,
-    "mean": -1.115,
-    "median": -1.121,
-    "beat_close_pct": 0.0615,
+    "n": 248,
+    "mean": -1.118,
+    "median": -1.129,
+    "beat_close_pct": 0.0605,
     "thin": false
   },
   "streak": {
-    "type": "W",
-    "length": 1
+    "type": "L",
+    "length": 3
   },
   "recent": [
+    {
+      "date": "2026-12-12",
+      "matchup": "NSH@SEA",
+      "team": "SEA",
+      "odds": 158,
+      "units": 1.77,
+      "won": 0,
+      "confidence": "MEDIUM",
+      "pl_fair": -1.77
+    },
+    {
+      "date": "2026-12-12",
+      "matchup": "WSH@COL",
+      "team": "COL",
+      "odds": -135,
+      "units": 2.0,
+      "won": 0,
+      "confidence": "HIGH",
+      "pl_fair": -2.0
+    },
+    {
+      "date": "2026-12-12",
+      "matchup": "FLA@DET",
+      "team": "DET",
+      "odds": 165,
+      "units": 2.0,
+      "won": 0,
+      "confidence": "MEDIUM",
+      "pl_fair": -2.0
+    },
+    {
+      "date": "2026-12-12",
+      "matchup": "VGK@TOR",
+      "team": "TOR",
+      "odds": 120,
+      "units": 2.0,
+      "won": 1,
+      "confidence": "MEDIUM",
+      "pl_fair": 2.5
+    },
+    {
+      "date": "2026-12-12",
+      "matchup": "WPG@MIN",
+      "team": "MIN",
+      "odds": -198,
+      "units": 2.0,
+      "won": 1,
+      "confidence": "MEDIUM",
+      "pl_fair": 1.09
+    },
+    {
+      "date": "2026-12-12",
+      "matchup": "PIT@T.B",
+      "team": "T.B",
+      "odds": -142,
+      "units": 2.0,
+      "won": 0,
+      "confidence": "HIGH",
+      "pl_fair": -2.0
+    },
+    {
+      "date": "2026-12-12",
+      "matchup": "MTL@CBJ",
+      "team": "MTL",
+      "odds": -118,
+      "units": 2.0,
+      "won": 1,
+      "confidence": "MEDIUM",
+      "pl_fair": 1.79
+    },
+    {
+      "date": "2026-12-12",
+      "matchup": "N.J@BOS",
+      "team": "N.J",
+      "odds": -146,
+      "units": 2.0,
+      "won": 1,
+      "confidence": "HIGH",
+      "pl_fair": 1.43
+    },
     {
       "date": "2026-12-11",
       "matchup": "NYI@CAR",
@@ -3195,86 +3294,6 @@
       "won": 0,
       "confidence": "HIGH",
       "pl_fair": -2.0
-    },
-    {
-      "date": "2026-12-08",
-      "matchup": "VGK@MTL",
-      "team": "MTL",
-      "odds": -103,
-      "units": 2.0,
-      "won": 0,
-      "confidence": "HIGH",
-      "pl_fair": -2.0
-    },
-    {
-      "date": "2026-12-07",
-      "matchup": "N.J@NYR",
-      "team": "N.J",
-      "odds": -142,
-      "units": 1.39,
-      "won": 1,
-      "confidence": "MEDIUM",
-      "pl_fair": 1.02
-    },
-    {
-      "date": "2026-12-07",
-      "matchup": "CBJ@T.B",
-      "team": "T.B",
-      "odds": -125,
-      "units": 2.0,
-      "won": 0,
-      "confidence": "HIGH",
-      "pl_fair": -2.0
-    },
-    {
-      "date": "2026-12-07",
-      "matchup": "COL@NYI",
-      "team": "COL",
-      "odds": -150,
-      "units": 1.69,
-      "won": 1,
-      "confidence": "MEDIUM",
-      "pl_fair": 1.17
-    },
-    {
-      "date": "2026-12-06",
-      "matchup": "WPG@ANA",
-      "team": "ANA",
-      "odds": -147,
-      "units": 2.0,
-      "won": 1,
-      "confidence": "HIGH",
-      "pl_fair": 1.45
-    },
-    {
-      "date": "2026-12-06",
-      "matchup": "EDM@CHI",
-      "team": "CHI",
-      "odds": 190,
-      "units": 2.0,
-      "won": 0,
-      "confidence": "HIGH",
-      "pl_fair": -2.0
-    },
-    {
-      "date": "2026-12-06",
-      "matchup": "OTT@MTL",
-      "team": "MTL",
-      "odds": -117,
-      "units": 2.0,
-      "won": 0,
-      "confidence": "HIGH",
-      "pl_fair": -2.0
-    },
-    {
-      "date": "2026-12-06",
-      "matchup": "S.J@PIT",
-      "team": "PIT",
-      "odds": -133,
-      "units": 1.76,
-      "won": 1,
-      "confidence": "MEDIUM",
-      "pl_fair": 1.41
     }
   ]
 }

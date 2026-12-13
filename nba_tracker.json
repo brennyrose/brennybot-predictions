@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 18:15:04",
+  "generated_at": "2026-12-12 20:45:03",
   "season": "2026-27",
   "model_version": "v2.2",
   "disclaimer": "Bets are picks with a 2-4 point edge (current rules, applied to the whole history; 4+ point edges are flags, not bets). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
@@ -17,16 +17,16 @@
       "book": "DraftKings",
       "edge": 2.4,
       "confidence": "MEDIUM",
-      "locked": false
+      "locked": true
     }
   ],
   "open_flags": [
     {
       "date": "2026-12-12",
-      "matchup": "Atlanta Hawks @ Portland Trail Blazers",
-      "team": "Portland Trail Blazers",
-      "spread": -1.5,
-      "edge": 5.4,
+      "matchup": "Minnesota Timberwolves @ Phoenix Suns",
+      "team": "Phoenix Suns",
+      "spread": 1.5,
+      "edge": 7.3,
       "locked": false
     },
     {
@@ -35,15 +35,7 @@
       "team": "Orlando Magic",
       "spread": 1.5,
       "edge": 5.0,
-      "locked": false
-    },
-    {
-      "date": "2026-12-12",
-      "matchup": "Minnesota Timberwolves @ Phoenix Suns",
-      "team": "Phoenix Suns",
-      "spread": 1.5,
-      "edge": 4.5,
-      "locked": false
+      "locked": true
     }
   ],
   "rules": {

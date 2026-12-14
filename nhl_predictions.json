@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 18:20:03",
+  "generated_at": "2026-12-13 20:10:03",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -160,7 +160,8 @@
       "best_bet_edge_vs_novig": 0.1221,
       "full_kelly_pct": 0.2032,
       "full_kelly_exec": 0.2162,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "T.B",
@@ -215,7 +216,8 @@
       "best_bet_edge_vs_novig": 0.1522,
       "full_kelly_pct": 0.3147,
       "full_kelly_exec": 0.3244,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     }
   ],
   "odds_api_remaining": 407

@@ -1,41 +1,65 @@
 {
-  "generated_at": "2026-12-13 20:45:03",
+  "generated_at": "2026-12-14 10:00:05",
   "season": "2026-27",
   "model_version": "v2.2",
   "disclaimer": "Bets are picks with a 2-4 point edge (current rules, applied to the whole history; 4+ point edges are flags, not bets). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
   "breakeven": 0.5238,
-  "games_logged": 368,
-  "games_graded": 362,
+  "games_logged": 379,
+  "games_graded": 368,
   "open_bets": [
     {
-      "date": "2026-12-13",
-      "commence": "2026-12-13T23:10:00Z",
-      "matchup": "Houston Rockets @ Chicago Bulls",
+      "date": "2026-12-14",
+      "commence": "2026-12-15T00:10:00Z",
+      "matchup": "Philadelphia 76ers @ Orlando Magic",
+      "team": "Orlando Magic",
+      "spread": 1.5,
+      "price": -106,
+      "book": "DraftKings",
+      "edge": 3.9,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-14",
+      "commence": "2026-12-15T03:10:00Z",
+      "matchup": "New Orleans Pelicans @ Los Angeles Lakers",
+      "team": "New Orleans Pelicans",
+      "spread": 7.5,
+      "price": -117,
+      "book": "DraftKings",
+      "edge": 2.8,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-14",
+      "commence": "2026-12-15T01:40:00Z",
+      "matchup": "New York Knicks @ Houston Rockets",
       "team": "Houston Rockets",
-      "spread": -10.5,
-      "price": -110,
-      "book": "FanDuel",
+      "spread": -4.5,
+      "price": -105,
+      "book": "BetMGM",
       "edge": 2.3,
       "confidence": "MEDIUM",
-      "locked": true
+      "locked": false
     }
   ],
   "open_flags": [
     {
-      "date": "2026-12-13",
-      "matchup": "Los Angeles Clippers @ San Antonio Spurs",
-      "team": "San Antonio Spurs",
-      "spread": -8.5,
-      "edge": 6.1,
-      "locked": true
+      "date": "2026-12-14",
+      "matchup": "Washington Wizards @ Boston Celtics",
+      "team": "Boston Celtics",
+      "spread": -9.5,
+      "edge": 8.3,
+      "locked": false
     },
     {
-      "date": "2026-12-13",
-      "matchup": "Detroit Pistons @ Indiana Pacers",
-      "team": "Indiana Pacers",
-      "spread": -1.5,
+      "date": "2026-12-14",
+      "matchup": "Milwaukee Bucks @ Dallas Mavericks",
+      "team": "Dallas Mavericks",
+      "spread": -7.5,
       "edge": 5.3,
-      "locked": true
+      "locked": false
     }
   ],
   "rules": {
@@ -44,20 +68,20 @@
   },
   "career": {
     "summary": {
-      "bets": 231,
-      "wins": 122,
-      "losses": 109,
+      "bets": 233,
+      "wins": 123,
+      "losses": 110,
       "pushes": 0,
-      "win_pct": 0.5281,
-      "units_pl": 1.55,
-      "roi": 0.0067,
-      "avg_edge": 2.84
+      "win_pct": 0.5279,
+      "units_pl": 1.45,
+      "roi": 0.0062,
+      "avg_edge": 2.85
     },
     "roi_ci": [
-      -0.116,
-      0.1317
+      -0.113,
+      0.1322
     ],
-    "p_roi_positive": 0.543,
+    "p_roi_positive": 0.539,
     "versions": [
       "v2.1",
       "v2.2"
@@ -1007,14 +1031,23 @@
         "cum": 1.55,
         "version": "v2.2",
         "season": "2026-27"
+      },
+      {
+        "date": "2026-12-13",
+        "bets": 2,
+        "wins": 1,
+        "day": -0.09,
+        "cum": 1.45,
+        "version": "v2.2",
+        "season": "2026-27"
       }
     ],
     "movement": {
-      "n": 215,
+      "n": 216,
       "mean": 0.1,
       "toward": 48,
       "against": 40,
-      "flat": 127,
+      "flat": 128,
       "thin": false
     },
     "splits": [
@@ -1026,15 +1059,15 @@
             "key": "2-3",
             "span": [
               "2026-02-25",
-              "2026-12-12"
+              "2026-12-13"
             ],
-            "bets": 128,
+            "bets": 129,
             "wins": 71,
-            "losses": 57,
+            "losses": 58,
             "pushes": 0,
-            "win_pct": 0.5547,
-            "units_pl": 7.26,
-            "roi": 0.0567,
+            "win_pct": 0.5504,
+            "units_pl": 6.26,
+            "roi": 0.0485,
             "avg_edge": 2.43
           },
           {
@@ -1042,15 +1075,15 @@
             "key": "3-4",
             "span": [
               "2026-02-28",
-              "2026-12-11"
+              "2026-12-13"
             ],
-            "bets": 100,
-            "wins": 49,
+            "bets": 101,
+            "wins": 50,
             "losses": 51,
             "pushes": 0,
-            "win_pct": 0.49,
-            "units_pl": -6.53,
-            "roi": -0.0653,
+            "win_pct": 0.495,
+            "units_pl": -5.62,
+            "roi": -0.0557,
             "avg_edge": 3.34
           },
           {
@@ -1095,15 +1128,15 @@
             "key": "away",
             "span": [
               "2026-02-25",
-              "2026-12-12"
+              "2026-12-13"
             ],
-            "bets": 93,
-            "wins": 49,
-            "losses": 44,
+            "bets": 95,
+            "wins": 50,
+            "losses": 45,
             "pushes": 0,
-            "win_pct": 0.5269,
-            "units_pl": 0.26,
-            "roi": 0.0027,
+            "win_pct": 0.5263,
+            "units_pl": 0.16,
+            "roi": 0.0017,
             "avg_edge": 2.77
           }
         ]
@@ -1116,16 +1149,16 @@
             "key": "fav",
             "span": [
               "2026-02-25",
-              "2026-12-10"
+              "2026-12-13"
             ],
-            "bets": 94,
-            "wins": 46,
-            "losses": 48,
+            "bets": 96,
+            "wins": 47,
+            "losses": 49,
             "pushes": 0,
-            "win_pct": 0.4894,
-            "units_pl": -6.02,
-            "roi": -0.0641,
-            "avg_edge": 2.79
+            "win_pct": 0.4896,
+            "units_pl": -6.11,
+            "roi": -0.0637,
+            "avg_edge": 2.8
           },
           {
             "label": "Getting points",
@@ -1147,6 +1180,32 @@
       }
     ],
     "recent": [
+      {
+        "date": "2026-12-13",
+        "matchup": "Houston Rockets @ Chicago Bulls",
+        "team": "Houston Rockets",
+        "spread": -10.5,
+        "price": -110,
+        "edge": 2.3,
+        "confidence": "MEDIUM",
+        "score": "107-115",
+        "result": "L",
+        "pl": -1.0,
+        "version": "v2.2"
+      },
+      {
+        "date": "2026-12-13",
+        "matchup": "Boston Celtics @ Brooklyn Nets",
+        "team": "Boston Celtics",
+        "spread": -8.5,
+        "price": -110,
+        "edge": 3.5,
+        "confidence": "MEDIUM",
+        "score": "115-105",
+        "result": "W",
+        "pl": 0.91,
+        "version": "v2.2"
+      },
       {
         "date": "2026-12-12",
         "matchup": "New York Knicks @ Miami Heat",
@@ -1445,32 +1504,6 @@
         "result": "W",
         "pl": 0.87,
         "version": "v2.2"
-      },
-      {
-        "date": "2026-11-29",
-        "matchup": "Miami Heat @ Cleveland Cavaliers",
-        "team": "Cleveland Cavaliers",
-        "spread": 1.5,
-        "price": -114,
-        "edge": 3.3,
-        "confidence": "MEDIUM",
-        "score": "124-119",
-        "result": "L",
-        "pl": -1.0,
-        "version": "v2.2"
-      },
-      {
-        "date": "2026-11-29",
-        "matchup": "Los Angeles Clippers @ Golden State Warriors",
-        "team": "Los Angeles Clippers",
-        "spread": 3.5,
-        "price": -119,
-        "edge": 3.7,
-        "confidence": "MEDIUM",
-        "score": "103-105",
-        "result": "W",
-        "pl": 0.84,
-        "version": "v2.2"
       }
     ],
     "streak": {
@@ -1479,24 +1512,50 @@
     },
     "flags": {
       "summary": {
-        "bets": 121,
-        "wins": 62,
-        "losses": 59,
+        "bets": 123,
+        "wins": 63,
+        "losses": 60,
         "pushes": 0,
-        "win_pct": 0.5124,
-        "units_pl": -2.99,
-        "roi": -0.0247,
-        "avg_edge": 5.41
+        "win_pct": 0.5122,
+        "units_pl": -3.07,
+        "roi": -0.0249,
+        "avg_edge": 5.42
       },
       "movement": {
-        "n": 114,
-        "mean": 0.01,
-        "toward": 24,
+        "n": 116,
+        "mean": 0.02,
+        "toward": 25,
         "against": 23,
-        "flat": 67,
+        "flat": 68,
         "thin": true
       },
       "recent": [
+        {
+          "date": "2026-12-13",
+          "matchup": "Los Angeles Clippers @ San Antonio Spurs",
+          "team": "San Antonio Spurs",
+          "spread": -8.5,
+          "price": -114,
+          "edge": 6.1,
+          "confidence": "FLAG",
+          "score": "106-111",
+          "result": "L",
+          "pl": -1.0,
+          "version": "v2.2"
+        },
+        {
+          "date": "2026-12-13",
+          "matchup": "Detroit Pistons @ Indiana Pacers",
+          "team": "Indiana Pacers",
+          "spread": -1.5,
+          "price": -108,
+          "edge": 5.3,
+          "confidence": "FLAG",
+          "score": "108-122",
+          "result": "W",
+          "pl": 0.93,
+          "version": "v2.2"
+        },
         {
           "date": "2026-12-12",
           "matchup": "Orlando Magic @ Philadelphia 76ers",
@@ -1600,32 +1659,6 @@
           "result": "W",
           "pl": 0.87,
           "version": "v2.2"
-        },
-        {
-          "date": "2026-11-30",
-          "matchup": "New Orleans Pelicans @ Sacramento Kings",
-          "team": "Sacramento Kings",
-          "spread": 2.5,
-          "price": -115,
-          "edge": 6.5,
-          "confidence": "FLAG",
-          "score": "113-105",
-          "result": "L",
-          "pl": -1.0,
-          "version": "v2.2"
-        },
-        {
-          "date": "2026-11-30",
-          "matchup": "Denver Nuggets @ Detroit Pistons",
-          "team": "Denver Nuggets",
-          "spread": 4.5,
-          "price": -110,
-          "edge": 7.1,
-          "confidence": "FLAG",
-          "score": "99-112",
-          "result": "L",
-          "pl": -1.0,
-          "version": "v2.2"
         }
       ]
     },
@@ -1643,7 +1676,7 @@
     "note": "All-time pools every pick the pipeline has logged since line logging began (Feb 26, 2026), restated under the current rules: v2.1's 4+ point HIGH picks are counted as flags, not bets. The 4-point cutoff was chosen using this same history, so the restated record flatters it; picks from Oct 22, 2026 on are the clean test. Regular season and play-in/playoffs are different populations and are split below; a model-version change means a different model picking different games, so the by-version table is the honest read.",
     "span": [
       "2026-02-25",
-      "2026-12-12"
+      "2026-12-13"
     ],
     "n_versions": 2,
     "n_seasons": 2,
@@ -1670,16 +1703,16 @@
         "key": "v2.2",
         "span": [
           "2026-10-23",
-          "2026-12-12"
+          "2026-12-13"
         ],
-        "bets": 100,
-        "wins": 49,
-        "losses": 51,
+        "bets": 102,
+        "wins": 50,
+        "losses": 52,
         "pushes": 0,
-        "win_pct": 0.49,
-        "units_pl": -6.82,
-        "roi": -0.0682,
-        "avg_edge": 2.74
+        "win_pct": 0.4902,
+        "units_pl": -6.91,
+        "roi": -0.0677,
+        "avg_edge": 2.75
       }
     ],
     "by_season": [
@@ -1720,15 +1753,15 @@
         "key": "('2026-27', 'regular')",
         "span": [
           "2026-10-21",
-          "2026-12-12"
+          "2026-12-13"
         ],
-        "bets": 104,
-        "wins": 51,
-        "losses": 53,
+        "bets": 106,
+        "wins": 52,
+        "losses": 54,
         "pushes": 0,
-        "win_pct": 0.4904,
-        "units_pl": -7.0,
-        "roi": -0.0673,
+        "win_pct": 0.4906,
+        "units_pl": -7.09,
+        "roi": -0.0669,
         "avg_edge": 2.76
       }
     ],
@@ -1749,47 +1782,47 @@
   },
   "status": "ok",
   "predictions": {
-    "n": 362,
-    "model_mae": 10.859,
-    "vegas_mae": 10.906,
-    "dt_mae": 10.764,
-    "dt_n": 362,
-    "model_su": 0.6861,
-    "vegas_su": 0.6657,
-    "model_home_bias": 0.69,
-    "vegas_home_bias": 0.22,
-    "avg_home_margin": 1.2,
+    "n": 368,
+    "model_mae": 10.809,
+    "vegas_mae": 10.851,
+    "dt_mae": 10.719,
+    "dt_n": 368,
+    "model_su": 0.6885,
+    "vegas_su": 0.6685,
+    "model_home_bias": 0.64,
+    "vegas_home_bias": 0.16,
+    "avg_home_margin": 1.21,
     "ats_all": {
-      "n": 359,
-      "wins": 188,
-      "win_pct": 0.5237
+      "n": 365,
+      "wins": 192,
+      "win_pct": 0.526
     },
-    "home_side_share": 0.5682,
+    "home_side_share": 0.5671,
     "beating_market": true,
     "by_edge": [
       {
         "label": "0-1 pts",
-        "n": 90,
-        "win_pct": 0.4889,
-        "roi": -0.0667
+        "n": 91,
+        "win_pct": 0.4945,
+        "roi": -0.0559
       },
       {
         "label": "1-2 pts",
-        "n": 104,
-        "win_pct": 0.5192,
-        "roi": -0.0087
+        "n": 105,
+        "win_pct": 0.5238,
+        "roi": 0.0
       },
       {
         "label": "2-3 pts",
-        "n": 65,
-        "win_pct": 0.4923,
-        "roi": -0.0601
+        "n": 66,
+        "win_pct": 0.4848,
+        "roi": -0.0744
       },
       {
         "label": "3-4 pts",
-        "n": 40,
-        "win_pct": 0.475,
-        "roi": -0.0932
+        "n": 41,
+        "win_pct": 0.4878,
+        "roi": -0.0687
       },
       {
         "label": "4-5 pts",
@@ -1799,26 +1832,26 @@
       },
       {
         "label": "5+ pts",
-        "n": 32,
-        "win_pct": 0.6562,
-        "roi": 0.2528
+        "n": 34,
+        "win_pct": 0.6471,
+        "roi": 0.2353
       }
     ]
   },
   "betting": {
     "summary": {
-      "bets": 104,
-      "wins": 51,
-      "losses": 53,
+      "bets": 106,
+      "wins": 52,
+      "losses": 54,
       "pushes": 0,
-      "win_pct": 0.4904,
-      "units_pl": -7.0,
-      "roi": -0.0673,
+      "win_pct": 0.4906,
+      "units_pl": -7.09,
+      "roi": -0.0669,
       "avg_edge": 2.76
     },
     "roi_ci": [
-      -0.2514,
-      0.1184
+      -0.2484,
+      0.1142
     ],
     "p_roi_positive": 0.247,
     "versions": [
@@ -2126,14 +2159,21 @@
         "wins": 0,
         "day": -1.0,
         "cum": -7.0
+      },
+      {
+        "date": "2026-12-13",
+        "bets": 2,
+        "wins": 1,
+        "day": -0.09,
+        "cum": -7.09
       }
     ],
     "movement": {
-      "n": 102,
+      "n": 103,
       "mean": 0.14,
       "toward": 24,
       "against": 20,
-      "flat": 58,
+      "flat": 59,
       "thin": true
     },
     "splits": [
@@ -2145,31 +2185,31 @@
             "key": "2-3",
             "span": [
               "2026-10-21",
-              "2026-12-12"
+              "2026-12-13"
             ],
-            "bets": 64,
+            "bets": 65,
             "wins": 32,
-            "losses": 32,
+            "losses": 33,
             "pushes": 0,
-            "win_pct": 0.5,
-            "units_pl": -3.2,
-            "roi": -0.0499,
-            "avg_edge": 2.43
+            "win_pct": 0.4923,
+            "units_pl": -4.2,
+            "roi": -0.0645,
+            "avg_edge": 2.42
           },
           {
             "label": "3-4 pts",
             "key": "3-4",
             "span": [
               "2026-10-21",
-              "2026-12-11"
+              "2026-12-13"
             ],
-            "bets": 40,
-            "wins": 19,
+            "bets": 41,
+            "wins": 20,
             "losses": 21,
             "pushes": 0,
-            "win_pct": 0.475,
-            "units_pl": -3.8,
-            "roi": -0.0951,
+            "win_pct": 0.4878,
+            "units_pl": -2.9,
+            "roi": -0.0706,
             "avg_edge": 3.29
           }
         ]
@@ -2198,16 +2238,16 @@
             "key": "away",
             "span": [
               "2026-10-21",
-              "2026-12-12"
+              "2026-12-13"
             ],
-            "bets": 42,
-            "wins": 24,
-            "losses": 18,
+            "bets": 44,
+            "wins": 25,
+            "losses": 19,
             "pushes": 0,
-            "win_pct": 0.5714,
-            "units_pl": 3.53,
-            "roi": 0.084,
-            "avg_edge": 2.68
+            "win_pct": 0.5682,
+            "units_pl": 3.44,
+            "roi": 0.0781,
+            "avg_edge": 2.69
           }
         ]
       },
@@ -2219,15 +2259,15 @@
             "key": "fav",
             "span": [
               "2026-10-21",
-              "2026-12-10"
+              "2026-12-13"
             ],
-            "bets": 52,
-            "wins": 22,
-            "losses": 30,
+            "bets": 54,
+            "wins": 23,
+            "losses": 31,
             "pushes": 0,
-            "win_pct": 0.4231,
-            "units_pl": -9.84,
-            "roi": -0.1893,
+            "win_pct": 0.4259,
+            "units_pl": -9.93,
+            "roi": -0.1839,
             "avg_edge": 2.76
           },
           {
@@ -2250,6 +2290,32 @@
       }
     ],
     "recent": [
+      {
+        "date": "2026-12-13",
+        "matchup": "Houston Rockets @ Chicago Bulls",
+        "team": "Houston Rockets",
+        "spread": -10.5,
+        "price": -110,
+        "edge": 2.3,
+        "confidence": "MEDIUM",
+        "score": "107-115",
+        "result": "L",
+        "pl": -1.0,
+        "version": "v2.2"
+      },
+      {
+        "date": "2026-12-13",
+        "matchup": "Boston Celtics @ Brooklyn Nets",
+        "team": "Boston Celtics",
+        "spread": -8.5,
+        "price": -110,
+        "edge": 3.5,
+        "confidence": "MEDIUM",
+        "score": "115-105",
+        "result": "W",
+        "pl": 0.91,
+        "version": "v2.2"
+      },
       {
         "date": "2026-12-12",
         "matchup": "New York Knicks @ Miami Heat",
@@ -2548,32 +2614,6 @@
         "result": "W",
         "pl": 0.87,
         "version": "v2.2"
-      },
-      {
-        "date": "2026-11-29",
-        "matchup": "Miami Heat @ Cleveland Cavaliers",
-        "team": "Cleveland Cavaliers",
-        "spread": 1.5,
-        "price": -114,
-        "edge": 3.3,
-        "confidence": "MEDIUM",
-        "score": "124-119",
-        "result": "L",
-        "pl": -1.0,
-        "version": "v2.2"
-      },
-      {
-        "date": "2026-11-29",
-        "matchup": "Los Angeles Clippers @ Golden State Warriors",
-        "team": "Los Angeles Clippers",
-        "spread": 3.5,
-        "price": -119,
-        "edge": 3.7,
-        "confidence": "MEDIUM",
-        "score": "103-105",
-        "result": "W",
-        "pl": 0.84,
-        "version": "v2.2"
       }
     ],
     "streak": {
@@ -2583,24 +2623,50 @@
   },
   "flags": {
     "summary": {
-      "bets": 60,
-      "wins": 39,
-      "losses": 21,
+      "bets": 62,
+      "wins": 40,
+      "losses": 22,
       "pushes": 0,
-      "win_pct": 0.65,
-      "units_pl": 14.1,
-      "roi": 0.235,
-      "avg_edge": 5.24
+      "win_pct": 0.6452,
+      "units_pl": 14.02,
+      "roi": 0.2262,
+      "avg_edge": 5.25
     },
     "movement": {
-      "n": 59,
+      "n": 61,
       "mean": 0.31,
-      "toward": 17,
+      "toward": 18,
       "against": 9,
-      "flat": 33,
+      "flat": 34,
       "thin": true
     },
     "recent": [
+      {
+        "date": "2026-12-13",
+        "matchup": "Los Angeles Clippers @ San Antonio Spurs",
+        "team": "San Antonio Spurs",
+        "spread": -8.5,
+        "price": -114,
+        "edge": 6.1,
+        "confidence": "FLAG",
+        "score": "106-111",
+        "result": "L",
+        "pl": -1.0,
+        "version": "v2.2"
+      },
+      {
+        "date": "2026-12-13",
+        "matchup": "Detroit Pistons @ Indiana Pacers",
+        "team": "Indiana Pacers",
+        "spread": -1.5,
+        "price": -108,
+        "edge": 5.3,
+        "confidence": "FLAG",
+        "score": "108-122",
+        "result": "W",
+        "pl": 0.93,
+        "version": "v2.2"
+      },
       {
         "date": "2026-12-12",
         "matchup": "Orlando Magic @ Philadelphia 76ers",
@@ -2703,32 +2769,6 @@
         "score": "104-96",
         "result": "W",
         "pl": 0.87,
-        "version": "v2.2"
-      },
-      {
-        "date": "2026-11-30",
-        "matchup": "New Orleans Pelicans @ Sacramento Kings",
-        "team": "Sacramento Kings",
-        "spread": 2.5,
-        "price": -115,
-        "edge": 6.5,
-        "confidence": "FLAG",
-        "score": "113-105",
-        "result": "L",
-        "pl": -1.0,
-        "version": "v2.2"
-      },
-      {
-        "date": "2026-11-30",
-        "matchup": "Denver Nuggets @ Detroit Pistons",
-        "team": "Denver Nuggets",
-        "spread": 4.5,
-        "price": -110,
-        "edge": 7.1,
-        "confidence": "FLAG",
-        "score": "99-112",
-        "result": "L",
-        "pl": -1.0,
         "version": "v2.2"
       }
     ]

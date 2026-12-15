@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 10:00:05",
+  "generated_at": "2026-12-15 18:15:04",
   "season": "2026-27",
   "model_version": "v2.2",
   "disclaimer": "Bets are picks with a 2-4 point edge (current rules, applied to the whole history; 4+ point edges are flags, not bets). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
@@ -9,18 +9,27 @@
   "open_bets": [
     {
       "date": "2026-12-15",
-      "commence": "2026-12-16T04:10:00Z",
-      "matchup": "Denver Nuggets @ Portland Trail Blazers",
-      "team": "Portland Trail Blazers",
-      "spread": 1.5,
+      "commence": "2026-12-16T01:11:00Z",
+      "matchup": "San Antonio Spurs @ Cleveland Cavaliers",
+      "team": "Cleveland Cavaliers",
+      "spread": 5.5,
       "price": -106,
       "book": "FanDuel",
-      "edge": 3.2,
+      "edge": 2.5,
       "confidence": "MEDIUM",
       "locked": false
     }
   ],
-  "open_flags": [],
+  "open_flags": [
+    {
+      "date": "2026-12-15",
+      "matchup": "Denver Nuggets @ Portland Trail Blazers",
+      "team": "Portland Trail Blazers",
+      "spread": 2.5,
+      "edge": 4.2,
+      "locked": false
+    }
+  ],
   "rules": {
     "edge_min": 2.0,
     "edge_flag": 4.0

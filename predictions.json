@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 18:15",
+  "generated_at": "2026-12-15 20:45",
   "ratings_file": "Dunks & Threes API (automated)",
   "model_version": "BrennyBot Smart Model v2.2",
   "pipeline_version": "2.2.0",
@@ -64,7 +64,8 @@
       "dt_win_prob": 0.434,
       "model_version": "v2.2",
       "home_abbrev": "CLE",
-      "away_abbrev": "SAS"
+      "away_abbrev": "SAS",
+      "_locked": true
     },
     {
       "home_team": "Portland Trail Blazers",
@@ -76,8 +77,8 @@
       "model_spread": -1.7,
       "ratings_spread": -1.3,
       "edge": 4.2,
-      "home_rating": 2.3,
-      "away_rating": 3.2,
+      "home_rating": 2.4,
+      "away_rating": 3.3,
       "home_hca": 2.6,
       "hca_default": 2.25,
       "home_recent_perf": 0,

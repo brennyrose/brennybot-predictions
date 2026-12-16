@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 10:00:04",
+  "generated_at": "2026-12-16 18:15:04",
   "season": "2026-27",
   "model_version": "v2.2",
   "disclaimer": "Bets are picks with a 2-4 point edge (current rules, applied to the whole history; 4+ point edges are flags, not bets). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
@@ -9,13 +9,73 @@
   "open_bets": [
     {
       "date": "2026-12-16",
+      "commence": "2026-12-17T01:40:00Z",
+      "matchup": "Milwaukee Bucks @ Houston Rockets",
+      "team": "Houston Rockets",
+      "spread": -15.5,
+      "price": -105,
+      "book": "BetMGM",
+      "edge": 3.9,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-16",
+      "commence": "2026-12-17T00:10:00Z",
+      "matchup": "Cleveland Cavaliers @ Orlando Magic",
+      "team": "Cleveland Cavaliers",
+      "spread": 2.5,
+      "price": -106,
+      "book": "FanDuel",
+      "edge": 3.8,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-16",
       "commence": "2026-12-17T02:40:00Z",
       "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
       "team": "Los Angeles Lakers",
-      "spread": 2.5,
-      "price": -102,
+      "spread": 3.5,
+      "price": -112,
+      "book": "DraftKings",
+      "edge": 3.8,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-16",
+      "commence": "2026-12-17T00:40:00Z",
+      "matchup": "San Antonio Spurs @ Toronto Raptors",
+      "team": "San Antonio Spurs",
+      "spread": 1.5,
+      "price": -119,
+      "book": "DraftKings",
+      "edge": 3.3,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-16",
+      "commence": "2026-12-17T00:10:00Z",
+      "matchup": "Washington Wizards @ Boston Celtics",
+      "team": "Boston Celtics",
+      "spread": -11.5,
+      "price": -108,
       "book": "BetMGM",
-      "edge": 2.1,
+      "edge": 3.1,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-16",
+      "commence": "2026-12-17T00:40:00Z",
+      "matchup": "Dallas Mavericks @ Brooklyn Nets",
+      "team": "Brooklyn Nets",
+      "spread": 4.5,
+      "price": -105,
+      "book": "DraftKings",
+      "edge": 2.6,
       "confidence": "MEDIUM",
       "locked": false
     }
@@ -23,41 +83,25 @@
   "open_flags": [
     {
       "date": "2026-12-16",
-      "matchup": "Milwaukee Bucks @ Houston Rockets",
-      "team": "Houston Rockets",
-      "spread": -14.5,
-      "edge": 6.1,
+      "matchup": "Phoenix Suns @ Detroit Pistons",
+      "team": "Phoenix Suns",
+      "spread": 5.5,
+      "edge": 5.0,
       "locked": false
     },
     {
       "date": "2026-12-16",
-      "matchup": "Washington Wizards @ Boston Celtics",
-      "team": "Boston Celtics",
-      "spread": -11.5,
-      "edge": 6.0,
-      "locked": false
-    },
-    {
-      "date": "2026-12-16",
-      "matchup": "Cleveland Cavaliers @ Orlando Magic",
-      "team": "Cleveland Cavaliers",
-      "spread": 4.5,
-      "edge": 5.7,
+      "matchup": "Golden State Warriors @ Indiana Pacers",
+      "team": "Indiana Pacers",
+      "spread": -6.5,
+      "edge": 4.6,
       "locked": false
     },
     {
       "date": "2026-12-16",
       "matchup": "Sacramento Kings @ Oklahoma City Thunder",
       "team": "Oklahoma City Thunder",
-      "spread": -13.5,
-      "edge": 5.3,
-      "locked": false
-    },
-    {
-      "date": "2026-12-16",
-      "matchup": "San Antonio Spurs @ Toronto Raptors",
-      "team": "San Antonio Spurs",
-      "spread": 1.5,
+      "spread": -14.5,
       "edge": 4.3,
       "locked": false
     }

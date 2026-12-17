@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 18:15",
+  "generated_at": "2026-12-16 20:45",
   "ratings_file": "Dunks & Threes API (automated)",
   "model_version": "BrennyBot Smart Model v2.2",
   "pipeline_version": "2.2.0",
@@ -64,7 +64,8 @@
       "dt_win_prob": 0.892,
       "model_version": "v2.2",
       "home_abbrev": "HOU",
-      "away_abbrev": "MIL"
+      "away_abbrev": "MIL",
+      "_locked": true
     },
     {
       "home_team": "Orlando Magic",
@@ -108,7 +109,8 @@
       "dt_win_prob": 0.558,
       "model_version": "v2.2",
       "home_abbrev": "ORL",
-      "away_abbrev": "CLE"
+      "away_abbrev": "CLE",
+      "_locked": true
     },
     {
       "home_team": "Minnesota Timberwolves",
@@ -118,10 +120,10 @@
       "vegas_spread": -3.5,
       "consensus_spread": -3.3,
       "model_spread": 0.3,
-      "ratings_spread": 0.3,
+      "ratings_spread": 0.4,
       "edge": 3.8,
-      "home_rating": 2.9,
-      "away_rating": 5.5,
+      "home_rating": 3.0,
+      "away_rating": 5.7,
       "home_hca": 2.3,
       "hca_default": 2.25,
       "home_recent_perf": 0,
@@ -146,7 +148,7 @@
       "spread_price": -112,
       "books_count": 9,
       "dt_spread": -0.7,
-      "dt_total": 226.4,
+      "dt_total": 226.3,
       "dt_home_score": 113.5,
       "dt_away_score": 112.8,
       "dt_win_prob": 0.523,
@@ -196,7 +198,8 @@
       "dt_win_prob": 0.478,
       "model_version": "v2.2",
       "home_abbrev": "TOR",
-      "away_abbrev": "SAS"
+      "away_abbrev": "SAS",
+      "_locked": true
     },
     {
       "home_team": "Boston Celtics",
@@ -240,7 +243,8 @@
       "dt_win_prob": 0.83,
       "model_version": "v2.2",
       "home_abbrev": "BOS",
-      "away_abbrev": "WAS"
+      "away_abbrev": "WAS",
+      "_locked": true
     },
     {
       "home_team": "Brooklyn Nets",
@@ -284,7 +288,8 @@
       "dt_win_prob": 0.42,
       "model_version": "v2.2",
       "home_abbrev": "BKN",
-      "away_abbrev": "DAL"
+      "away_abbrev": "DAL",
+      "_locked": true
     },
     {
       "home_team": "Detroit Pistons",
@@ -328,7 +333,8 @@
       "dt_win_prob": 0.592,
       "model_version": "v2.2",
       "home_abbrev": "DET",
-      "away_abbrev": "PHX"
+      "away_abbrev": "PHX",
+      "_locked": true
     },
     {
       "home_team": "Indiana Pacers",
@@ -372,7 +378,8 @@
       "dt_win_prob": 0.738,
       "model_version": "v2.2",
       "home_abbrev": "IND",
-      "away_abbrev": "GSW"
+      "away_abbrev": "GSW",
+      "_locked": true
     },
     {
       "home_team": "Oklahoma City Thunder",
@@ -416,7 +423,8 @@
       "dt_win_prob": 0.899,
       "model_version": "v2.2",
       "home_abbrev": "OKC",
-      "away_abbrev": "SAC"
+      "away_abbrev": "SAC",
+      "_locked": true
     },
     {
       "home_team": "Chicago Bulls",
@@ -460,7 +468,8 @@
       "dt_win_prob": 0.52,
       "model_version": "v2.2",
       "home_abbrev": "CHI",
-      "away_abbrev": "UTA"
+      "away_abbrev": "UTA",
+      "_locked": true
     },
     {
       "home_team": "Charlotte Hornets",
@@ -504,7 +513,8 @@
       "dt_win_prob": 0.581,
       "model_version": "v2.2",
       "home_abbrev": "CHA",
-      "away_abbrev": "LAC"
+      "away_abbrev": "LAC",
+      "_locked": true
     },
     {
       "home_team": "Memphis Grizzlies",
@@ -548,7 +558,8 @@
       "dt_win_prob": 0.487,
       "model_version": "v2.2",
       "home_abbrev": "MEM",
-      "away_abbrev": "MIA"
+      "away_abbrev": "MIA",
+      "_locked": true
     },
     {
       "home_team": "New Orleans Pelicans",
@@ -592,7 +603,8 @@
       "dt_win_prob": 0.332,
       "model_version": "v2.2",
       "home_abbrev": "NOP",
-      "away_abbrev": "NYK"
+      "away_abbrev": "NYK",
+      "_locked": true
     }
   ],
   "summary": {

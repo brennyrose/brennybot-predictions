@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 18:20:03",
+  "generated_at": "2026-12-16 20:10:03",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -48,7 +48,8 @@
       "vegas_away_prob_novig": 0.4093,
       "market_overround": 0.0265,
       "home_edge_vs_novig": -0.0038,
-      "away_edge_vs_novig": 0.0038
+      "away_edge_vs_novig": 0.0038,
+      "_locked": true
     },
     {
       "away_team": "NYI",

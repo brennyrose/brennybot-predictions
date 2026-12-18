@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 18:20:03",
+  "generated_at": "2026-12-17 20:10:03",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -56,7 +56,8 @@
       "best_bet_edge_vs_novig": 0.0338,
       "full_kelly_pct": 0.0423,
       "full_kelly_exec": 0.0555,
-      "stake_pct_bankroll": 0.0139
+      "stake_pct_bankroll": 0.0139,
+      "_locked": true
     },
     {
       "away_team": "CGY",
@@ -103,7 +104,8 @@
       "vegas_away_prob_novig": 0.3096,
       "market_overround": 0.0095,
       "home_edge_vs_novig": 0.0132,
-      "away_edge_vs_novig": -0.0132
+      "away_edge_vs_novig": -0.0132,
+      "_locked": true
     },
     {
       "away_team": "L.A",
@@ -150,7 +152,8 @@
       "vegas_away_prob_novig": 0.4859,
       "market_overround": 0.0189,
       "home_edge_vs_novig": 0.0185,
-      "away_edge_vs_novig": -0.0185
+      "away_edge_vs_novig": -0.0185,
+      "_locked": true
     },
     {
       "away_team": "DET",
@@ -205,7 +208,8 @@
       "best_bet_edge_vs_novig": 0.0241,
       "full_kelly_pct": 0.0267,
       "full_kelly_exec": 0.0361,
-      "stake_pct_bankroll": 0.009
+      "stake_pct_bankroll": 0.009,
+      "_locked": true
     },
     {
       "away_team": "SEA",
@@ -260,7 +264,8 @@
       "best_bet_edge_vs_novig": 0.0519,
       "full_kelly_pct": 0.0691,
       "full_kelly_exec": 0.0799,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "TOR",
@@ -315,7 +320,8 @@
       "best_bet_edge_vs_novig": 0.08,
       "full_kelly_pct": 0.2233,
       "full_kelly_exec": 0.2263,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "DAL",
@@ -370,7 +376,8 @@
       "best_bet_edge_vs_novig": 0.0235,
       "full_kelly_pct": 0.0219,
       "full_kelly_exec": 0.0411,
-      "stake_pct_bankroll": 0.0103
+      "stake_pct_bankroll": 0.0103,
+      "_locked": true
     },
     {
       "away_team": "CAR",

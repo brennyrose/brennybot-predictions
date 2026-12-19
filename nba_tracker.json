@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 10:00:04",
+  "generated_at": "2026-12-19 18:15:04",
   "season": "2026-27",
   "model_version": "v2.2",
   "disclaimer": "Bets are picks with a 2-4 point edge (current rules, applied to the whole history; 4+ point edges are flags, not bets). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
@@ -10,18 +10,18 @@
   "open_flags": [
     {
       "date": "2026-12-19",
-      "matchup": "Los Angeles Lakers @ Denver Nuggets",
-      "team": "Los Angeles Lakers",
-      "spread": 5.5,
-      "edge": 5.3,
-      "locked": false
-    },
-    {
-      "date": "2026-12-19",
       "matchup": "Portland Trail Blazers @ Charlotte Hornets",
       "team": "Charlotte Hornets",
       "spread": 4.5,
       "edge": 5.0,
+      "locked": true
+    },
+    {
+      "date": "2026-12-19",
+      "matchup": "Chicago Bulls @ Dallas Mavericks",
+      "team": "Chicago Bulls",
+      "spread": 6.5,
+      "edge": 4.2,
       "locked": false
     },
     {
@@ -29,14 +29,6 @@
       "matchup": "Orlando Magic @ Atlanta Hawks",
       "team": "Orlando Magic",
       "spread": 4.5,
-      "edge": 4.2,
-      "locked": false
-    },
-    {
-      "date": "2026-12-19",
-      "matchup": "Chicago Bulls @ Dallas Mavericks",
-      "team": "Chicago Bulls",
-      "spread": 6.5,
       "edge": 4.1,
       "locked": false
     }

@@ -1,38 +1,74 @@
 {
-  "generated_at": "2026-12-19 20:45:04",
+  "generated_at": "2026-12-20 10:00:04",
   "season": "2026-27",
   "model_version": "v2.2",
   "disclaimer": "Bets are picks with a 2-4 point edge (current rules, applied to the whole history; 4+ point edges are flags, not bets). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
   "breakeven": 0.5238,
-  "games_logged": 413,
-  "games_graded": 409,
-  "open_bets": [],
-  "open_flags": [
+  "games_logged": 423,
+  "games_graded": 413,
+  "open_bets": [
     {
-      "date": "2026-12-19",
-      "matchup": "Portland Trail Blazers @ Charlotte Hornets",
-      "team": "Charlotte Hornets",
-      "spread": 4.5,
-      "edge": 5.0,
-      "locked": true
+      "date": "2026-12-20",
+      "commence": "2026-12-21T01:10:00Z",
+      "matchup": "Golden State Warriors @ Milwaukee Bucks",
+      "team": "Golden State Warriors",
+      "spread": -4.5,
+      "price": -110,
+      "book": "FanDuel",
+      "edge": 3.9,
+      "confidence": "MEDIUM",
+      "locked": false
     },
     {
-      "date": "2026-12-19",
-      "matchup": "Chicago Bulls @ Dallas Mavericks",
-      "team": "Chicago Bulls",
-      "spread": 6.5,
-      "edge": 4.2,
-      "locked": true
+      "date": "2026-12-20",
+      "commence": "2026-12-20T23:10:00Z",
+      "matchup": "Utah Jazz @ Cleveland Cavaliers",
+      "team": "Cleveland Cavaliers",
+      "spread": -7.5,
+      "price": -105,
+      "book": "BetMGM",
+      "edge": 3.0,
+      "confidence": "MEDIUM",
+      "locked": false
     },
     {
-      "date": "2026-12-19",
-      "matchup": "Orlando Magic @ Atlanta Hawks",
-      "team": "Orlando Magic",
-      "spread": 4.5,
-      "edge": 4.1,
-      "locked": true
+      "date": "2026-12-20",
+      "commence": "2026-12-21T00:10:00Z",
+      "matchup": "Oklahoma City Thunder @ Atlanta Hawks",
+      "team": "Atlanta Hawks",
+      "spread": 1.5,
+      "price": -118,
+      "book": "FanDuel",
+      "edge": 3.0,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-20",
+      "commence": "2026-12-21T01:10:00Z",
+      "matchup": "Detroit Pistons @ Boston Celtics",
+      "team": "Boston Celtics",
+      "spread": -7.5,
+      "price": -110,
+      "book": "FanDuel",
+      "edge": 3.0,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-20",
+      "commence": "2026-12-20T23:10:00Z",
+      "matchup": "Sacramento Kings @ Miami Heat",
+      "team": "Miami Heat",
+      "spread": -13.5,
+      "price": -108,
+      "book": "FanDuel",
+      "edge": 2.6,
+      "confidence": "MEDIUM",
+      "locked": false
     }
   ],
+  "open_flags": [],
   "rules": {
     "edge_min": 2.0,
     "edge_flag": 4.0
@@ -1528,24 +1564,63 @@
     },
     "flags": {
       "summary": {
-        "bets": 133,
+        "bets": 136,
         "wins": 69,
-        "losses": 64,
+        "losses": 67,
         "pushes": 0,
-        "win_pct": 0.5188,
-        "units_pl": -1.76,
-        "roi": -0.0132,
-        "avg_edge": 5.37
+        "win_pct": 0.5074,
+        "units_pl": -4.76,
+        "roi": -0.035,
+        "avg_edge": 5.35
       },
       "movement": {
-        "n": 126,
+        "n": 129,
         "mean": 0.02,
         "toward": 27,
         "against": 27,
-        "flat": 72,
+        "flat": 75,
         "thin": true
       },
       "recent": [
+        {
+          "date": "2026-12-19",
+          "matchup": "Portland Trail Blazers @ Charlotte Hornets",
+          "team": "Charlotte Hornets",
+          "spread": 4.5,
+          "price": -106,
+          "edge": 5.0,
+          "confidence": "FLAG",
+          "score": "119-108",
+          "result": "L",
+          "pl": -1.0,
+          "version": "v2.2"
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "Orlando Magic @ Atlanta Hawks",
+          "team": "Orlando Magic",
+          "spread": 4.5,
+          "price": -118,
+          "edge": 4.1,
+          "confidence": "FLAG",
+          "score": "91-99",
+          "result": "L",
+          "pl": -1.0,
+          "version": "v2.2"
+        },
+        {
+          "date": "2026-12-19",
+          "matchup": "Chicago Bulls @ Dallas Mavericks",
+          "team": "Chicago Bulls",
+          "spread": 6.5,
+          "price": -110,
+          "edge": 4.2,
+          "confidence": "FLAG",
+          "score": "107-128",
+          "result": "L",
+          "pl": -1.0,
+          "version": "v2.2"
+        },
         {
           "date": "2026-12-18",
           "matchup": "Utah Jazz @ Boston Celtics",
@@ -1635,45 +1710,6 @@
           "score": "120-111",
           "result": "L",
           "pl": -1.0,
-          "version": "v2.2"
-        },
-        {
-          "date": "2026-12-14",
-          "matchup": "Toronto Raptors @ Charlotte Hornets",
-          "team": "Charlotte Hornets",
-          "spread": 1.5,
-          "price": -115,
-          "edge": 4.3,
-          "confidence": "FLAG",
-          "score": "99-110",
-          "result": "W",
-          "pl": 0.87,
-          "version": "v2.2"
-        },
-        {
-          "date": "2026-12-14",
-          "matchup": "Philadelphia 76ers @ Orlando Magic",
-          "team": "Orlando Magic",
-          "spread": 2.5,
-          "price": -120,
-          "edge": 4.9,
-          "confidence": "FLAG",
-          "score": "101-133",
-          "result": "W",
-          "pl": 0.83,
-          "version": "v2.2"
-        },
-        {
-          "date": "2026-12-14",
-          "matchup": "Milwaukee Bucks @ Dallas Mavericks",
-          "team": "Dallas Mavericks",
-          "spread": -7.5,
-          "price": -105,
-          "edge": 5.7,
-          "confidence": "FLAG",
-          "score": "104-119",
-          "result": "W",
-          "pl": 0.95,
           "version": "v2.2"
         }
       ]
@@ -1798,29 +1834,29 @@
   },
   "status": "ok",
   "predictions": {
-    "n": 409,
-    "model_mae": 10.743,
-    "vegas_mae": 10.833,
-    "dt_mae": 10.65,
-    "dt_n": 409,
-    "model_su": 0.6904,
-    "vegas_su": 0.6601,
+    "n": 413,
+    "model_mae": 10.77,
+    "vegas_mae": 10.824,
+    "dt_mae": 10.656,
+    "dt_n": 413,
+    "model_su": 0.6886,
+    "vegas_su": 0.661,
     "model_home_bias": 0.59,
     "vegas_home_bias": 0.06,
-    "avg_home_margin": 1.4,
+    "avg_home_margin": 1.41,
     "ats_all": {
-      "n": 405,
+      "n": 409,
       "wins": 217,
-      "win_pct": 0.5358
+      "win_pct": 0.5306
     },
-    "home_side_share": 0.5827,
+    "home_side_share": 0.5819,
     "beating_market": true,
     "by_edge": [
       {
         "label": "0-1 pts",
-        "n": 97,
-        "win_pct": 0.4948,
-        "roi": -0.0553
+        "n": 98,
+        "win_pct": 0.4898,
+        "roi": -0.0649
       },
       {
         "label": "1-2 pts",
@@ -1842,15 +1878,15 @@
       },
       {
         "label": "4-5 pts",
-        "n": 35,
-        "win_pct": 0.6286,
-        "roi": 0.2
+        "n": 37,
+        "win_pct": 0.5946,
+        "roi": 0.1351
       },
       {
         "label": "5+ pts",
-        "n": 37,
-        "win_pct": 0.6486,
-        "roi": 0.2383
+        "n": 38,
+        "win_pct": 0.6316,
+        "roi": 0.2057
       }
     ]
   },
@@ -2674,24 +2710,63 @@
   },
   "flags": {
     "summary": {
-      "bets": 72,
+      "bets": 75,
       "wins": 46,
-      "losses": 26,
+      "losses": 29,
       "pushes": 0,
-      "win_pct": 0.6389,
-      "units_pl": 15.33,
-      "roi": 0.213,
-      "avg_edge": 5.18
+      "win_pct": 0.6133,
+      "units_pl": 12.33,
+      "roi": 0.1645,
+      "avg_edge": 5.15
     },
     "movement": {
-      "n": 71,
-      "mean": 0.27,
+      "n": 74,
+      "mean": 0.26,
       "toward": 20,
       "against": 13,
-      "flat": 38,
+      "flat": 41,
       "thin": true
     },
     "recent": [
+      {
+        "date": "2026-12-19",
+        "matchup": "Portland Trail Blazers @ Charlotte Hornets",
+        "team": "Charlotte Hornets",
+        "spread": 4.5,
+        "price": -106,
+        "edge": 5.0,
+        "confidence": "FLAG",
+        "score": "119-108",
+        "result": "L",
+        "pl": -1.0,
+        "version": "v2.2"
+      },
+      {
+        "date": "2026-12-19",
+        "matchup": "Orlando Magic @ Atlanta Hawks",
+        "team": "Orlando Magic",
+        "spread": 4.5,
+        "price": -118,
+        "edge": 4.1,
+        "confidence": "FLAG",
+        "score": "91-99",
+        "result": "L",
+        "pl": -1.0,
+        "version": "v2.2"
+      },
+      {
+        "date": "2026-12-19",
+        "matchup": "Chicago Bulls @ Dallas Mavericks",
+        "team": "Chicago Bulls",
+        "spread": 6.5,
+        "price": -110,
+        "edge": 4.2,
+        "confidence": "FLAG",
+        "score": "107-128",
+        "result": "L",
+        "pl": -1.0,
+        "version": "v2.2"
+      },
       {
         "date": "2026-12-18",
         "matchup": "Utah Jazz @ Boston Celtics",
@@ -2781,45 +2856,6 @@
         "score": "120-111",
         "result": "L",
         "pl": -1.0,
-        "version": "v2.2"
-      },
-      {
-        "date": "2026-12-14",
-        "matchup": "Toronto Raptors @ Charlotte Hornets",
-        "team": "Charlotte Hornets",
-        "spread": 1.5,
-        "price": -115,
-        "edge": 4.3,
-        "confidence": "FLAG",
-        "score": "99-110",
-        "result": "W",
-        "pl": 0.87,
-        "version": "v2.2"
-      },
-      {
-        "date": "2026-12-14",
-        "matchup": "Philadelphia 76ers @ Orlando Magic",
-        "team": "Orlando Magic",
-        "spread": 2.5,
-        "price": -120,
-        "edge": 4.9,
-        "confidence": "FLAG",
-        "score": "101-133",
-        "result": "W",
-        "pl": 0.83,
-        "version": "v2.2"
-      },
-      {
-        "date": "2026-12-14",
-        "matchup": "Milwaukee Bucks @ Dallas Mavericks",
-        "team": "Dallas Mavericks",
-        "spread": -7.5,
-        "price": -105,
-        "edge": 5.7,
-        "confidence": "FLAG",
-        "score": "104-119",
-        "result": "W",
-        "pl": 0.95,
         "version": "v2.2"
       }
     ]

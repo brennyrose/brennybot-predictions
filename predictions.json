@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 18:15",
+  "generated_at": "2026-12-19 20:45",
   "ratings_file": "Dunks & Threes API (automated)",
   "model_version": "BrennyBot Smart Model v2.2",
   "pipeline_version": "2.2.0",
@@ -109,7 +109,8 @@
       "dt_win_prob": 0.635,
       "model_version": "v2.2",
       "home_abbrev": "DAL",
-      "away_abbrev": "CHI"
+      "away_abbrev": "CHI",
+      "_locked": true
     },
     {
       "home_team": "Atlanta Hawks",
@@ -153,7 +154,8 @@
       "dt_win_prob": 0.59,
       "model_version": "v2.2",
       "home_abbrev": "ATL",
-      "away_abbrev": "ORL"
+      "away_abbrev": "ORL",
+      "_locked": true
     },
     {
       "home_team": "Denver Nuggets",
@@ -162,11 +164,11 @@
       "commence": "2026-12-20T02:10:00Z",
       "vegas_spread": -7.5,
       "consensus_spread": -7.2,
-      "model_spread": -7.8,
-      "ratings_spread": -7.8,
-      "edge": 0.3,
-      "home_rating": 4.3,
-      "away_rating": -1.3,
+      "model_spread": -8.2,
+      "ratings_spread": -8.2,
+      "edge": 0.7,
+      "home_rating": 4.2,
+      "away_rating": -1.7,
       "home_hca": 2.2,
       "hca_default": 2.25,
       "home_recent_perf": 0,
@@ -190,11 +192,11 @@
       "spread_book": "BetMGM",
       "spread_price": -102,
       "books_count": 9,
-      "dt_spread": -6.1,
-      "dt_total": 233.7,
-      "dt_home_score": 119.9,
-      "dt_away_score": 113.8,
-      "dt_win_prob": 0.694,
+      "dt_spread": -6.6,
+      "dt_total": 237.2,
+      "dt_home_score": 121.9,
+      "dt_away_score": 115.3,
+      "dt_win_prob": 0.706,
       "model_version": "v2.2",
       "home_abbrev": "DEN",
       "away_abbrev": "LAL"

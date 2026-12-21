@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 18:15",
+  "generated_at": "2026-12-20 20:45",
   "ratings_file": "Dunks & Threes API (automated)",
   "model_version": "BrennyBot Smart Model v2.2",
   "pipeline_version": "2.2.0",
@@ -154,7 +154,8 @@
       "dt_win_prob": 0.76,
       "model_version": "v2.2",
       "home_abbrev": "BOS",
-      "away_abbrev": "DET"
+      "away_abbrev": "DET",
+      "_locked": true
     },
     {
       "home_team": "Atlanta Hawks",
@@ -198,7 +199,8 @@
       "dt_win_prob": 0.513,
       "model_version": "v2.2",
       "home_abbrev": "ATL",
-      "away_abbrev": "OKC"
+      "away_abbrev": "OKC",
+      "_locked": true
     },
     {
       "home_team": "Milwaukee Bucks",
@@ -242,7 +244,8 @@
       "dt_win_prob": 0.288,
       "model_version": "v2.2",
       "home_abbrev": "MIL",
-      "away_abbrev": "GSW"
+      "away_abbrev": "GSW",
+      "_locked": true
     },
     {
       "home_team": "New Orleans Pelicans",
@@ -286,7 +289,8 @@
       "dt_win_prob": 0.23,
       "model_version": "v2.2",
       "home_abbrev": "NOP",
-      "away_abbrev": "SAS"
+      "away_abbrev": "SAS",
+      "_locked": true
     },
     {
       "home_team": "Los Angeles Clippers",
@@ -298,8 +302,8 @@
       "model_spread": 4.2,
       "ratings_spread": 4.5,
       "edge": 0.3,
-      "home_rating": -7.5,
-      "away_rating": -0.8,
+      "home_rating": -7.4,
+      "away_rating": -0.7,
       "home_hca": 2.6,
       "hca_default": 2.25,
       "home_recent_perf": 0,

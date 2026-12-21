@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 10:00:04",
+  "generated_at": "2026-12-21 18:15:04",
   "season": "2026-27",
   "model_version": "v2.2",
   "disclaimer": "Bets are picks with a 2-4 point edge (current rules, applied to the whole history; 4+ point edges are flags, not bets). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
@@ -12,22 +12,10 @@
       "commence": "2026-12-22T00:10:00Z",
       "matchup": "Sacramento Kings @ Orlando Magic",
       "team": "Sacramento Kings",
-      "spread": 12.5,
-      "price": -111,
-      "book": "DraftKings",
-      "edge": 3.9,
-      "confidence": "MEDIUM",
-      "locked": false
-    },
-    {
-      "date": "2026-12-21",
-      "commence": "2026-12-22T00:40:00Z",
-      "matchup": "Portland Trail Blazers @ Brooklyn Nets",
-      "team": "Brooklyn Nets",
-      "spread": 7.5,
-      "price": -115,
-      "book": "DraftKings",
-      "edge": 3.1,
+      "spread": 11.5,
+      "price": -106,
+      "book": "FanDuel",
+      "edge": 2.6,
       "confidence": "MEDIUM",
       "locked": false
     },
@@ -36,22 +24,10 @@
       "commence": "2026-12-22T01:10:00Z",
       "matchup": "Phoenix Suns @ Minnesota Timberwolves",
       "team": "Phoenix Suns",
-      "spread": 9.5,
-      "price": -112,
+      "spread": 8.5,
+      "price": -106,
       "book": "DraftKings",
-      "edge": 2.7,
-      "confidence": "MEDIUM",
-      "locked": false
-    },
-    {
-      "date": "2026-12-21",
-      "commence": "2026-12-22T03:40:00Z",
-      "matchup": "Denver Nuggets @ Los Angeles Clippers",
-      "team": "Los Angeles Clippers",
-      "spread": 9.5,
-      "price": -108,
-      "book": "FanDuel",
-      "edge": 2.0,
+      "edge": 2.1,
       "confidence": "MEDIUM",
       "locked": false
     }
@@ -62,7 +38,7 @@
       "matchup": "New York Knicks @ Cleveland Cavaliers",
       "team": "Cleveland Cavaliers",
       "spread": -1.5,
-      "edge": 6.7,
+      "edge": 6.8,
       "locked": false
     },
     {
@@ -70,7 +46,7 @@
       "matchup": "Philadelphia 76ers @ Charlotte Hornets",
       "team": "Charlotte Hornets",
       "spread": 1.5,
-      "edge": 6.2,
+      "edge": 6.0,
       "locked": false
     },
     {
@@ -78,14 +54,6 @@
       "matchup": "Chicago Bulls @ Miami Heat",
       "team": "Miami Heat",
       "spread": -7.5,
-      "edge": 5.1,
-      "locked": false
-    },
-    {
-      "date": "2026-12-21",
-      "matchup": "Milwaukee Bucks @ San Antonio Spurs",
-      "team": "San Antonio Spurs",
-      "spread": -14.5,
       "edge": 5.1,
       "locked": false
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 18:20:03",
+  "generated_at": "2026-12-20 20:10:03",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -320,7 +320,8 @@
       "best_bet_edge_vs_novig": 0.0392,
       "full_kelly_pct": 0.0754,
       "full_kelly_exec": 0.087,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "NYR",
@@ -375,7 +376,8 @@
       "best_bet_edge_vs_novig": 0.0279,
       "full_kelly_pct": 0.0251,
       "full_kelly_exec": 0.0514,
-      "stake_pct_bankroll": 0.0128
+      "stake_pct_bankroll": 0.0128,
+      "_locked": true
     },
     {
       "away_team": "ANA",
@@ -430,7 +432,8 @@
       "best_bet_edge_vs_novig": 0.0965,
       "full_kelly_pct": 0.1542,
       "full_kelly_exec": 0.1663,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "SEA",
@@ -477,7 +480,8 @@
       "vegas_away_prob_novig": 0.2358,
       "market_overround": 0.0242,
       "home_edge_vs_novig": 0.003,
-      "away_edge_vs_novig": -0.003
+      "away_edge_vs_novig": -0.003,
+      "_locked": true
     }
   ],
   "odds_api_remaining": 354

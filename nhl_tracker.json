@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21 03:00:01",
+  "generated_at": "2026-12-21 21:03:39",
   "season": "20262027",
   "season_label": "2026-27",
   "model_version": "v3",
   "disclaimer": "Fair-line results price every bet at the no-vig number, which isolates model skill from execution. They are a benchmark, not a P&L \u2014 real results depend on the prices you actually get, when you bet, and whether you take every suggestion. The actual-price column uses the odds the pipeline logged.",
-  "games_logged": 577,
+  "games_logged": 582,
   "games_graded": 577,
   "career": {
     "status": "ok",
@@ -22,34 +22,34 @@
     "current_version": "v3",
     "combined": {
       "fair": {
-        "bets": 638,
+        "bets": 636,
         "wins": 347,
-        "losses": 291,
-        "win_pct": 0.5439,
-        "flat_roi": 0.0662,
-        "flat_profit": 42.26,
-        "units_staked": 1207.76,
-        "units_pl": 84.32,
-        "roi_on_turnover": 0.0698,
-        "avg_odds": -18
+        "losses": 289,
+        "win_pct": 0.5456,
+        "flat_roi": 0.0696,
+        "flat_profit": 44.26,
+        "units_staked": 1203.76,
+        "units_pl": 88.32,
+        "roi_on_turnover": 0.0734,
+        "avg_odds": -25
       },
       "actual": {
-        "bets": 638,
+        "bets": 636,
         "wins": 347,
-        "losses": 291,
-        "win_pct": 0.5439,
-        "flat_roi": 0.0422,
-        "flat_profit": 26.9,
-        "units_staked": 1207.76,
-        "units_pl": 55.19,
-        "roi_on_turnover": 0.0457,
-        "avg_odds": -18
+        "losses": 289,
+        "win_pct": 0.5456,
+        "flat_roi": 0.0454,
+        "flat_profit": 28.9,
+        "units_staked": 1203.76,
+        "units_pl": 59.19,
+        "roi_on_turnover": 0.0492,
+        "avg_odds": -25
       },
       "fair_roi_ci": [
-        -0.0107,
-        0.1426
+        -0.0108,
+        0.1486
       ],
-      "p_roi_positive": 0.95
+      "p_roi_positive": 0.954
     },
     "by_version": [
       {
@@ -82,18 +82,18 @@
           "2026-09-29",
           "2026-12-20"
         ],
-        "bets": 313,
+        "bets": 311,
         "wins": 170,
-        "losses": 143,
-        "win_pct": 0.5431,
-        "flat_roi": 0.0647,
-        "flat_profit": 20.25,
-        "units_staked": 596.97,
-        "units_pl": 39.79,
-        "roi_on_turnover": 0.0667,
-        "avg_odds": -10,
-        "actual_flat_roi": 0.0411,
-        "actual_units_pl": 25.64,
+        "losses": 141,
+        "win_pct": 0.5466,
+        "flat_roi": 0.0716,
+        "flat_profit": 22.25,
+        "units_staked": 592.97,
+        "units_pl": 43.79,
+        "roi_on_turnover": 0.0739,
+        "avg_odds": -25,
+        "actual_flat_roi": 0.0478,
+        "actual_units_pl": 29.64,
         "clv": {
           "n": 267,
           "mean": -1.137,
@@ -157,18 +157,18 @@
           "2026-09-29",
           "2026-12-20"
         ],
-        "bets": 313,
+        "bets": 311,
         "wins": 170,
-        "losses": 143,
-        "win_pct": 0.5431,
-        "flat_roi": 0.0647,
-        "flat_profit": 20.25,
-        "units_staked": 596.97,
-        "units_pl": 39.79,
-        "roi_on_turnover": 0.0667,
-        "avg_odds": -10,
-        "actual_flat_roi": 0.0411,
-        "actual_units_pl": 25.64,
+        "losses": 141,
+        "win_pct": 0.5466,
+        "flat_roi": 0.0716,
+        "flat_profit": 22.25,
+        "units_staked": 592.97,
+        "units_pl": 43.79,
+        "roi_on_turnover": 0.0739,
+        "avg_odds": -25,
+        "actual_flat_roi": 0.0478,
+        "actual_units_pl": 29.64,
         "clv": {
           "n": 267,
           "mean": -1.137,
@@ -1336,11 +1336,11 @@
       },
       {
         "date": "2026-11-01",
-        "bets": 2,
+        "bets": 1,
         "wins": 1,
-        "day_fair": 0.33,
-        "cum_fair": 72.76,
-        "cum_actual": 52.55,
+        "day_fair": 2.33,
+        "cum_fair": 74.76,
+        "cum_actual": 54.55,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1350,8 +1350,8 @@
         "bets": 1,
         "wins": 1,
         "day_fair": 2.2,
-        "cum_fair": 74.96,
-        "cum_actual": 54.67,
+        "cum_fair": 76.96,
+        "cum_actual": 56.67,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1361,8 +1361,8 @@
         "bets": 6,
         "wins": 3,
         "day_fair": -1.83,
-        "cum_fair": 73.13,
-        "cum_actual": 52.61,
+        "cum_fair": 75.13,
+        "cum_actual": 54.61,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1372,8 +1372,8 @@
         "bets": 2,
         "wins": 1,
         "day_fair": -0.65,
-        "cum_fair": 72.48,
-        "cum_actual": 51.88,
+        "cum_fair": 74.48,
+        "cum_actual": 53.88,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1383,8 +1383,8 @@
         "bets": 6,
         "wins": 3,
         "day_fair": -2.51,
-        "cum_fair": 69.98,
-        "cum_actual": 49.17,
+        "cum_fair": 71.98,
+        "cum_actual": 51.17,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1394,8 +1394,8 @@
         "bets": 1,
         "wins": 1,
         "day_fair": 0.81,
-        "cum_fair": 70.79,
-        "cum_actual": 49.9,
+        "cum_fair": 72.79,
+        "cum_actual": 51.9,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1405,8 +1405,8 @@
         "bets": 5,
         "wins": 2,
         "day_fair": -2.77,
-        "cum_fair": 68.01,
-        "cum_actual": 47.0,
+        "cum_fair": 70.01,
+        "cum_actual": 49.0,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1416,8 +1416,8 @@
         "bets": 4,
         "wins": 4,
         "day_fair": 7.7,
-        "cum_fair": 75.72,
-        "cum_actual": 54.31,
+        "cum_fair": 77.72,
+        "cum_actual": 56.31,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1427,8 +1427,8 @@
         "bets": 1,
         "wins": 0,
         "day_fair": -2.0,
-        "cum_fair": 73.72,
-        "cum_actual": 52.31,
+        "cum_fair": 75.72,
+        "cum_actual": 54.31,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1438,8 +1438,8 @@
         "bets": 5,
         "wins": 2,
         "day_fair": -2.56,
-        "cum_fair": 71.16,
-        "cum_actual": 49.59,
+        "cum_fair": 73.16,
+        "cum_actual": 51.59,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1449,8 +1449,8 @@
         "bets": 5,
         "wins": 1,
         "day_fair": -5.19,
-        "cum_fair": 65.97,
-        "cum_actual": 44.36,
+        "cum_fair": 67.97,
+        "cum_actual": 46.36,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1460,8 +1460,8 @@
         "bets": 7,
         "wins": 3,
         "day_fair": -1.33,
-        "cum_fair": 64.64,
-        "cum_actual": 42.77,
+        "cum_fair": 66.64,
+        "cum_actual": 44.77,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1471,8 +1471,8 @@
         "bets": 1,
         "wins": 1,
         "day_fair": 1.04,
-        "cum_fair": 65.68,
-        "cum_actual": 43.74,
+        "cum_fair": 67.68,
+        "cum_actual": 45.74,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1482,8 +1482,8 @@
         "bets": 7,
         "wins": 3,
         "day_fair": -2.07,
-        "cum_fair": 63.61,
-        "cum_actual": 41.39,
+        "cum_fair": 65.61,
+        "cum_actual": 43.39,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1493,8 +1493,8 @@
         "bets": 4,
         "wins": 1,
         "day_fair": -2.96,
-        "cum_fair": 60.66,
-        "cum_actual": 38.37,
+        "cum_fair": 62.66,
+        "cum_actual": 40.37,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1504,8 +1504,8 @@
         "bets": 2,
         "wins": 1,
         "day_fair": 0.09,
-        "cum_fair": 60.74,
-        "cum_actual": 38.37,
+        "cum_fair": 62.74,
+        "cum_actual": 40.37,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1515,8 +1515,8 @@
         "bets": 10,
         "wins": 7,
         "day_fair": 7.63,
-        "cum_fair": 68.37,
-        "cum_actual": 45.45,
+        "cum_fair": 70.37,
+        "cum_actual": 47.45,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1526,8 +1526,8 @@
         "bets": 2,
         "wins": 0,
         "day_fair": -4.0,
-        "cum_fair": 64.37,
-        "cum_actual": 41.45,
+        "cum_fair": 66.37,
+        "cum_actual": 43.45,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1537,8 +1537,8 @@
         "bets": 9,
         "wins": 7,
         "day_fair": 10.2,
-        "cum_fair": 74.57,
-        "cum_actual": 50.95,
+        "cum_fair": 76.57,
+        "cum_actual": 52.95,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1548,8 +1548,8 @@
         "bets": 9,
         "wins": 3,
         "day_fair": -5.56,
-        "cum_fair": 69.01,
-        "cum_actual": 45.19,
+        "cum_fair": 71.01,
+        "cum_actual": 47.19,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1559,8 +1559,8 @@
         "bets": 2,
         "wins": 1,
         "day_fair": -0.19,
-        "cum_fair": 68.83,
-        "cum_actual": 44.94,
+        "cum_fair": 70.83,
+        "cum_actual": 46.94,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1570,8 +1570,8 @@
         "bets": 6,
         "wins": 3,
         "day_fair": -0.83,
-        "cum_fair": 68.0,
-        "cum_actual": 43.89,
+        "cum_fair": 70.0,
+        "cum_actual": 45.89,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1581,8 +1581,8 @@
         "bets": 9,
         "wins": 8,
         "day_fair": 13.36,
-        "cum_fair": 81.35,
-        "cum_actual": 56.54,
+        "cum_fair": 83.35,
+        "cum_actual": 58.54,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1592,8 +1592,8 @@
         "bets": 6,
         "wins": 3,
         "day_fair": 0.94,
-        "cum_fair": 82.29,
-        "cum_actual": 57.23,
+        "cum_fair": 84.29,
+        "cum_actual": 59.23,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1603,8 +1603,8 @@
         "bets": 9,
         "wins": 4,
         "day_fair": -4.92,
-        "cum_fair": 77.38,
-        "cum_actual": 52.09,
+        "cum_fair": 79.38,
+        "cum_actual": 54.09,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1614,8 +1614,8 @@
         "bets": 1,
         "wins": 1,
         "day_fair": 0.74,
-        "cum_fair": 78.11,
-        "cum_actual": 52.78,
+        "cum_fair": 80.11,
+        "cum_actual": 54.78,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1625,8 +1625,8 @@
         "bets": 4,
         "wins": 2,
         "day_fair": 0.13,
-        "cum_fair": 78.24,
-        "cum_actual": 52.76,
+        "cum_fair": 80.24,
+        "cum_actual": 54.76,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1636,8 +1636,8 @@
         "bets": 5,
         "wins": 3,
         "day_fair": 0.92,
-        "cum_fair": 79.16,
-        "cum_actual": 53.51,
+        "cum_fair": 81.16,
+        "cum_actual": 55.51,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1647,8 +1647,8 @@
         "bets": 2,
         "wins": 2,
         "day_fair": 4.21,
-        "cum_fair": 83.37,
-        "cum_actual": 57.51,
+        "cum_fair": 85.37,
+        "cum_actual": 59.51,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1658,8 +1658,8 @@
         "bets": 9,
         "wins": 4,
         "day_fair": -0.21,
-        "cum_fair": 83.16,
-        "cum_actual": 56.86,
+        "cum_fair": 85.16,
+        "cum_actual": 58.86,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1669,8 +1669,8 @@
         "bets": 3,
         "wins": 2,
         "day_fair": 0.23,
-        "cum_fair": 83.39,
-        "cum_actual": 56.95,
+        "cum_fair": 85.39,
+        "cum_actual": 58.95,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1680,8 +1680,8 @@
         "bets": 8,
         "wins": 3,
         "day_fair": -6.02,
-        "cum_fair": 77.37,
-        "cum_actual": 50.77,
+        "cum_fair": 79.37,
+        "cum_actual": 52.77,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1691,8 +1691,8 @@
         "bets": 4,
         "wins": 2,
         "day_fair": -1.14,
-        "cum_fair": 76.22,
-        "cum_actual": 49.46,
+        "cum_fair": 78.22,
+        "cum_actual": 51.46,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1702,8 +1702,8 @@
         "bets": 3,
         "wins": 2,
         "day_fair": 0.19,
-        "cum_fair": 76.41,
-        "cum_actual": 49.56,
+        "cum_fair": 78.41,
+        "cum_actual": 51.56,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1713,8 +1713,8 @@
         "bets": 6,
         "wins": 1,
         "day_fair": -6.7,
-        "cum_fair": 69.71,
-        "cum_actual": 42.76,
+        "cum_fair": 71.71,
+        "cum_actual": 44.76,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1724,8 +1724,8 @@
         "bets": 3,
         "wins": 3,
         "day_fair": 3.38,
-        "cum_fair": 73.09,
-        "cum_actual": 45.97,
+        "cum_fair": 75.09,
+        "cum_actual": 47.97,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1735,8 +1735,8 @@
         "bets": 8,
         "wins": 2,
         "day_fair": -6.37,
-        "cum_fair": 66.72,
-        "cum_actual": 39.46,
+        "cum_fair": 68.72,
+        "cum_actual": 41.46,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1746,8 +1746,8 @@
         "bets": 1,
         "wins": 1,
         "day_fair": 0.57,
-        "cum_fair": 67.29,
-        "cum_actual": 39.96,
+        "cum_fair": 69.29,
+        "cum_actual": 41.96,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1757,8 +1757,8 @@
         "bets": 8,
         "wins": 4,
         "day_fair": -0.94,
-        "cum_fair": 66.35,
-        "cum_actual": 38.67,
+        "cum_fair": 68.35,
+        "cum_actual": 40.67,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1768,8 +1768,8 @@
         "bets": 3,
         "wins": 3,
         "day_fair": 5.82,
-        "cum_fair": 72.17,
-        "cum_actual": 44.25,
+        "cum_fair": 74.17,
+        "cum_actual": 46.25,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1779,8 +1779,8 @@
         "bets": 2,
         "wins": 2,
         "day_fair": 5.18,
-        "cum_fair": 77.35,
-        "cum_actual": 49.25,
+        "cum_fair": 79.35,
+        "cum_actual": 51.25,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1790,8 +1790,8 @@
         "bets": 4,
         "wins": 2,
         "day_fair": -0.21,
-        "cum_fair": 77.14,
-        "cum_actual": 48.89,
+        "cum_fair": 79.14,
+        "cum_actual": 50.89,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1801,8 +1801,8 @@
         "bets": 2,
         "wins": 2,
         "day_fair": 3.68,
-        "cum_fair": 80.82,
-        "cum_actual": 52.43,
+        "cum_fair": 82.82,
+        "cum_actual": 54.43,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1812,8 +1812,8 @@
         "bets": 3,
         "wins": 2,
         "day_fair": 0.91,
-        "cum_fair": 81.73,
-        "cum_actual": 53.24,
+        "cum_fair": 83.73,
+        "cum_actual": 55.24,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1823,8 +1823,8 @@
         "bets": 4,
         "wins": 3,
         "day_fair": 7.74,
-        "cum_fair": 89.47,
-        "cum_actual": 60.62,
+        "cum_fair": 91.47,
+        "cum_actual": 62.62,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1834,19 +1834,19 @@
         "bets": 5,
         "wins": 2,
         "day_fair": -2.76,
-        "cum_fair": 86.71,
-        "cum_actual": 57.69,
+        "cum_fair": 88.71,
+        "cum_actual": 59.69,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
       },
       {
         "date": "2026-12-20",
-        "bets": 5,
+        "bets": 4,
         "wins": 2,
-        "day_fair": -2.4,
-        "cum_fair": 84.32,
-        "cum_actual": 55.19,
+        "day_fair": -0.4,
+        "cum_fair": 88.32,
+        "cum_actual": 59.19,
         "version": "v3",
         "season": "20262027",
         "phase": "regular"
@@ -1870,18 +1870,18 @@
               "2026-02-26",
               "2026-12-20"
             ],
-            "bets": 386,
+            "bets": 384,
             "wins": 216,
-            "losses": 170,
-            "win_pct": 0.5596,
-            "flat_roi": 0.0571,
-            "flat_profit": 22.05,
-            "units_staked": 767.04,
-            "units_pl": 44.52,
-            "roi_on_turnover": 0.058,
-            "avg_odds": -30,
-            "actual_flat_roi": 0.0339,
-            "actual_units_pl": 26.65,
+            "losses": 168,
+            "win_pct": 0.5625,
+            "flat_roi": 0.0626,
+            "flat_profit": 24.05,
+            "units_staked": 763.04,
+            "units_pl": 48.52,
+            "roi_on_turnover": 0.0636,
+            "avg_odds": -42,
+            "actual_flat_roi": 0.0392,
+            "actual_units_pl": 30.65,
             "clv": {
               "n": 152,
               "mean": -1.182,
@@ -2008,20 +2008,20 @@
             "key": "+150 or longer",
             "span": [
               "2026-03-01",
-              "2026-12-20"
+              "2026-12-19"
             ],
-            "bets": 85,
+            "bets": 83,
             "wins": 26,
-            "losses": 59,
-            "win_pct": 0.3059,
-            "flat_roi": -0.1267,
-            "flat_profit": -10.77,
-            "units_staked": 154.08,
-            "units_pl": -18.81,
-            "roi_on_turnover": -0.1221,
-            "avg_odds": 238,
-            "actual_flat_roi": -0.1404,
-            "actual_units_pl": -20.83,
+            "losses": 57,
+            "win_pct": 0.3133,
+            "flat_roi": -0.1057,
+            "flat_profit": -8.77,
+            "units_staked": 150.08,
+            "units_pl": -14.81,
+            "roi_on_turnover": -0.0987,
+            "avg_odds": 190,
+            "actual_flat_roi": -0.1196,
+            "actual_units_pl": -16.83,
             "clv": {
               "n": 32,
               "mean": -0.732,
@@ -2104,17 +2104,6 @@
         "confidence": "MEDIUM",
         "version": "v3",
         "pl_fair": 2.01
-      },
-      {
-        "date": "2026-12-20",
-        "matchup": "OTT@CHI",
-        "team": "CHI",
-        "odds": 3300,
-        "units": 2.0,
-        "won": 0,
-        "confidence": "HIGH",
-        "version": "v3",
-        "pl_fair": -2.0
       },
       {
         "date": "2026-12-19",
@@ -2335,6 +2324,17 @@
         "confidence": "HIGH",
         "version": "v3",
         "pl_fair": 3.36
+      },
+      {
+        "date": "2026-12-13",
+        "matchup": "T.B@STL",
+        "team": "T.B",
+        "odds": -120,
+        "units": 2.0,
+        "won": 1,
+        "confidence": "HIGH",
+        "version": "v3",
+        "pl_fair": 1.73
       }
     ],
     "version_marks": [
@@ -2417,34 +2417,34 @@
   ],
   "betting": {
     "fair": {
-      "bets": 313,
+      "bets": 311,
       "wins": 170,
-      "losses": 143,
-      "win_pct": 0.5431,
-      "flat_roi": 0.0647,
-      "flat_profit": 20.25,
-      "units_staked": 596.97,
-      "units_pl": 39.79,
-      "roi_on_turnover": 0.0667,
-      "avg_odds": -10
+      "losses": 141,
+      "win_pct": 0.5466,
+      "flat_roi": 0.0716,
+      "flat_profit": 22.25,
+      "units_staked": 592.97,
+      "units_pl": 43.79,
+      "roi_on_turnover": 0.0739,
+      "avg_odds": -25
     },
     "actual": {
-      "bets": 313,
+      "bets": 311,
       "wins": 170,
-      "losses": 143,
-      "win_pct": 0.5431,
-      "flat_roi": 0.0411,
-      "flat_profit": 12.86,
-      "units_staked": 596.97,
-      "units_pl": 25.64,
-      "roi_on_turnover": 0.043,
-      "avg_odds": -10
+      "losses": 141,
+      "win_pct": 0.5466,
+      "flat_roi": 0.0478,
+      "flat_profit": 14.86,
+      "units_staked": 592.97,
+      "units_pl": 29.64,
+      "roi_on_turnover": 0.05,
+      "avg_odds": -25
     },
     "fair_roi_ci": [
-      -0.0508,
-      0.1826
+      -0.0426,
+      0.1853
     ],
-    "p_roi_positive": 0.869,
+    "p_roi_positive": 0.898,
     "versions": [
       "v3"
     ]
@@ -2676,379 +2676,379 @@
     },
     {
       "date": "2026-11-01",
-      "bets": 2,
+      "bets": 1,
       "wins": 1,
-      "day_fair": 0.33,
-      "cum_fair": 28.24,
-      "cum_actual": 22.99
+      "day_fair": 2.33,
+      "cum_fair": 30.24,
+      "cum_actual": 24.99
     },
     {
       "date": "2026-11-02",
       "bets": 1,
       "wins": 1,
       "day_fair": 2.2,
-      "cum_fair": 30.44,
-      "cum_actual": 25.11
+      "cum_fair": 32.44,
+      "cum_actual": 27.11
     },
     {
       "date": "2026-11-03",
       "bets": 6,
       "wins": 3,
       "day_fair": -1.83,
-      "cum_fair": 28.6,
-      "cum_actual": 23.06
+      "cum_fair": 30.6,
+      "cum_actual": 25.06
     },
     {
       "date": "2026-11-04",
       "bets": 2,
       "wins": 1,
       "day_fair": -0.65,
-      "cum_fair": 27.96,
-      "cum_actual": 22.33
+      "cum_fair": 29.96,
+      "cum_actual": 24.33
     },
     {
       "date": "2026-11-05",
       "bets": 6,
       "wins": 3,
       "day_fair": -2.51,
-      "cum_fair": 25.45,
-      "cum_actual": 19.62
+      "cum_fair": 27.45,
+      "cum_actual": 21.62
     },
     {
       "date": "2026-11-06",
       "bets": 1,
       "wins": 1,
       "day_fair": 0.81,
-      "cum_fair": 26.26,
-      "cum_actual": 20.35
+      "cum_fair": 28.26,
+      "cum_actual": 22.35
     },
     {
       "date": "2026-11-07",
       "bets": 5,
       "wins": 2,
       "day_fair": -2.77,
-      "cum_fair": 23.49,
-      "cum_actual": 17.45
+      "cum_fair": 25.49,
+      "cum_actual": 19.45
     },
     {
       "date": "2026-11-08",
       "bets": 4,
       "wins": 4,
       "day_fair": 7.7,
-      "cum_fair": 31.19,
-      "cum_actual": 24.75
+      "cum_fair": 33.19,
+      "cum_actual": 26.75
     },
     {
       "date": "2026-11-09",
       "bets": 1,
       "wins": 0,
       "day_fair": -2.0,
-      "cum_fair": 29.19,
-      "cum_actual": 22.75
+      "cum_fair": 31.19,
+      "cum_actual": 24.75
     },
     {
       "date": "2026-11-10",
       "bets": 5,
       "wins": 2,
       "day_fair": -2.56,
-      "cum_fair": 26.63,
-      "cum_actual": 20.04
+      "cum_fair": 28.63,
+      "cum_actual": 22.04
     },
     {
       "date": "2026-11-11",
       "bets": 5,
       "wins": 1,
       "day_fair": -5.19,
-      "cum_fair": 21.45,
-      "cum_actual": 14.81
+      "cum_fair": 23.45,
+      "cum_actual": 16.81
     },
     {
       "date": "2026-11-12",
       "bets": 7,
       "wins": 3,
       "day_fair": -1.33,
-      "cum_fair": 20.11,
-      "cum_actual": 13.21
+      "cum_fair": 22.11,
+      "cum_actual": 15.21
     },
     {
       "date": "2026-11-13",
       "bets": 1,
       "wins": 1,
       "day_fair": 1.04,
-      "cum_fair": 21.16,
-      "cum_actual": 14.19
+      "cum_fair": 23.16,
+      "cum_actual": 16.19
     },
     {
       "date": "2026-11-14",
       "bets": 7,
       "wins": 3,
       "day_fair": -2.07,
-      "cum_fair": 19.09,
-      "cum_actual": 11.84
+      "cum_fair": 21.09,
+      "cum_actual": 13.84
     },
     {
       "date": "2026-11-15",
       "bets": 4,
       "wins": 1,
       "day_fair": -2.96,
-      "cum_fair": 16.13,
-      "cum_actual": 8.82
+      "cum_fair": 18.13,
+      "cum_actual": 10.82
     },
     {
       "date": "2026-11-16",
       "bets": 2,
       "wins": 1,
       "day_fair": 0.09,
-      "cum_fair": 16.22,
-      "cum_actual": 8.82
+      "cum_fair": 18.22,
+      "cum_actual": 10.82
     },
     {
       "date": "2026-11-17",
       "bets": 10,
       "wins": 7,
       "day_fair": 7.63,
-      "cum_fair": 23.85,
-      "cum_actual": 15.9
+      "cum_fair": 25.85,
+      "cum_actual": 17.9
     },
     {
       "date": "2026-11-18",
       "bets": 2,
       "wins": 0,
       "day_fair": -4.0,
-      "cum_fair": 19.85,
-      "cum_actual": 11.9
+      "cum_fair": 21.85,
+      "cum_actual": 13.9
     },
     {
       "date": "2026-11-19",
       "bets": 9,
       "wins": 7,
       "day_fair": 10.2,
-      "cum_fair": 30.05,
-      "cum_actual": 21.4
+      "cum_fair": 32.05,
+      "cum_actual": 23.4
     },
     {
       "date": "2026-11-21",
       "bets": 9,
       "wins": 3,
       "day_fair": -5.56,
-      "cum_fair": 24.49,
-      "cum_actual": 15.64
+      "cum_fair": 26.49,
+      "cum_actual": 17.64
     },
     {
       "date": "2026-11-22",
       "bets": 2,
       "wins": 1,
       "day_fair": -0.19,
-      "cum_fair": 24.3,
-      "cum_actual": 15.39
+      "cum_fair": 26.3,
+      "cum_actual": 17.39
     },
     {
       "date": "2026-11-23",
       "bets": 6,
       "wins": 3,
       "day_fair": -0.83,
-      "cum_fair": 23.47,
-      "cum_actual": 14.33
+      "cum_fair": 25.47,
+      "cum_actual": 16.33
     },
     {
       "date": "2026-11-25",
       "bets": 9,
       "wins": 8,
       "day_fair": 13.36,
-      "cum_fair": 36.83,
-      "cum_actual": 26.99
+      "cum_fair": 38.83,
+      "cum_actual": 28.99
     },
     {
       "date": "2026-11-27",
       "bets": 6,
       "wins": 3,
       "day_fair": 0.94,
-      "cum_fair": 37.77,
-      "cum_actual": 27.68
+      "cum_fair": 39.77,
+      "cum_actual": 29.68
     },
     {
       "date": "2026-11-28",
       "bets": 9,
       "wins": 4,
       "day_fair": -4.92,
-      "cum_fair": 32.85,
-      "cum_actual": 22.54
+      "cum_fair": 34.85,
+      "cum_actual": 24.54
     },
     {
       "date": "2026-11-29",
       "bets": 1,
       "wins": 1,
       "day_fair": 0.74,
-      "cum_fair": 33.59,
-      "cum_actual": 23.23
+      "cum_fair": 35.59,
+      "cum_actual": 25.23
     },
     {
       "date": "2026-11-30",
       "bets": 4,
       "wins": 2,
       "day_fair": 0.13,
-      "cum_fair": 33.72,
-      "cum_actual": 23.21
+      "cum_fair": 35.72,
+      "cum_actual": 25.21
     },
     {
       "date": "2026-12-01",
       "bets": 5,
       "wins": 3,
       "day_fair": 0.92,
-      "cum_fair": 34.64,
-      "cum_actual": 23.96
+      "cum_fair": 36.64,
+      "cum_actual": 25.96
     },
     {
       "date": "2026-12-02",
       "bets": 2,
       "wins": 2,
       "day_fair": 4.21,
-      "cum_fair": 38.85,
-      "cum_actual": 27.96
+      "cum_fair": 40.85,
+      "cum_actual": 29.96
     },
     {
       "date": "2026-12-03",
       "bets": 9,
       "wins": 4,
       "day_fair": -0.21,
-      "cum_fair": 38.64,
-      "cum_actual": 27.3
+      "cum_fair": 40.64,
+      "cum_actual": 29.3
     },
     {
       "date": "2026-12-04",
       "bets": 3,
       "wins": 2,
       "day_fair": 0.23,
-      "cum_fair": 38.86,
-      "cum_actual": 27.4
+      "cum_fair": 40.86,
+      "cum_actual": 29.4
     },
     {
       "date": "2026-12-05",
       "bets": 8,
       "wins": 3,
       "day_fair": -6.02,
-      "cum_fair": 32.84,
-      "cum_actual": 21.22
+      "cum_fair": 34.84,
+      "cum_actual": 23.22
     },
     {
       "date": "2026-12-06",
       "bets": 4,
       "wins": 2,
       "day_fair": -1.14,
-      "cum_fair": 31.7,
-      "cum_actual": 19.91
+      "cum_fair": 33.7,
+      "cum_actual": 21.91
     },
     {
       "date": "2026-12-07",
       "bets": 3,
       "wins": 2,
       "day_fair": 0.19,
-      "cum_fair": 31.89,
-      "cum_actual": 20.01
+      "cum_fair": 33.89,
+      "cum_actual": 22.01
     },
     {
       "date": "2026-12-08",
       "bets": 6,
       "wins": 1,
       "day_fair": -6.7,
-      "cum_fair": 25.19,
-      "cum_actual": 13.21
+      "cum_fair": 27.19,
+      "cum_actual": 15.21
     },
     {
       "date": "2026-12-09",
       "bets": 3,
       "wins": 3,
       "day_fair": 3.38,
-      "cum_fair": 28.57,
-      "cum_actual": 16.42
+      "cum_fair": 30.57,
+      "cum_actual": 18.42
     },
     {
       "date": "2026-12-10",
       "bets": 8,
       "wins": 2,
       "day_fair": -6.37,
-      "cum_fair": 22.2,
-      "cum_actual": 9.91
+      "cum_fair": 24.2,
+      "cum_actual": 11.91
     },
     {
       "date": "2026-12-11",
       "bets": 1,
       "wins": 1,
       "day_fair": 0.57,
-      "cum_fair": 22.77,
-      "cum_actual": 10.41
+      "cum_fair": 24.77,
+      "cum_actual": 12.41
     },
     {
       "date": "2026-12-12",
       "bets": 8,
       "wins": 4,
       "day_fair": -0.94,
-      "cum_fair": 21.82,
-      "cum_actual": 9.12
+      "cum_fair": 23.82,
+      "cum_actual": 11.12
     },
     {
       "date": "2026-12-13",
       "bets": 3,
       "wins": 3,
       "day_fair": 5.82,
-      "cum_fair": 27.65,
-      "cum_actual": 14.7
+      "cum_fair": 29.65,
+      "cum_actual": 16.7
     },
     {
       "date": "2026-12-14",
       "bets": 2,
       "wins": 2,
       "day_fair": 5.18,
-      "cum_fair": 32.82,
-      "cum_actual": 19.7
+      "cum_fair": 34.82,
+      "cum_actual": 21.7
     },
     {
       "date": "2026-12-15",
       "bets": 4,
       "wins": 2,
       "day_fair": -0.21,
-      "cum_fair": 32.61,
-      "cum_actual": 19.34
+      "cum_fair": 34.61,
+      "cum_actual": 21.34
     },
     {
       "date": "2026-12-16",
       "bets": 2,
       "wins": 2,
       "day_fair": 3.68,
-      "cum_fair": 36.3,
-      "cum_actual": 22.88
+      "cum_fair": 38.3,
+      "cum_actual": 24.88
     },
     {
       "date": "2026-12-17",
       "bets": 3,
       "wins": 2,
       "day_fair": 0.91,
-      "cum_fair": 37.2,
-      "cum_actual": 23.69
+      "cum_fair": 39.2,
+      "cum_actual": 25.69
     },
     {
       "date": "2026-12-18",
       "bets": 4,
       "wins": 3,
       "day_fair": 7.74,
-      "cum_fair": 44.95,
-      "cum_actual": 31.07
+      "cum_fair": 46.95,
+      "cum_actual": 33.07
     },
     {
       "date": "2026-12-19",
       "bets": 5,
       "wins": 2,
       "day_fair": -2.76,
-      "cum_fair": 42.19,
-      "cum_actual": 28.14
+      "cum_fair": 44.19,
+      "cum_actual": 30.14
     },
     {
       "date": "2026-12-20",
-      "bets": 5,
+      "bets": 4,
       "wins": 2,
-      "day_fair": -2.4,
-      "cum_fair": 39.79,
-      "cum_actual": 25.64
+      "day_fair": -0.4,
+      "cum_fair": 43.79,
+      "cum_actual": 29.64
     }
   ],
   "splits": [
@@ -3057,16 +3057,16 @@
       "rows": [
         {
           "label": "HIGH",
-          "bets": 175,
+          "bets": 173,
           "wins": 98,
-          "losses": 77,
-          "win_pct": 0.56,
-          "flat_roi": 0.0492,
-          "flat_profit": 8.61,
-          "units_staked": 345.04,
-          "units_pl": 17.63,
-          "roi_on_turnover": 0.0511,
-          "avg_odds": -14
+          "losses": 75,
+          "win_pct": 0.5665,
+          "flat_roi": 0.0613,
+          "flat_profit": 10.61,
+          "units_staked": 341.04,
+          "units_pl": 21.63,
+          "roi_on_turnover": 0.0634,
+          "avg_odds": -39
         },
         {
           "label": "MEDIUM",
@@ -3127,16 +3127,16 @@
         },
         {
           "label": "+150 or longer",
-          "bets": 39,
+          "bets": 37,
           "wins": 15,
-          "losses": 24,
-          "win_pct": 0.3846,
-          "flat_roi": 0.1106,
-          "flat_profit": 4.31,
-          "units_staked": 70.99,
-          "units_pl": 6.89,
-          "roi_on_turnover": 0.097,
-          "avg_odds": 294
+          "losses": 22,
+          "win_pct": 0.4054,
+          "flat_roi": 0.1706,
+          "flat_profit": 6.31,
+          "units_staked": 66.99,
+          "units_pl": 10.89,
+          "roi_on_turnover": 0.1625,
+          "avg_odds": 191
         },
         {
           "label": "\u2264 -200",
@@ -3158,16 +3158,16 @@
       "rows": [
         {
           "label": "both starters known",
-          "bets": 273,
+          "bets": 271,
           "wins": 146,
-          "losses": 127,
-          "win_pct": 0.5348,
-          "flat_roi": 0.0498,
-          "flat_profit": 13.59,
-          "units_staked": 521.29,
-          "units_pl": 26.22,
-          "roi_on_turnover": 0.0503,
-          "avg_odds": -4
+          "losses": 125,
+          "win_pct": 0.5387,
+          "flat_roi": 0.0575,
+          "flat_profit": 15.59,
+          "units_staked": 517.29,
+          "units_pl": 30.22,
+          "roi_on_turnover": 0.0584,
+          "avg_odds": -20
         },
         {
           "label": "starters unknown",
@@ -3236,16 +3236,6 @@
       "won": 1,
       "confidence": "MEDIUM",
       "pl_fair": 2.01
-    },
-    {
-      "date": "2026-12-20",
-      "matchup": "OTT@CHI",
-      "team": "CHI",
-      "odds": 3300,
-      "units": 2.0,
-      "won": 0,
-      "confidence": "HIGH",
-      "pl_fair": -2.0
     },
     {
       "date": "2026-12-19",
@@ -3446,6 +3436,16 @@
       "won": 1,
       "confidence": "HIGH",
       "pl_fair": 3.36
+    },
+    {
+      "date": "2026-12-13",
+      "matchup": "T.B@STL",
+      "team": "T.B",
+      "odds": -120,
+      "units": 2.0,
+      "won": 1,
+      "confidence": "HIGH",
+      "pl_fair": 1.73
     }
   ]
 }

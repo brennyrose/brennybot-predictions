@@ -731,7 +731,7 @@
                 <div class="section-note">Every graded game, taking the model's side against
                     Vegas, grouped by how far apart they were. If the model knows something,
                     win rate should climb with edge. 52.4% breaks even at -110. Bets are
-                    2&ndash;4 pts; 4+ is flagged, not bet.</div>
+                    2+ pts when D&amp;T's spread agrees on the side.</div>
                 <div class="table-wrap"><table>
                     <thead><tr><th>Edge</th><th>Games</th><th>ATS win%</th><th>ROI at -110</th></tr></thead>
                     <tbody id="nbt-edge"></tbody>
@@ -760,7 +760,7 @@
                 </div>
 
                 <div id="nbt-move"></div>
-                <div id="nbt-flags"></div>
+                <div id="nbt-passes"></div>
                 <div id="nbt-career-tables"></div>
                 <div id="nbt-splits"></div>
 
@@ -924,7 +924,7 @@
 
     <div class="footer">
         <div class="api-credits" id="footer-credits"></div>
-        NBA Model v2.1 — Backtested: 1,231 games, February 2026<br>
+        NBA Model v2.3 — Tuned on 859 games against real Vegas lines, December 2026<br>
         NHL Model v3.0 — 1,299-game holdout (2025-26), September 2026<br>
         NCAAB Model v1.1 — Backtested: 4,078 games, February 2026<br>
         Ponies Model v3.0 — BrennyPower conditional logit fitted on 41,986 races (2023 Equibase, odds-blind) · 26 Saratoga bias kernels (2023 meet)<br>
@@ -1037,17 +1037,18 @@ async function loadNBA() {
         document.getElementById('nba-content').style.display = 'block';
         var nbaVer = ((d.model_version||'').match(/v[\d.]+/)||['v2.1'])[0];
         document.getElementById('nba-meta').innerHTML = 'Model: <span>' + nbaVer + '</span> \u00b7 Generated: <span>' + (d.generated_at||'\u2014') + '</span>' +
-            ' \u00b7 Picks: 2\u20134 pt edge \u00b7 4+ = \u26a0 check the news';
+            ' \u00b7 Picks: 2+ pt edge, D&amp;T must agree on the side';
         nbaCredits = d.odds_api_remaining; updateCredits();
         var p = d.predictions || [], s = d.summary || {};
         document.getElementById('nba-summary').innerHTML =
             '<div class="summary-box"><div class="label">Games</div><div class="value white">'+(s.total_games||p.length)+'</div></div>' +
             '<div class="summary-box"><div class="label">Picks</div><div class="value green">'+(s.medium_confidence||0)+'</div></div>' +
-            '<div class="summary-box"><div class="label">Flagged</div><div class="value yellow">'+(s.flagged!=null?s.flagged:(s.high_confidence||0))+'</div></div>' +
+            '<div class="summary-box"><div class="label">Passed</div><div class="value yellow">'+(s.passed!=null?s.passed:(s.flagged||0))+'</div></div>' +
             '<div class="summary-box"><div class="label">No Edge</div><div class="value dim">'+(s.no_edge||0)+'</div></div>';
-        // v2.2: MEDIUM (2-4 pt edge) is the only bet. FLAG (4+; HIGH on older
-        // files) is shown as "check the news" — the lean, not a recommendation.
-        var isFlag = function(x){ return x.confidence==='FLAG'||x.confidence==='HIGH'; };
+        // v2.3: MEDIUM (edge 2+, D&T agrees) is the only bet. PASS = edge 2+ but
+        // D&T's spread is on the other side of the line — shown with the lean,
+        // not a recommendation. (FLAG = v2.2 files, same display.)
+        var isFlag = function(x){ return x.confidence==='PASS'||x.confidence==='FLAG'; };
         var ac = p.filter(function(x){return x.confidence==='MEDIUM';});
         var fl = p.filter(isFlag);
         var abbrOf = function(x, team){ return team===x.home_team ? (x.home_abbrev||shortName(x.home_team)) : (x.away_abbrev||shortName(x.away_team)); };
@@ -1057,12 +1058,12 @@ async function loadNBA() {
                 var pickText = abbrOf(x, x.bet_team) + ' ' + (x.bet_spread>=0?'+':'') + x.bet_spread.toFixed(1) +
                     (x.spread_price ? ' <span style="color:var(--text-dim);font-weight:400">' + fmtOdds(x.spread_price) + (x.spread_book ? ' ' + x.spread_book : '') + '</span>' : '');
                 return '<div class="pick-line"><span class="pick-rec">'+pickText+'</span><span class="pick-edge edge-small">+'+x.edge.toFixed(1)+' pts \u00b7 <span class="conf-high">PICK</span></span></div>';
-            }).join('') + (fl.length ? '<div class="section-note" style="margin:10px 0 4px">\u26a0 Flagged \u2014 4+ point disagreements with Vegas. Not bets: historically these meant the market knew something (injury, rest) the ratings didn\'t yet. Check the news.</div>' +
+            }).join('') + (fl.length ? '<div class="section-note" style="margin:10px 0 4px">Passed \u2014 the model has a 2+ point edge, but D&amp;T\'s own spread is on the other side of the line. Not bets \u2014 tracked on the Bet Tracker tab.</div>' +
                 fl.map(function(x){
                     var t = x.lean_team || x.bet_team, sp = x.lean_team ? x.lean_spread : x.bet_spread;
                     var lean = t ? 'model leans ' + abbrOf(x, t) + ' ' + (sp>=0?'+':'') + Number(sp).toFixed(1) : '';
-                    return '<div class="pick-line"><span class="pick-rec" style="color:var(--text-dim)">\u26a0 ' + (x.away_abbrev||shortName(x.away_team)) + ' @ ' + (x.home_abbrev||shortName(x.home_team)) +
-                        ' <span style="font-weight:400">' + lean + '</span></span><span class="pick-edge conf-medium">+'+x.edge.toFixed(1)+' pts \u00b7 FLAG</span></div>';
+                    return '<div class="pick-line"><span class="pick-rec" style="color:var(--text-dim)">' + (x.away_abbrev||shortName(x.away_team)) + ' @ ' + (x.home_abbrev||shortName(x.home_team)) +
+                        ' <span style="font-weight:400">' + lean + '</span></span><span class="pick-edge conf-medium">+'+x.edge.toFixed(1)+' pts \u00b7 PASS</span></div>';
                 }).join('') : '');
         }
         document.getElementById('nba-table').innerHTML = p.map(function(x){
@@ -1074,11 +1075,11 @@ async function loadNBA() {
                 pickText='<span class="bet-team">'+pAbbr+' '+(x.bet_spread>=0?'+':'')+x.bet_spread.toFixed(1)+'</span>';
             } else if (isFlag(x)) {
                 var lt=x.lean_team||x.bet_team, ls=x.lean_team?x.lean_spread:x.bet_spread;
-                pickText='<span class="conf-medium">\u26a0</span> <span style="color:var(--text-dim)">'+(lt?(lt===x.home_team?hm:aw)+' '+(ls>=0?'+':'')+Number(ls).toFixed(1):'')+'</span>';
+                pickText='<span style="color:var(--text-dim)">'+(lt?(lt===x.home_team?hm:aw)+' '+(ls>=0?'+':'')+Number(ls).toFixed(1):'')+'</span>';
             } else { pickText='<span class="conf-none">\u2014</span>'; }
             return '<tr><td class="spread">'+gt+'</td><td><span class="matchup-away">'+aw+'</span><span class="matchup-at"> @ </span><span class="matchup-home">'+hm+'</span></td>'+
                 '<td class="spread">'+fmt(x.model_spread)+'</td><td class="spread">'+fmt(x.vegas_spread)+'</td>'+
-                '<td class="'+(isFlag(x)?'edge-none':edgeClass(x.edge))+'">+'+ x.edge.toFixed(1)+'</td><td class="'+(x.confidence==='MEDIUM'?'conf-high':isFlag(x)?'conf-medium':'conf-none')+'">'+(x.confidence==='MEDIUM'?'PICK':isFlag(x)?'FLAG':'\u2014')+'</td>'+
+                '<td class="'+(isFlag(x)?'edge-none':edgeClass(x.edge))+'">+'+ x.edge.toFixed(1)+'</td><td class="'+(x.confidence==='MEDIUM'?'conf-high':isFlag(x)?'conf-medium':'conf-none')+'">'+(x.confidence==='MEDIUM'?'PICK':isFlag(x)?'PASS':'\u2014')+'</td>'+
                 '<td>'+pickText+'</td></tr>';
         }).join('');
     } catch(e) {
@@ -1861,9 +1862,9 @@ function nbtChart(series, marks) {
 
 function nbtOpen(d) {
     var el = document.getElementById('nbt-open');
-    var ob = d.open_bets || [], of = d.open_flags || [];
+    var ob = d.open_bets || [], of = d.open_passes || [];
     if (!ob.length && !of.length) { el.innerHTML = ''; return; }
-    var flagsHtml = of.length ? '<div class="section-note" style="margin-top:8px">\u26a0 Flagged tonight (not bets, tracked separately): ' +
+    var flagsHtml = of.length ? '<div class="section-note" style="margin-top:8px">Passed tonight (D&amp;T disagrees \u2014 not bets, tracked separately): ' +
         of.map(function (x) { var t = x.matchup.split(' @ '); return nbtTeam(t[0]) + ' @ ' + nbtTeam(t[1]) + ' \u2014 leans ' + nbtTeam(x.team) + ' ' + nbtSpread(x.spread) +
             ' (' + Number(x.edge).toFixed(1) + ')'; }).join(' \u00b7 ') + '</div>' : '';
     if (!ob.length) { el.innerHTML = '<h4 class="trk-h4" style="margin-top:6px">Open picks</h4>' + flagsHtml; return; }
@@ -1996,8 +1997,10 @@ function renderNbtBetting() {
             career.versions.map(function (x) {
                 return '<span class="ver-chip' + (x === career.current_version ? ' live' : '') + '">' + x + '</span>';
             }).join(' ') + '<br>' + career.note +
-            (ap ? '<br><span style="color:var(--text-dim)">As actually published under v2.1 (HIGH + MEDIUM): ' + ap.bets + ' bets, ' +
-                  ap.wins + '-' + ap.losses + (ap.pushes ? '-' + ap.pushes : '') + ', ' + signed(ap.roi * 100, 1) + '%, ' + signed(ap.units_pl) + 'u.</span>' : '');
+            (ap ? '<br><span style="color:var(--text-dim)">As actually published at the time: ' +
+                  (career.as_published_by_version || []).map(function (r) {
+                      return r.label + ' ' + r.wins + '-' + r.losses + (r.pushes ? '-' + r.pushes : '') + ' (' + signed(r.roi * 100, 1) + '%)';
+                  }).join(' \u00b7 ') + ' \u2014 ' + ap.bets + ' bets, ' + signed(ap.units_pl) + 'u in all.</span>' : '');
         note.style.display = 'block';
     } else if ((v.versions || []).length > 1) {
         note.innerHTML = '<strong>Heads up</strong> — this season\'s bets came from more than one model version (' +
@@ -2021,7 +2024,15 @@ function renderNbtBetting() {
         isCareer ? 'Cumulative units — all-time' : 'Cumulative units — this season';
     document.getElementById('nbt-legend').innerHTML =
         '<div><span class="k" style="background:var(--series-fair)"></span>1u flat at the logged price (-110 before Oct 22)</div>';
-    nbtChart(v.series, isCareer ? (career.season_marks || []).concat(career.version_marks || []) : []);
+    var nbtMarks = [];
+    if (isCareer) {
+        // one divider per position: a season change wins over a version change on the same night
+        var seen = {};
+        (career.season_marks || []).concat(career.version_marks || []).forEach(function (m) {
+            if (!seen[m.index]) { seen[m.index] = 1; nbtMarks.push(m); }
+        });
+    }
+    nbtChart(v.series, nbtMarks);
 
     var m = v.movement;
     document.getElementById('nbt-move').innerHTML = '<h4 class="trk-h4">Line movement on our picks</h4>' +
@@ -2035,10 +2046,10 @@ function renderNbtBetting() {
           : 'No line-movement reads yet — they appear once a pick has both a morning and a pre-game line.') +
         '</div>';
 
-    var f = isCareer ? career.flags : d.flags;
-    document.getElementById('nbt-flags').innerHTML = (f && f.summary)
-        ? '<h4 class="trk-h4">Flagged picks — shadow record (not bets)</h4><div class="trk-callout">' +
-          'Edges of 4+ points are shown as \u26a0 "check the news" instead of bets. Taking the model\'s side on them would have gone <strong>' +
+    var f = isCareer ? career.passes : d.passes;
+    document.getElementById('nbt-passes').innerHTML = (f && f.summary)
+        ? '<h4 class="trk-h4">Passed picks — shadow record (not bets)</h4><div class="trk-callout">' +
+          'Edges of 2+ points where D&amp;T\'s spread sat on the other side of the line are passed, not bet. Taking the model\'s side on them would have gone <strong>' +
           f.summary.wins + '-' + f.summary.losses + (f.summary.pushes ? '-' + f.summary.pushes : '') + '</strong> (' + pct(f.summary.win_pct) + ', ' +
           '<span class="' + (f.summary.roi > 0 ? 'trk-pos' : 'trk-neg') + '">' + signed(f.summary.roi * 100, 1) + '%</span>)' +
           (f.movement && f.movement.n ? '; the line moved toward the model on ' + f.movement.toward + ' and away on ' + f.movement.against : '') +

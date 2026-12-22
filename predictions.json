@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 18:15",
+  "generated_at": "2026-12-21 20:45",
   "ratings_file": "Dunks & Threes API (automated)",
   "model_version": "BrennyBot Smart Model v2.2",
   "pipeline_version": "2.2.0",
@@ -64,7 +64,8 @@
       "dt_win_prob": 0.772,
       "model_version": "v2.2",
       "home_abbrev": "ORL",
-      "away_abbrev": "SAC"
+      "away_abbrev": "SAC",
+      "_locked": true
     },
     {
       "home_team": "Minnesota Timberwolves",
@@ -108,7 +109,8 @@
       "dt_win_prob": 0.759,
       "model_version": "v2.2",
       "home_abbrev": "MIN",
-      "away_abbrev": "PHX"
+      "away_abbrev": "PHX",
+      "_locked": true
     },
     {
       "home_team": "Cleveland Cavaliers",
@@ -152,7 +154,8 @@
       "dt_win_prob": 0.632,
       "model_version": "v2.2",
       "home_abbrev": "CLE",
-      "away_abbrev": "NYK"
+      "away_abbrev": "NYK",
+      "_locked": true
     },
     {
       "home_team": "Charlotte Hornets",
@@ -196,7 +199,8 @@
       "dt_win_prob": 0.557,
       "model_version": "v2.2",
       "home_abbrev": "CHA",
-      "away_abbrev": "PHI"
+      "away_abbrev": "PHI",
+      "_locked": true
     },
     {
       "home_team": "Miami Heat",
@@ -240,7 +244,8 @@
       "dt_win_prob": 0.742,
       "model_version": "v2.2",
       "home_abbrev": "MIA",
-      "away_abbrev": "CHI"
+      "away_abbrev": "CHI",
+      "_locked": true
     },
     {
       "home_team": "Los Angeles Lakers",
@@ -253,7 +258,7 @@
       "ratings_spread": -11.4,
       "edge": 1.9,
       "home_rating": 8.3,
-      "away_rating": -0.8,
+      "away_rating": -0.9,
       "home_hca": 2.3,
       "hca_default": 2.25,
       "home_recent_perf": 0,
@@ -279,8 +284,8 @@
       "books_count": 9,
       "dt_spread": -10.5,
       "dt_total": 232.6,
-      "dt_home_score": 121.6,
-      "dt_away_score": 111.1,
+      "dt_home_score": 121.5,
+      "dt_away_score": 111.0,
       "dt_win_prob": 0.807,
       "model_version": "v2.2",
       "home_abbrev": "LAL",
@@ -328,7 +333,8 @@
       "dt_win_prob": 0.828,
       "model_version": "v2.2",
       "home_abbrev": "SAS",
-      "away_abbrev": "MIL"
+      "away_abbrev": "MIL",
+      "_locked": true
     },
     {
       "home_team": "Los Angeles Clippers",
@@ -340,8 +346,8 @@
       "model_spread": 10.7,
       "ratings_spread": 11.0,
       "edge": 0.8,
-      "home_rating": -7.6,
-      "away_rating": 5.7,
+      "home_rating": -7.7,
+      "away_rating": 5.6,
       "home_hca": 2.6,
       "hca_default": 2.25,
       "home_recent_perf": 0,
@@ -366,7 +372,7 @@
       "spread_price": -114,
       "books_count": 9,
       "dt_spread": 10.1,
-      "dt_total": 229.8,
+      "dt_total": 229.7,
       "dt_home_score": 109.8,
       "dt_away_score": 119.9,
       "dt_win_prob": 0.202,
@@ -416,7 +422,8 @@
       "dt_win_prob": 0.231,
       "model_version": "v2.2",
       "home_abbrev": "BKN",
-      "away_abbrev": "POR"
+      "away_abbrev": "POR",
+      "_locked": true
     },
     {
       "home_team": "New Orleans Pelicans",
@@ -460,7 +467,8 @@
       "dt_win_prob": 0.407,
       "model_version": "v2.2",
       "home_abbrev": "NOP",
-      "away_abbrev": "MEM"
+      "away_abbrev": "MEM",
+      "_locked": true
     }
   ],
   "summary": {

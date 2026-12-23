@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 10:00:04",
+  "generated_at": "2026-12-23 18:15:04",
   "season": "2026-27",
   "model_version": "v2.3",
   "disclaimer": "Bets are picks with an edge of 2+ points where D&T's own spread isn't on the other side of the line (current rules, applied to the whole history). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
@@ -9,13 +9,13 @@
   "open_bets": [
     {
       "date": "2026-12-23",
-      "commence": "2026-12-24T01:10:00Z",
-      "matchup": "Oklahoma City Thunder @ New Orleans Pelicans",
-      "team": "Oklahoma City Thunder",
-      "spread": 1.5,
-      "price": -110,
-      "book": "BetMGM",
-      "edge": 6.6,
+      "commence": "2026-12-24T00:40:00Z",
+      "matchup": "Houston Rockets @ Philadelphia 76ers",
+      "team": "Houston Rockets",
+      "spread": -5.5,
+      "price": -112,
+      "book": "DraftKings",
+      "edge": 4.5,
       "confidence": "MEDIUM",
       "locked": false
     },
@@ -25,21 +25,9 @@
       "matchup": "Detroit Pistons @ Atlanta Hawks",
       "team": "Detroit Pistons",
       "spread": 2.5,
-      "price": -115,
-      "book": "BetMGM",
-      "edge": 4.8,
-      "confidence": "MEDIUM",
-      "locked": false
-    },
-    {
-      "date": "2026-12-23",
-      "commence": "2026-12-24T00:40:00Z",
-      "matchup": "Houston Rockets @ Philadelphia 76ers",
-      "team": "Houston Rockets",
-      "spread": -5.5,
-      "price": -112,
-      "book": "BetMGM",
-      "edge": 4.5,
+      "price": -110,
+      "book": "FanDuel",
+      "edge": 3.4,
       "confidence": "MEDIUM",
       "locked": false
     },
@@ -49,9 +37,33 @@
       "matchup": "Toronto Raptors @ Memphis Grizzlies",
       "team": "Toronto Raptors",
       "spread": 6.5,
-      "price": -103,
-      "book": "DraftKings",
+      "price": -105,
+      "book": "FanDuel",
       "edge": 3.2,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-23",
+      "commence": "2026-12-24T02:10:00Z",
+      "matchup": "Indiana Pacers @ Phoenix Suns",
+      "team": "Phoenix Suns",
+      "spread": -1.5,
+      "price": -112,
+      "book": "BetMGM",
+      "edge": 2.9,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-23",
+      "commence": "2026-12-24T03:10:00Z",
+      "matchup": "Dallas Mavericks @ Sacramento Kings",
+      "team": "Sacramento Kings",
+      "spread": 7.5,
+      "price": -118,
+      "book": "FanDuel",
+      "edge": 2.3,
       "confidence": "MEDIUM",
       "locked": false
     }
@@ -59,18 +71,18 @@
   "open_passes": [
     {
       "date": "2026-12-23",
-      "matchup": "Chicago Bulls @ Miami Heat",
-      "team": "Miami Heat",
-      "spread": -8.5,
-      "edge": 3.1,
+      "matchup": "Portland Trail Blazers @ Boston Celtics",
+      "team": "Boston Celtics",
+      "spread": -10.5,
+      "edge": 3.3,
       "locked": false
     },
     {
       "date": "2026-12-23",
-      "matchup": "Portland Trail Blazers @ Boston Celtics",
-      "team": "Boston Celtics",
-      "spread": -9.5,
-      "edge": 2.3,
+      "matchup": "Chicago Bulls @ Miami Heat",
+      "team": "Miami Heat",
+      "spread": -8.5,
+      "edge": 3.3,
       "locked": false
     }
   ],

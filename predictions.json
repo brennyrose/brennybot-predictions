@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 18:15",
+  "generated_at": "2026-12-22 20:45",
   "ratings_file": "Dunks & Threes API (automated)",
   "model_version": "BrennyBot Smart Model v2.3",
   "pipeline_version": "2.3.0",
@@ -59,10 +59,10 @@
       "spread_price": -118,
       "books_count": 9,
       "dt_spread": 1.2,
-      "dt_total": 222.7,
-      "dt_home_score": 110.7,
-      "dt_away_score": 112.0,
-      "dt_win_prob": 0.46,
+      "dt_total": 222.1,
+      "dt_home_score": 110.4,
+      "dt_away_score": 111.7,
+      "dt_win_prob": 0.459,
       "model_version": "v2.3",
       "home_abbrev": "GSW",
       "away_abbrev": "DAL"
@@ -109,7 +109,8 @@
       "dt_win_prob": 0.478,
       "model_version": "v2.3",
       "home_abbrev": "OKC",
-      "away_abbrev": "DET"
+      "away_abbrev": "DET",
+      "_locked": true
     },
     {
       "home_team": "Washington Wizards",
@@ -153,7 +154,8 @@
       "dt_win_prob": 0.428,
       "model_version": "v2.3",
       "home_abbrev": "WAS",
-      "away_abbrev": "TOR"
+      "away_abbrev": "TOR",
+      "_locked": true
     }
   ],
   "summary": {

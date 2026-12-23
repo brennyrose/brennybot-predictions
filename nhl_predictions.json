@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 18:20:04",
+  "generated_at": "2026-12-22 20:10:03",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -56,7 +56,8 @@
       "best_bet_edge_vs_novig": 0.0398,
       "full_kelly_pct": 0.0739,
       "full_kelly_exec": 0.1124,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "BOS",
@@ -111,7 +112,8 @@
       "best_bet_edge_vs_novig": 0.087,
       "full_kelly_pct": 0.1527,
       "full_kelly_exec": 0.1631,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "N.J",
@@ -166,7 +168,8 @@
       "best_bet_edge_vs_novig": 0.0447,
       "full_kelly_pct": 0.0842,
       "full_kelly_exec": 0.102,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "BUF",
@@ -221,7 +224,8 @@
       "best_bet_edge_vs_novig": 0.0515,
       "full_kelly_pct": 0.0716,
       "full_kelly_exec": 0.0949,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "MTL",
@@ -268,7 +272,8 @@
       "vegas_away_prob_novig": 0.5994,
       "market_overround": 0.0315,
       "home_edge_vs_novig": 0.0101,
-      "away_edge_vs_novig": -0.0101
+      "away_edge_vs_novig": -0.0101,
+      "_locked": true
     },
     {
       "away_team": "TOR",
@@ -323,7 +328,8 @@
       "best_bet_edge_vs_novig": 0.0568,
       "full_kelly_pct": 0.1047,
       "full_kelly_exec": 0.1309,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "WPG",
@@ -378,7 +384,8 @@
       "best_bet_edge_vs_novig": 0.0283,
       "full_kelly_pct": 0.0367,
       "full_kelly_exec": 0.0446,
-      "stake_pct_bankroll": 0.0111
+      "stake_pct_bankroll": 0.0111,
+      "_locked": true
     },
     {
       "away_team": "CGY",
@@ -425,7 +432,8 @@
       "vegas_away_prob_novig": 0.325,
       "market_overround": 0.0256,
       "home_edge_vs_novig": -0.0218,
-      "away_edge_vs_novig": 0.0218
+      "away_edge_vs_novig": 0.0218,
+      "_locked": true
     },
     {
       "away_team": "L.A",
@@ -472,7 +480,8 @@
       "vegas_away_prob_novig": 0.3401,
       "market_overround": 0.0103,
       "home_edge_vs_novig": -0.012,
-      "away_edge_vs_novig": 0.012
+      "away_edge_vs_novig": 0.012,
+      "_locked": true
     },
     {
       "away_team": "VGK",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 18:15",
+  "generated_at": "2026-12-23 20:45",
   "ratings_file": "Dunks & Threes API (automated)",
   "model_version": "BrennyBot Smart Model v2.3",
   "pipeline_version": "2.3.0",
@@ -65,7 +65,8 @@
       "dt_win_prob": 0.27,
       "model_version": "v2.3",
       "home_abbrev": "PHI",
-      "away_abbrev": "HOU"
+      "away_abbrev": "HOU",
+      "_locked": true
     },
     {
       "home_team": "Atlanta Hawks",
@@ -109,7 +110,8 @@
       "dt_win_prob": 0.516,
       "model_version": "v2.3",
       "home_abbrev": "ATL",
-      "away_abbrev": "DET"
+      "away_abbrev": "DET",
+      "_locked": true
     },
     {
       "home_team": "Memphis Grizzlies",
@@ -153,51 +155,8 @@
       "dt_win_prob": 0.646,
       "model_version": "v2.3",
       "home_abbrev": "MEM",
-      "away_abbrev": "TOR"
-    },
-    {
-      "home_team": "Phoenix Suns",
-      "away_team": "Indiana Pacers",
-      "date": "2026-12-23",
-      "commence": "2026-12-24T02:10:00Z",
-      "vegas_spread": -1.5,
-      "consensus_spread": -1.6,
-      "model_spread": -4.4,
-      "ratings_spread": -4.6,
-      "edge": 2.9,
-      "home_rating": 1.2,
-      "away_rating": -1.1,
-      "home_hca": 2.1,
-      "hca_default": 2.25,
-      "home_recent_perf": 0,
-      "away_recent_perf": 0,
-      "home_shooting_luck": 0,
-      "away_shooting_luck": 0,
-      "home_ts": 0.565,
-      "away_ts": 0.565,
-      "games_analyzed": 0,
-      "confidence_scale": 1.0,
-      "recommendation": "BET Phoenix Suns -1.5",
-      "confidence": "MEDIUM",
-      "bet_team": "Phoenix Suns",
-      "bet_spread": -1.5,
-      "lean_team": null,
-      "lean_spread": null,
-      "warning": "",
-      "total": null,
-      "home_ml": null,
-      "away_ml": null,
-      "spread_book": "BetMGM",
-      "spread_price": -112,
-      "books_count": 9,
-      "dt_spread": -2.5,
-      "dt_total": 226.1,
-      "dt_home_score": 114.3,
-      "dt_away_score": 111.8,
-      "dt_win_prob": 0.582,
-      "model_version": "v2.3",
-      "home_abbrev": "PHX",
-      "away_abbrev": "IND"
+      "away_abbrev": "TOR",
+      "_locked": true
     },
     {
       "home_team": "Sacramento Kings",
@@ -209,8 +168,8 @@
       "model_spread": 5.2,
       "ratings_spread": 5.0,
       "edge": 2.3,
-      "home_rating": -9.3,
-      "away_rating": -2.1,
+      "home_rating": -9.4,
+      "away_rating": -2.2,
       "home_hca": 2.0,
       "hca_default": 2.25,
       "home_recent_perf": 0,
@@ -235,9 +194,9 @@
       "spread_price": -118,
       "books_count": 9,
       "dt_spread": 4.6,
-      "dt_total": 227.8,
-      "dt_home_score": 111.6,
-      "dt_away_score": 116.2,
+      "dt_total": 228.2,
+      "dt_home_score": 111.8,
+      "dt_away_score": 116.4,
       "dt_win_prob": 0.352,
       "model_version": "v2.3",
       "home_abbrev": "SAC",
@@ -285,7 +244,8 @@
       "dt_win_prob": 0.803,
       "model_version": "v2.3",
       "home_abbrev": "BOS",
-      "away_abbrev": "POR"
+      "away_abbrev": "POR",
+      "_locked": true
     },
     {
       "home_team": "Miami Heat",
@@ -329,7 +289,8 @@
       "dt_win_prob": 0.742,
       "model_version": "v2.3",
       "home_abbrev": "MIA",
-      "away_abbrev": "CHI"
+      "away_abbrev": "CHI",
+      "_locked": true
     },
     {
       "home_team": "New Orleans Pelicans",
@@ -373,7 +334,8 @@
       "dt_win_prob": 0.423,
       "model_version": "v2.3",
       "home_abbrev": "NOP",
-      "away_abbrev": "OKC"
+      "away_abbrev": "OKC",
+      "_locked": true
     },
     {
       "home_team": "Brooklyn Nets",
@@ -417,7 +379,8 @@
       "dt_win_prob": 0.206,
       "model_version": "v2.3",
       "home_abbrev": "BKN",
-      "away_abbrev": "SAS"
+      "away_abbrev": "SAS",
+      "_locked": true
     },
     {
       "home_team": "Orlando Magic",
@@ -461,7 +424,52 @@
       "dt_win_prob": 0.581,
       "model_version": "v2.3",
       "home_abbrev": "ORL",
-      "away_abbrev": "CHA"
+      "away_abbrev": "CHA",
+      "_locked": true
+    },
+    {
+      "home_team": "Phoenix Suns",
+      "away_team": "Indiana Pacers",
+      "date": "2026-12-23",
+      "commence": "2026-12-24T02:10:00Z",
+      "vegas_spread": -1.5,
+      "consensus_spread": -1.6,
+      "model_spread": -2.7,
+      "ratings_spread": -2.8,
+      "edge": 1.2,
+      "home_rating": -0.4,
+      "away_rating": -1.0,
+      "home_hca": 2.1,
+      "hca_default": 2.25,
+      "home_recent_perf": 0,
+      "away_recent_perf": 0,
+      "home_shooting_luck": 0,
+      "away_shooting_luck": 0,
+      "home_ts": 0.565,
+      "away_ts": 0.565,
+      "games_analyzed": 0,
+      "confidence_scale": 1.0,
+      "recommendation": "NO EDGE",
+      "confidence": "NO_EDGE",
+      "bet_team": null,
+      "bet_spread": null,
+      "lean_team": null,
+      "lean_spread": null,
+      "warning": "",
+      "total": null,
+      "home_ml": null,
+      "away_ml": null,
+      "spread_book": "BetMGM",
+      "spread_price": -112,
+      "books_count": 9,
+      "dt_spread": -1.4,
+      "dt_total": 225.7,
+      "dt_home_score": 113.5,
+      "dt_away_score": 112.2,
+      "dt_win_prob": 0.545,
+      "model_version": "v2.3",
+      "home_abbrev": "PHX",
+      "away_abbrev": "IND"
     },
     {
       "home_team": "Washington Wizards",
@@ -505,7 +513,8 @@
       "dt_win_prob": 0.202,
       "model_version": "v2.3",
       "home_abbrev": "WAS",
-      "away_abbrev": "CLE"
+      "away_abbrev": "CLE",
+      "_locked": true
     },
     {
       "home_team": "Milwaukee Bucks",
@@ -549,7 +558,8 @@
       "dt_win_prob": 0.169,
       "model_version": "v2.3",
       "home_abbrev": "MIL",
-      "away_abbrev": "MIN"
+      "away_abbrev": "MIN",
+      "_locked": true
     },
     {
       "home_team": "Los Angeles Lakers",
@@ -562,7 +572,7 @@
       "ratings_spread": -4.4,
       "edge": 0.9,
       "home_rating": 7.7,
-      "away_rating": 5.6,
+      "away_rating": 5.5,
       "home_hca": 2.3,
       "hca_default": 2.25,
       "home_recent_perf": 0,
@@ -587,9 +597,9 @@
       "spread_price": -110,
       "books_count": 9,
       "dt_spread": -4.5,
-      "dt_total": 235.2,
-      "dt_home_score": 119.8,
-      "dt_away_score": 115.3,
+      "dt_total": 235.5,
+      "dt_home_score": 120.0,
+      "dt_away_score": 115.5,
       "dt_win_prob": 0.645,
       "model_version": "v2.3",
       "home_abbrev": "LAL",
@@ -605,8 +615,8 @@
       "model_spread": 5.3,
       "ratings_spread": 5.5,
       "edge": 0.8,
-      "home_rating": -6.9,
-      "away_rating": 0.9,
+      "home_rating": -7.0,
+      "away_rating": 0.8,
       "home_hca": 2.5,
       "hca_default": 2.25,
       "home_recent_perf": 0,
@@ -631,10 +641,10 @@
       "spread_price": -107,
       "books_count": 9,
       "dt_spread": 1.4,
-      "dt_total": 224.8,
-      "dt_home_score": 111.7,
-      "dt_away_score": 113.1,
-      "dt_win_prob": 0.455,
+      "dt_total": 225.2,
+      "dt_home_score": 111.9,
+      "dt_away_score": 113.3,
+      "dt_win_prob": 0.454,
       "model_version": "v2.3",
       "home_abbrev": "LAC",
       "away_abbrev": "GSW"
@@ -681,7 +691,8 @@
       "dt_win_prob": 0.7,
       "model_version": "v2.3",
       "home_abbrev": "NYK",
-      "away_abbrev": "UTA"
+      "away_abbrev": "UTA",
+      "_locked": true
     }
   ],
   "summary": {
@@ -689,7 +700,7 @@
     "high_confidence": 0,
     "flagged": 0,
     "passed": 2,
-    "medium_confidence": 5,
-    "no_edge": 8
+    "medium_confidence": 4,
+    "no_edge": 9
   }
 }

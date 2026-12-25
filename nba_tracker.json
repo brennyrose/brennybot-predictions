@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 10:00:06",
+  "generated_at": "2026-12-25 18:15:04",
   "season": "2026-27",
   "model_version": "v2.3",
   "disclaimer": "Bets are picks with an edge of 2+ points where D&T's own spread isn't on the other side of the line (current rules, applied to the whole history). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
@@ -17,31 +17,22 @@
       "book": "BetMGM",
       "edge": 3.7,
       "confidence": "MEDIUM",
-      "locked": false
+      "locked": true
     },
     {
       "date": "2026-12-25",
-      "commence": "2026-12-25T17:00:00Z",
-      "matchup": "San Antonio Spurs @ New York Knicks",
-      "team": "New York Knicks",
+      "commence": "2026-12-26T01:10:00Z",
+      "matchup": "Oklahoma City Thunder @ Minnesota Timberwolves",
+      "team": "Oklahoma City Thunder",
       "spread": 4.5,
-      "price": 105,
+      "price": -108,
       "book": "BetMGM",
-      "edge": 3.3,
+      "edge": 2.1,
       "confidence": "MEDIUM",
       "locked": false
     }
   ],
-  "open_passes": [
-    {
-      "date": "2026-12-25",
-      "matchup": "Miami Heat @ Boston Celtics",
-      "team": "Boston Celtics",
-      "spread": -6.5,
-      "edge": 3.1,
-      "locked": false
-    }
-  ],
+  "open_passes": [],
   "rules": {
     "edge_min": 2.0,
     "edge_cap": null,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 10:00:05",
+  "generated_at": "2026-12-26 18:15:04",
   "season": "2026-27",
   "model_version": "v2.3",
   "disclaimer": "Bets are picks with an edge of 2+ points where D&T's own spread isn't on the other side of the line (current rules, applied to the whole history). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
@@ -17,7 +17,7 @@
       "book": "BetMGM",
       "edge": 4.6,
       "confidence": "MEDIUM",
-      "locked": false
+      "locked": true
     },
     {
       "date": "2026-12-26",
@@ -29,29 +29,17 @@
       "book": "BetMGM",
       "edge": 3.0,
       "confidence": "MEDIUM",
-      "locked": false
+      "locked": true
     },
     {
       "date": "2026-12-26",
-      "commence": "2026-12-26T18:10:00Z",
-      "matchup": "Portland Trail Blazers @ Washington Wizards",
-      "team": "Washington Wizards",
-      "spread": 6.5,
-      "price": -116,
-      "book": "DraftKings",
-      "edge": 2.9,
-      "confidence": "MEDIUM",
-      "locked": false
-    },
-    {
-      "date": "2026-12-26",
-      "commence": "2026-12-27T01:10:00Z",
-      "matchup": "Phoenix Suns @ Dallas Mavericks",
-      "team": "Phoenix Suns",
-      "spread": 3.5,
-      "price": -112,
+      "commence": "2026-12-27T00:10:00Z",
+      "matchup": "Toronto Raptors @ Orlando Magic",
+      "team": "Toronto Raptors",
+      "spread": 4.5,
+      "price": -110,
       "book": "FanDuel",
-      "edge": 2.1,
+      "edge": 2.2,
       "confidence": "MEDIUM",
       "locked": false
     }

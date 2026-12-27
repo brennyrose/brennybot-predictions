@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 18:15",
+  "generated_at": "2026-12-26 20:45",
   "ratings_file": "Dunks & Threes API (automated)",
   "model_version": "BrennyBot Smart Model v2.3",
   "pipeline_version": "2.3.0",
@@ -155,7 +155,8 @@
       "dt_win_prob": 0.544,
       "model_version": "v2.3",
       "home_abbrev": "ORL",
-      "away_abbrev": "TOR"
+      "away_abbrev": "TOR",
+      "_locked": true
     },
     {
       "home_team": "Los Angeles Clippers",
@@ -167,8 +168,8 @@
       "model_spread": 9.9,
       "ratings_spread": 10.1,
       "edge": 1.4,
-      "home_rating": -9.4,
-      "away_rating": 3.0,
+      "home_rating": -8.8,
+      "away_rating": 3.6,
       "home_hca": 2.5,
       "hca_default": 2.25,
       "home_recent_perf": 0,
@@ -193,10 +194,10 @@
       "spread_price": -115,
       "books_count": 9,
       "dt_spread": 8.4,
-      "dt_total": 222.2,
-      "dt_home_score": 106.9,
-      "dt_away_score": 115.3,
-      "dt_win_prob": 0.244,
+      "dt_total": 222.0,
+      "dt_home_score": 106.8,
+      "dt_away_score": 115.2,
+      "dt_win_prob": 0.245,
       "model_version": "v2.3",
       "home_abbrev": "LAC",
       "away_abbrev": "MEM"
@@ -243,7 +244,8 @@
       "dt_win_prob": 0.56,
       "model_version": "v2.3",
       "home_abbrev": "DAL",
-      "away_abbrev": "PHX"
+      "away_abbrev": "PHX",
+      "_locked": true
     },
     {
       "home_team": "Chicago Bulls",
@@ -287,7 +289,8 @@
       "dt_win_prob": 0.369,
       "model_version": "v2.3",
       "home_abbrev": "CHI",
-      "away_abbrev": "DET"
+      "away_abbrev": "DET",
+      "_locked": true
     }
   ],
   "summary": {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 10:00:04",
+  "generated_at": "2026-12-28 18:15:03",
   "season": "2026-27",
   "model_version": "v2.3",
   "disclaimer": "Bets are picks with an edge of 2+ points where D&T's own spread isn't on the other side of the line (current rules, applied to the whole history). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
@@ -13,7 +13,7 @@
       "matchup": "New Orleans Pelicans @ Toronto Raptors",
       "team": "Toronto Raptors",
       "spread": -4.5,
-      "price": -108,
+      "price": 100,
       "book": "BetMGM",
       "edge": 3.1,
       "confidence": "MEDIUM",
@@ -21,13 +21,13 @@
     },
     {
       "date": "2026-12-28",
-      "commence": "2026-12-29T01:10:00Z",
-      "matchup": "Cleveland Cavaliers @ Boston Celtics",
-      "team": "Cleveland Cavaliers",
-      "spread": 10.5,
-      "price": -112,
-      "book": "DraftKings",
-      "edge": 2.7,
+      "commence": "2026-12-29T03:40:00Z",
+      "matchup": "Minnesota Timberwolves @ Denver Nuggets",
+      "team": "Denver Nuggets",
+      "spread": -6.5,
+      "price": -105,
+      "book": "BetMGM",
+      "edge": 2.9,
       "confidence": "MEDIUM",
       "locked": false
     }

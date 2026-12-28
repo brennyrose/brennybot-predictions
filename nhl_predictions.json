@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 18:20:04",
+  "generated_at": "2026-12-27 20:10:03",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -208,7 +208,8 @@
       "best_bet_edge_vs_novig": 0.0484,
       "full_kelly_pct": 0.0696,
       "full_kelly_exec": 0.0969,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "BOS",
@@ -263,7 +264,8 @@
       "best_bet_edge_vs_novig": 0.0913,
       "full_kelly_pct": 0.2124,
       "full_kelly_exec": 0.2449,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "OTT",
@@ -318,7 +320,8 @@
       "best_bet_edge_vs_novig": 0.1082,
       "full_kelly_pct": 0.1616,
       "full_kelly_exec": 0.1649,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "COL",
@@ -365,7 +368,8 @@
       "vegas_away_prob_novig": 0.6144,
       "market_overround": 0.0292,
       "home_edge_vs_novig": 0.0151,
-      "away_edge_vs_novig": -0.0151
+      "away_edge_vs_novig": -0.0151,
+      "_locked": true
     }
   ],
   "odds_api_remaining": 320

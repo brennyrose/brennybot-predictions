@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 18:20:04",
+  "generated_at": "2026-12-28 20:10:03",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -112,7 +112,8 @@
       "best_bet_edge_vs_novig": 0.0514,
       "full_kelly_pct": 0.088,
       "full_kelly_exec": 0.1035,
-      "stake_pct_bankroll": 0.02
+      "stake_pct_bankroll": 0.02,
+      "_locked": true
     },
     {
       "away_team": "NSH",
@@ -159,7 +160,8 @@
       "vegas_away_prob_novig": 0.394,
       "market_overround": 0.0275,
       "home_edge_vs_novig": 0.0247,
-      "away_edge_vs_novig": -0.0247
+      "away_edge_vs_novig": -0.0247,
+      "_locked": true
     },
     {
       "away_team": "EDM",
@@ -206,7 +208,8 @@
       "vegas_away_prob_novig": 0.3949,
       "market_overround": 0.017,
       "home_edge_vs_novig": 0.0196,
-      "away_edge_vs_novig": -0.0196
+      "away_edge_vs_novig": -0.0196,
+      "_locked": true
     },
     {
       "away_team": "T.B",
@@ -253,7 +256,8 @@
       "vegas_away_prob_novig": 0.3206,
       "market_overround": 0.0259,
       "home_edge_vs_novig": -0.0028,
-      "away_edge_vs_novig": 0.0028
+      "away_edge_vs_novig": 0.0028,
+      "_locked": true
     },
     {
       "away_team": "S.J",
@@ -300,7 +304,8 @@
       "vegas_away_prob_novig": 0.438,
       "market_overround": 0.0285,
       "home_edge_vs_novig": 0.0104,
-      "away_edge_vs_novig": -0.0104
+      "away_edge_vs_novig": -0.0104,
+      "_locked": true
     },
     {
       "away_team": "L.A",

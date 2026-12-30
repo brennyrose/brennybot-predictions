@@ -1,22 +1,74 @@
 {
-  "generated_at": "2026-12-29 20:45:04",
+  "generated_at": "2026-12-30 10:00:05",
   "season": "2026-27",
   "model_version": "v2.3",
   "disclaimer": "Bets are picks with an edge of 2+ points where D&T's own spread isn't on the other side of the line (current rules, applied to the whole history). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
   "breakeven": 0.5238,
-  "games_logged": 489,
-  "games_graded": 480,
-  "open_bets": [],
-  "open_passes": [
+  "games_logged": 495,
+  "games_graded": 489,
+  "open_bets": [
     {
-      "date": "2026-12-29",
-      "matchup": "Milwaukee Bucks @ Oklahoma City Thunder",
-      "team": "Oklahoma City Thunder",
-      "spread": -12.5,
-      "edge": 2.4,
-      "locked": true
+      "date": "2026-12-30",
+      "commence": "2026-12-31T03:10:00Z",
+      "matchup": "Houston Rockets @ Golden State Warriors",
+      "team": "Houston Rockets",
+      "spread": -7.5,
+      "price": -108,
+      "book": "DraftKings",
+      "edge": 5.4,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-30",
+      "commence": "2026-12-31T00:40:00Z",
+      "matchup": "Washington Wizards @ Toronto Raptors",
+      "team": "Toronto Raptors",
+      "spread": -7.5,
+      "price": -112,
+      "book": "DraftKings",
+      "edge": 2.8,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-30",
+      "commence": "2026-12-31T00:10:00Z",
+      "matchup": "New Orleans Pelicans @ Detroit Pistons",
+      "team": "Detroit Pistons",
+      "spread": -9.5,
+      "price": -103,
+      "book": "DraftKings",
+      "edge": 2.2,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-30",
+      "commence": "2026-12-31T01:10:00Z",
+      "matchup": "Boston Celtics @ Chicago Bulls",
+      "team": "Boston Celtics",
+      "spread": -11.5,
+      "price": -115,
+      "book": "FanDuel",
+      "edge": 2.2,
+      "confidence": "MEDIUM",
+      "locked": false
+    },
+    {
+      "date": "2026-12-30",
+      "commence": "2026-12-31T02:10:00Z",
+      "matchup": "Philadelphia 76ers @ Phoenix Suns",
+      "team": "Philadelphia 76ers",
+      "spread": 3.5,
+      "price": -106,
+      "book": "FanDuel",
+      "edge": 2.2,
+      "confidence": "MEDIUM",
+      "locked": false
     }
   ],
+  "open_passes": [],
   "rules": {
     "edge_min": 2.0,
     "edge_cap": null,
@@ -1816,24 +1868,37 @@
     },
     "passes": {
       "summary": {
-        "bets": 56,
+        "bets": 57,
         "wins": 23,
-        "losses": 33,
+        "losses": 34,
         "pushes": 0,
-        "win_pct": 0.4107,
-        "units_pl": -11.87,
-        "roi": -0.212,
-        "avg_edge": 2.78
+        "win_pct": 0.4035,
+        "units_pl": -12.87,
+        "roi": -0.2258,
+        "avg_edge": 2.77
       },
       "movement": {
-        "n": 50,
+        "n": 51,
         "mean": 0.1,
         "toward": 13,
         "against": 10,
-        "flat": 27,
+        "flat": 28,
         "thin": true
       },
       "recent": [
+        {
+          "date": "2026-12-29",
+          "matchup": "Milwaukee Bucks @ Oklahoma City Thunder",
+          "team": "Oklahoma City Thunder",
+          "spread": -12.5,
+          "price": -105,
+          "edge": 2.4,
+          "confidence": "PASS",
+          "score": "104-116",
+          "result": "L",
+          "pl": -1.0,
+          "version": "v2.3"
+        },
         {
           "date": "2026-12-25",
           "matchup": "Miami Heat @ Boston Celtics",
@@ -1949,19 +2014,6 @@
           "score": "103-134",
           "result": "W",
           "pl": 0.95,
-          "version": "v2.2"
-        },
-        {
-          "date": "2026-12-13",
-          "matchup": "Houston Rockets @ Chicago Bulls",
-          "team": "Houston Rockets",
-          "spread": -10.5,
-          "price": -110,
-          "edge": 2.3,
-          "confidence": "MEDIUM",
-          "score": "107-115",
-          "result": "L",
-          "pl": -1.0,
           "version": "v2.2"
         }
       ]
@@ -2157,41 +2209,41 @@
   },
   "status": "ok",
   "predictions": {
-    "n": 480,
-    "model_mae": 10.957,
-    "vegas_mae": 10.942,
-    "dt_mae": 10.792,
-    "dt_n": 480,
-    "model_su": 0.6841,
-    "vegas_su": 0.6667,
-    "model_home_bias": 0.84,
-    "vegas_home_bias": 0.29,
-    "avg_home_margin": 1.21,
+    "n": 489,
+    "model_mae": 11.014,
+    "vegas_mae": 10.999,
+    "dt_mae": 10.844,
+    "dt_n": 489,
+    "model_su": 0.6858,
+    "vegas_su": 0.6687,
+    "model_home_bias": 0.83,
+    "vegas_home_bias": 0.28,
+    "avg_home_margin": 1.24,
     "ats_all": {
-      "n": 472,
-      "wins": 247,
-      "win_pct": 0.5233
+      "n": 481,
+      "wins": 253,
+      "win_pct": 0.526
     },
-    "home_side_share": 0.5826,
+    "home_side_share": 0.5863,
     "beating_market": false,
     "by_edge": [
       {
         "label": "0-1 pts",
-        "n": 108,
-        "win_pct": 0.4815,
-        "roi": -0.0808
+        "n": 114,
+        "win_pct": 0.5,
+        "roi": -0.0455
       },
       {
         "label": "1-2 pts",
-        "n": 132,
-        "win_pct": 0.5379,
-        "roi": 0.0269
+        "n": 134,
+        "win_pct": 0.5373,
+        "roi": 0.0258
       },
       {
         "label": "2-3 pts",
-        "n": 85,
-        "win_pct": 0.5059,
-        "roi": -0.0342
+        "n": 86,
+        "win_pct": 0.5,
+        "roi": -0.0455
       },
       {
         "label": "3-4 pts",
@@ -3189,24 +3241,37 @@
   },
   "passes": {
     "summary": {
-      "bets": 32,
+      "bets": 33,
       "wins": 11,
-      "losses": 21,
+      "losses": 22,
       "pushes": 0,
-      "win_pct": 0.3438,
-      "units_pl": -10.78,
-      "roi": -0.3369,
-      "avg_edge": 2.8
+      "win_pct": 0.3333,
+      "units_pl": -11.78,
+      "roi": -0.357,
+      "avg_edge": 2.78
     },
     "movement": {
-      "n": 29,
+      "n": 30,
       "mean": 0.0,
       "toward": 7,
       "against": 8,
-      "flat": 14,
+      "flat": 15,
       "thin": true
     },
     "recent": [
+      {
+        "date": "2026-12-29",
+        "matchup": "Milwaukee Bucks @ Oklahoma City Thunder",
+        "team": "Oklahoma City Thunder",
+        "spread": -12.5,
+        "price": -105,
+        "edge": 2.4,
+        "confidence": "PASS",
+        "score": "104-116",
+        "result": "L",
+        "pl": -1.0,
+        "version": "v2.3"
+      },
       {
         "date": "2026-12-25",
         "matchup": "Miami Heat @ Boston Celtics",
@@ -3322,19 +3387,6 @@
         "score": "103-134",
         "result": "W",
         "pl": 0.95,
-        "version": "v2.2"
-      },
-      {
-        "date": "2026-12-13",
-        "matchup": "Houston Rockets @ Chicago Bulls",
-        "team": "Houston Rockets",
-        "spread": -10.5,
-        "price": -110,
-        "edge": 2.3,
-        "confidence": "MEDIUM",
-        "score": "107-115",
-        "result": "L",
-        "pl": -1.0,
         "version": "v2.2"
       }
     ]

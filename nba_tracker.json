@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 10:00:05",
+  "generated_at": "2027-01-01 18:15:04",
   "season": "2026-27",
   "model_version": "v2.3",
   "disclaimer": "Bets are picks with an edge of 2+ points where D&T's own spread isn't on the other side of the line (current rules, applied to the whole history). Every pick is graded against the spread and book the site showed at tip-off, 1 unit flat, at the logged price (picks from before Oct 22, 2026 had no price logged and are graded at the standard -110, 52.4% to break even). A benchmark, not your P&L: real results depend on the price you got, when you bet, and whether you took every pick.",
@@ -9,13 +9,13 @@
   "open_bets": [
     {
       "date": "2027-01-01",
-      "commence": "2027-01-02T02:40:00Z",
-      "matchup": "Boston Celtics @ Utah Jazz",
-      "team": "Boston Celtics",
-      "spread": -8.5,
-      "price": -108,
+      "commence": "2027-01-02T01:40:00Z",
+      "matchup": "Dallas Mavericks @ Houston Rockets",
+      "team": "Dallas Mavericks",
+      "spread": 13.5,
+      "price": -112,
       "book": "DraftKings",
-      "edge": 5.6,
+      "edge": 3.6,
       "confidence": "MEDIUM",
       "locked": false
     },
@@ -25,21 +25,9 @@
       "matchup": "Philadelphia 76ers @ Milwaukee Bucks",
       "team": "Milwaukee Bucks",
       "spread": 12.5,
-      "price": -102,
-      "book": "BetMGM",
-      "edge": 4.0,
-      "confidence": "MEDIUM",
-      "locked": false
-    },
-    {
-      "date": "2027-01-01",
-      "commence": "2027-01-02T01:40:00Z",
-      "matchup": "Dallas Mavericks @ Houston Rockets",
-      "team": "Dallas Mavericks",
-      "spread": 13.5,
-      "price": -106,
-      "book": "DraftKings",
-      "edge": 3.7,
+      "price": -115,
+      "book": "FanDuel",
+      "edge": 3.1,
       "confidence": "MEDIUM",
       "locked": false
     }
@@ -51,7 +39,7 @@
       "team": "San Antonio Spurs",
       "spread": -12.5,
       "edge": 2.5,
-      "locked": false
+      "locked": true
     }
   ],
   "rules": {

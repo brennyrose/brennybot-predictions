@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 18:20:03",
+  "generated_at": "2026-12-31 20:10:03",
   "sport": "NHL",
   "model_version": "v3",
   "predictions": [
@@ -376,7 +376,8 @@
       "best_bet_edge_vs_novig": 0.0444,
       "full_kelly_pct": 0.0577,
       "full_kelly_exec": 0.0761,
-      "stake_pct_bankroll": 0.019
+      "stake_pct_bankroll": 0.019,
+      "_locked": true
     },
     {
       "away_team": "NYR",
